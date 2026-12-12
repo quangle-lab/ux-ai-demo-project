@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "_layouts/default.html"
+        ],
+        "createdAt": "2026-12-12T16:56:01.037Z",
+        "reason": "Claude: false positive; the detector reads the Liquid template without site.css, where h1 is 2rem and h2 1.5rem over a 16px body (2x and 1.5x)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+title: Chia tiền nhóm đi chơi
+description: A 6-week UX + AI course project, published from the repo.
+
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-relative-links
+  - jekyll-titles-from-headings
+
+titles_from_headings:
+  strip_title: true
+
+relative_links:
+  enabled: true
+  collections: false
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - PRODUCT.md
+  - .impeccable

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- assign is_home = false -%}
+  {%- if page.url == "/" -%}{%- assign is_home = true -%}{%- endif -%}
+  <title>{% unless is_home %}{{ page.title }} · {% endunless %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+{%- comment -%} Every markdown page in a phase folder, ordered by path. {%- endcomment -%}
+{%- assign docs = site.pages | where_exp: "p", "p.path contains '.md'" | where_exp: "p", "p.dir != '/'" | sort: "path" -%}
+{%- assign here = page.dir | split: "/" -%}
+
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+  <span class="brand-note">Course project</span>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" aria-label="Project">
+    <details class="nav-toggle" open>
+      <summary>Contents</summary>
+      <ul class="nav">
+        <li><a class="home" href="{{ '/' | relative_url }}"{% if is_home %} aria-current="page"{% endif %}>Overview</a></li>
+        {%- comment -%} Phase folders in order. Empty files stay out of the menu; `written` collects the listed pages, in menu order, for previous/next. {%- endcomment -%}
+        {%- assign tops = "" -%}
+        {%- for p in docs -%}
+          {%- assign t = p.path | split: "/" | first -%}
+          {%- unless tops contains t -%}{%- assign tops = tops | append: t | append: "|" -%}{%- endunless -%}
+        {%- endfor -%}
+        {%- assign tops = tops | split: "|" -%}
+        {%- assign written = "" -%}
+        {%- for top in tops -%}
+          {%- assign num = top | split: "_" | first -%}
+          {%- assign label = top | remove_first: num | remove_first: "_" | replace: "-", " " | capitalize -%}
+          {%- capture items -%}
+            {%- for pass in (1..2) -%}
+              {%- assign last_sub = "" -%}
+              {%- for p in docs -%}
+                {%- assign seg = p.path | split: "/" -%}
+                {%- if seg[0] != top -%}{%- continue -%}{%- endif -%}
+                {%- if pass == 1 and seg.size > 2 -%}{%- continue -%}{%- endif -%}
+                {%- if pass == 2 and seg.size <= 2 -%}{%- continue -%}{%- endif -%}
+                {%- assign w = p.content | strip_html | number_of_words -%}
+                {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
+                {%- assign written = written | append: p.url | append: "|" -%}
+                {%- if pass == 2 and seg[1] != last_sub -%}
+                  {%- assign last_sub = seg[1] -%}
+                  <li class="sub-label">{{ seg[1] | replace: "-", " " | capitalize }}</li>
+                {%- endif -%}
+                <li{% if pass == 2 %} class="lvl2"{% endif %}><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
+              {%- endfor -%}
+            {%- endfor -%}
+          {%- endcapture -%}
+          {%- assign items = items | strip -%}
+          {%- if items == "" -%}
+            <li class="phase is-todo"><span class="phase-row"><span class="num">{{ num }}</span><span class="phase-name">{{ label }}</span><span class="todo">Not started</span></span></li>
+          {%- else -%}
+            <li class="phase"><details{% if top == here[1] %} open{% endif %}>
+              <summary class="phase-row"><span class="num">{{ num }}</span><span class="phase-name">{{ label }}</span><span class="chev" aria-hidden="true"></span></summary>
+              <ul class="pages">{{ items }}</ul>
+            </details></li>
+          {%- endif -%}
+        {%- endfor -%}
+        {%- assign written = written | split: "|" -%}
+      </ul>
+    </details>
+    <script>if (matchMedia("(max-width: 760px)").matches) document.querySelector(".nav-toggle").removeAttribute("open");</script>
+  </nav>
+
+  <main id="content" class="main">
+    {%- unless is_home -%}
+      {%- assign top = here[1] -%}
+      {%- assign num = top | split: "_" | first -%}
+      {%- assign label = top | remove_first: num | remove_first: "_" | replace: "-", " " | capitalize -%}
+      <p class="crumbs"><a href="{{ '/' | relative_url }}">Overview</a><span aria-hidden="true">/</span><span class="num">{{ num }}</span> {{ label }}</p>
+    {%- endunless -%}
+
+    <article class="doc">
+      {%- assign words = content | strip_html | number_of_words -%}
+      {%- if page.title -%}<h1>{{ page.title }}</h1>{%- endif -%}
+      {{ content }}
+      {%- if words < 8 and is_home == false -%}
+        <p class="empty-note">Nothing here yet. This step hasn't been written.</p>
+      {%- endif -%}
+    </article>
+
+    {%- unless is_home -%}
+      {%- assign i = -1 -%}
+      {%- for u in written -%}{%- if u == page.url -%}{%- assign i = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+      {%- if i >= 0 -%}
+        {%- assign prev = nil -%}
+        {%- if i > 0 -%}{%- assign pi = i | minus: 1 -%}{%- assign prev = docs | where: "url", written[pi] | first -%}{%- endif -%}
+        {%- assign ni = i | plus: 1 -%}
+        {%- assign nxt = docs | where: "url", written[ni] | first -%}
+        <nav class="pager" aria-label="Previous and next">
+          {%- if prev -%}<a class="prev" href="{{ prev.url | relative_url }}"><small>Previous</small>{{ prev.title | default: prev.name }}</a>{%- else -%}<span></span>{%- endif -%}
+          {%- if nxt and written[ni] -%}<a class="next" href="{{ nxt.url | relative_url }}"><small>Next</small>{{ nxt.title | default: nxt.name }}</a>{%- endif -%}
+        </nav>
+      {%- endif -%}
+    {%- endunless -%}
+  </main>
+
+  {%- assign heads = content | split: '<h2 id="' -%}
+  {%- if heads.size > 2 -%}
+  <aside class="toc" aria-label="On this page">
+    <p class="toc-title">On this page</p>
+    <ul>
+      {%- for h in heads offset: 1 -%}
+        {%- assign id = h | split: '"' | first -%}
+        {%- assign text = h | split: '</h2>' | first | split: '">' | last | strip_html -%}
+        <li><a href="#{{ id }}">{{ text }}</a></li>
+      {%- endfor -%}
+    </ul>
+  </aside>
+  {%- endif -%}
+</div>
+
+<footer class="footer">
+  {%- if site.github.repository_url -%}<a href="{{ site.github.repository_url }}">Source on GitHub</a>{%- endif -%}
+</footer>
+</body>
+</html>
