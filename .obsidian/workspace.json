@@ -181,6 +181,13 @@
       "bases:Create new base": false
     }
   },
-  "active": "b964973f48c9648c",
-  "lastOpenFiles": []
+  "active": "384a8a964137071b",
+  "lastOpenFiles": [
+    "assets/css/site.css",
+    "_config.yml",
+    "assets/css",
+    "_layouts/default.html",
+    "_layouts",
+    "PRODUCT.md"
+  ]
 }

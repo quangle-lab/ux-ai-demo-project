@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site-preview",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "4000", "-d", "/private/tmp/claude-501/s/633026631184/scratchpad/site"],
+      "port": 4000
+    }
+  ]
+}
