@@ -1,0 +1,12 @@
+.DS_Store
+
+# Raw interview/test recordings (may contain personal data)
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+
+# Secrets
+.env
+.claude/settings.local.json
