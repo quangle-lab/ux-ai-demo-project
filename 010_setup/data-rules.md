@@ -16,6 +16,13 @@ What an AI agent may read and write in this project. If something isn't listed, 
 | Raw recordings and full transcripts | outside the repo | ❌ | ❌ |
 | Who is behind each ID (P01 = real person), contacts, consent forms | outside the repo | ❌ | ❌ |
 
+## Consent and recordings
+
+The builder does both of these, for interviews and test sessions:
+
+- **Ask permission first.** Before starting, tell the participant what the session is for, how their notes will be used and that the anonymised notes will be public in this repo. Ask separately for permission to record. If they say no to recording, take written notes only.
+- **Delete the recording once done.** "Done" means the anonymised notes file is written and checked against the recording. Delete every copy, including cloud backups, the trash and any full transcript.
+
 ## Anonymising notes
 
 When turning material into a notes file, the agent must:
