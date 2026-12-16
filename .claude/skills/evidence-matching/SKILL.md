@@ -1,6 +1,6 @@
 ---
 name: evidence-matching
-description: Step 2 of the assumption logger. Checks each assumption in the log against the project's anonymised interview and test notes, attaches source IDs and short quotes, and sets a status (Supported, Weak, Contradicted, Untested). Use when the builder says "match evidence", "check our assumptions" or "update the assumption log" after new interviews or tests.
+description: Step 2 of the assumption logger. Checks each assumption in the log against the project's anonymised interview and test notes, attaches source IDs and short quotes, and sets a status (Supported, Weak, Contradicted, Mixed, Untested). Use when the builder says "match evidence", "check our assumptions" or "update the assumption log" after new interviews or tests.
 ---
 
 # Evidence matching
@@ -50,13 +50,13 @@ Grade each match by what kind of statement it is:
 
 ### 2.5 Set status
 
-Using only matches graded Behaviour or Account:
+Using only matches graded Behaviour or Account. Count people, not files: an insight in `insights.md` that cites P01 is the same source as P01.
 
 | Status | Rule |
 |---|---|
 | Supported | 2 or more different sources support it, none contradict |
 | Weak | Exactly 1 source supports it, none contradict |
-| Contradicted | At least 1 source contradicts it |
+| Contradicted | At least 1 source contradicts it, none support |
 | Mixed | Sources both support and contradict |
 | Untested | No counting matches |
 

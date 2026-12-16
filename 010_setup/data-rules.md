@@ -34,6 +34,27 @@ When turning material into a notes file, the agent must:
 
 If the agent finds personal data that wasn't removed, it stops, tells the builder, and doesn't copy it anywhere.
 
+## Never push to Git
+
+This repo is public. These never go in a commit, by the builder or an agent:
+
+- **Participant information:** names, contacts, bank or e-wallet numbers, payment QR codes, consent forms, recordings, full transcripts, or the list matching IDs to real people
+- **Keys and passwords:** API keys, access tokens, passwords, private keys, `.env` files
+- **Real data in the prototype:** use made-up names, expenses and bank details
+- **Confidential work material:** employer documents, meeting notes, emails or Drive content
+- **Files about your computer:** local folder paths, logs, personal editor state
+
+Anything in browser code is visible to visitors, so the prototype never contains a real API key. Use mock data, or keep the key on a server.
+
+**Before each commit:** review the changed files, and read new notes in full for personal details. `.gitignore` only catches known file types.
+
+**If something leaks:**
+
+1. Tell the builder straight away.
+2. For a key or password, cancel it first, then remove it.
+3. Remove it from the Git history too. Deleting it in a new commit isn't enough. The builder approves any history rewrite.
+4. For participant information, the builder also tells the participant.
+
 ## Leaving the repo
 
 - No participant data, even anonymised, goes to outside services (websites, other AI tools, public links) unless the builder asks for it.

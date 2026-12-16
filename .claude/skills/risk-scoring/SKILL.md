@@ -38,9 +38,9 @@ Take it from Status:
 |---|---|
 | Supported | 3 |
 | Weak, Mixed | 2 |
-| Untested, Contradicted | 1 |
+| Untested | 1 |
 
-A Contradicted assumption is not "risky to test". It's already known to be wrong. Mark it **Revise** and move it to the top of the hand-off.
+A Contradicted assumption is not "risky to test". It's already known to be wrong. Set Zone to **Revise**, leave Score empty, skip step 3.3 for it and move it to the top of the hand-off.
 
 ### 3.3 Place on the map
 

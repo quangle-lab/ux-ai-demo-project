@@ -70,7 +70,7 @@ Merge statements that say the same thing. Keep every origin on the merged row.
 ### 1.6 Tag
 
 - **Type:** Desirability (do they want it), Viability (does it fit the group and its norms), Feasibility (can it be built), Usability (can they use it on the go).
-- **Origin:** short pointer, e.g. `context §2`, `brief scenario 1`, `team meeting 2026-12-10`, `product-draft`.
+- **Origin:** short pointer, e.g. `context §2`, `brief scenario 1`, `team meeting 2026-12-10`, `product-draft`. Add "(implicit)" when the source takes the belief for granted and you worded it.
 - **ID:** `A01`, `A02`… continue from the highest existing ID. Never reuse or renumber.
 
 ## Gate A: hand-off

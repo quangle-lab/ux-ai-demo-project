@@ -6,7 +6,30 @@
 *.wav
 *.mp4
 *.mov
+*.aac
+*.ogg
+*.webm
+
+# Transcripts, consent forms and participant identities
+*.vtt
+*.srt
+*transcript*.txt
+*transcript*.md
+*transcript*.docx
+*transcript*.pdf
+*consent*.pdf
+*consent*.docx
+*participant-list*
 
 # Secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
 .claude/settings.local.json
+
+# Personal editor state and logs
+.obsidian/workspace*.json
+*.log
