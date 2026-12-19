@@ -2,6 +2,12 @@
   "version": "0.0.1",
   "configurations": [
     {
+      "name": "jekyll",
+      "runtimeExecutable": "/opt/homebrew/lib/ruby/gems/4.0.0/bin/jekyll",
+      "runtimeArgs": ["serve", "--port", "4002", "--destination", "/private/tmp/claude-501/s/699427058209/scratchpad/site"],
+      "port": 4002
+    },
+    {
       "name": "site-preview",
       "runtimeExecutable": "python3",
       "runtimeArgs": ["-m", "http.server", "4000", "-d", "/private/tmp/claude-501/s/633026631184/scratchpad/site"],

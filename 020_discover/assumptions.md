@@ -36,7 +36,7 @@ IDs A01–A18 are kept from the first draft because library files link to them. 
 - **4**: our own interviews or tests (`P01`…, `T01`…) point the same way.
 - **5**: several of our participants, including what they actually did, not only what they said.
 
-Desk research stops at 3. It comes from what other products, writers and reviewers published in the [context library](context-library/README.md) and the [competitor scan](context-library/02-competitors/competitor-scan.md), and we don't know how they reached their conclusions: a feature another company built may be its own untested bet. Nothing here is above 3 yet, because the `P01`/`T01` notes are still empty.
+giDesk research stops at 3. It comes from what other products, writers and reviewers published in the [context library](context-library/README.md) and the [competitor scan](context-library/02-competitors/competitor-scan.md), and we don't know how they reached their conclusions: a feature another company built may be its own untested bet. Nothing here is above 3 yet, because the `P01`/`T01` notes are still empty.
 
 **How to test** is the proposed way to check each assumption with our own users or products:
 

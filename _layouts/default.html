@@ -39,22 +39,84 @@
           {%- assign num = top | split: "_" | first -%}
           {%- assign label = top | remove_first: num | remove_first: "_" | replace: "-", " " | capitalize -%}
           {%- capture items -%}
-            {%- for pass in (1..2) -%}
-              {%- assign last_sub = "" -%}
-              {%- for p in docs -%}
-                {%- assign seg = p.path | split: "/" -%}
-                {%- if seg[0] != top -%}{%- continue -%}{%- endif -%}
-                {%- if pass == 1 and seg.size > 2 -%}{%- continue -%}{%- endif -%}
-                {%- if pass == 2 and seg.size <= 2 -%}{%- continue -%}{%- endif -%}
-                {%- assign w = p.content | strip_html | number_of_words -%}
-                {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
-                {%- assign written = written | append: p.url | append: "|" -%}
-                {%- if pass == 2 and seg[1] != last_sub -%}
-                  {%- assign last_sub = seg[1] -%}
-                  <li class="sub-label">{{ seg[1] | replace: "-", " " | capitalize }}</li>
-                {%- endif -%}
-                <li{% if pass == 2 %} class="lvl2"{% endif %}><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
-              {%- endfor -%}
+            {%- comment -%} Pages directly in the phase folder. {%- endcomment -%}
+            {%- for p in docs -%}
+              {%- assign seg = p.path | split: "/" -%}
+              {%- if seg[0] != top or seg.size > 2 -%}{%- continue -%}{%- endif -%}
+              {%- assign w = p.content | strip_html | number_of_words -%}
+              {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
+              {%- assign written = written | append: p.url | append: "|" -%}
+              <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
+            {%- endfor -%}
+            {%- comment -%} Each subfolder: a label, its own pages (README as "Overview"), then one collapsible group per sub-subfolder, e.g. context-library/02-competitors/. {%- endcomment -%}
+            {%- assign subs = "|" -%}
+            {%- for p in docs -%}
+              {%- assign seg = p.path | split: "/" -%}
+              {%- if seg[0] != top or seg.size <= 2 -%}{%- continue -%}{%- endif -%}
+              {%- assign key = "|" | append: seg[1] | append: "|" -%}
+              {%- unless subs contains key -%}{%- assign subs = subs | append: seg[1] | append: "|" -%}{%- endunless -%}
+            {%- endfor -%}
+            {%- assign subs = subs | split: "|" -%}
+            {%- for sub in subs -%}
+              {%- if sub == "" -%}{%- continue -%}{%- endif -%}
+              {%- capture sub_items -%}
+                {%- for p in docs -%}
+                  {%- assign seg = p.path | split: "/" -%}
+                  {%- if seg[0] != top or seg[1] != sub or seg.size != 3 -%}{%- continue -%}{%- endif -%}
+                  {%- assign w = p.content | strip_html | number_of_words -%}
+                  {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
+                  {%- assign written = written | append: p.url | append: "|" -%}
+                  <li class="lvl2"><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{% if p.name == "README.md" %}Overview{% else %}{{ p.title | default: p.name }}{% endif %}</a></li>
+                {%- endfor -%}
+                {%- assign groups = "|" -%}
+                {%- for p in docs -%}
+                  {%- assign seg = p.path | split: "/" -%}
+                  {%- if seg[0] != top or seg[1] != sub or seg.size <= 3 -%}{%- continue -%}{%- endif -%}
+                  {%- assign key = "|" | append: seg[2] | append: "|" -%}
+                  {%- unless groups contains key -%}{%- assign groups = groups | append: seg[2] | append: "|" -%}{%- endunless -%}
+                {%- endfor -%}
+                {%- assign groups = groups | split: "|" -%}
+                {%- for g in groups -%}
+                  {%- if g == "" -%}{%- continue -%}{%- endif -%}
+                  {%- assign prefix = top | append: "/" | append: sub | append: "/" | append: g | append: "/" -%}
+                  {%- assign count = 0 -%}
+                  {%- capture group_items -%}
+                    {%- comment -%} Overview files (like competitor-scan.md) before the per-app files. {%- endcomment -%}
+                    {%- for gpass in (1..2) -%}
+                      {%- for p in docs -%}
+                        {%- unless p.path contains prefix -%}{%- continue -%}{%- endunless -%}
+                        {%- assign is_app = false -%}
+                        {%- assign head = p.name | slice: 0, 4 -%}
+                        {%- if head == "app-" -%}{%- assign is_app = true -%}{%- endif -%}
+                        {%- if gpass == 1 and is_app -%}{%- continue -%}{%- endif -%}
+                        {%- if gpass == 2 and is_app == false -%}{%- continue -%}{%- endif -%}
+                        {%- assign w = p.content | strip_html | number_of_words -%}
+                        {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
+                        {%- assign written = written | append: p.url | append: "|" -%}
+                        {%- assign count = count | plus: 1 -%}
+                        {%- assign full = p.title | default: p.name -%}
+                        {%- assign short = full | split: ":" | first -%}
+                        <li class="lvl3"><a href="{{ p.url | relative_url }}" title="{{ full | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ short }}</a></li>
+                      {%- endfor -%}
+                    {%- endfor -%}
+                  {%- endcapture -%}
+                  {%- if count > 0 -%}
+                    {%- assign gnum = g | split: "-" | first -%}
+                    {%- assign gnum_value = gnum | plus: 0 -%}
+                    {%- assign glabel = g -%}
+                    {%- if gnum_value > 0 -%}{%- assign glabel = g | remove_first: gnum | remove_first: "-" -%}{%- endif -%}
+                    <li class="lvl2 group"><details{% if page.path contains prefix %} open{% endif %}>
+                      <summary class="group-row"><span class="group-name">{{ glabel | replace: "-", " " | capitalize }}</span><span class="count">{{ count }}</span><span class="chev" aria-hidden="true"></span></summary>
+                      <ul>{{ group_items }}</ul>
+                    </details></li>
+                  {%- endif -%}
+                {%- endfor -%}
+              {%- endcapture -%}
+              {%- assign sub_items = sub_items | strip -%}
+              {%- if sub_items != "" -%}
+                <li class="sub-label">{{ sub | replace: "-", " " | capitalize }}</li>
+                {{ sub_items }}
+              {%- endif -%}
             {%- endfor -%}
           {%- endcapture -%}
           {%- assign items = items | strip -%}
