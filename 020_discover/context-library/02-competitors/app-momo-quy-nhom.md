@@ -22,7 +22,7 @@ These are MoMo's own guide images (cropped), not observed use.
 
 | | | |
 |---|---|---|
-| ![Group funds list with Tạo quỹ](../../../../assets/context-library/app-usage/momo-quy-nhom/01-fund-list-create.jpg) | ![New fund: contribute, remind, withdraw, pay](../../../../assets/context-library/app-usage/momo-quy-nhom/02-new-fund-actions.jpg) | ![Reminder to contribute](../../../../assets/context-library/app-usage/momo-quy-nhom/03-remind-to-contribute.jpg) |
+| ![Group funds list with Tạo quỹ](../../../assets/context-library/app-usage/momo-quy-nhom/01-fund-list-create.jpg) | ![New fund: contribute, remind, withdraw, pay](../../../assets/context-library/app-usage/momo-quy-nhom/02-new-fund-actions.jpg) | ![Reminder to contribute](../../../assets/context-library/app-usage/momo-quy-nhom/03-remind-to-contribute.jpg) |
 | 1. "Quỹ nhóm": your funds (a "Du lịch" travel fund, marked Chủ quỹ / fund owner) and the "+ Tạo quỹ" button | 2. A new fund: balance 0đ, actions Góp quỹ (contribute), Nhắc góp quỹ (remind), Rút quỹ (withdraw), Thanh toán & Chuyển tiền (pay from fund); member list with Mời bạn / Chia sẻ quỹ | 3. Nhắc góp quỹ highlighted; a reminder card "Cùng góp quỹ bạn nhé!" with a Góp quỹ button |
 
 ## How people use it
@@ -47,5 +47,5 @@ No recent App Store review (50 most recent, VN store) mentions Quỹ Nhóm. No f
 
 - Settle after vs fund first: this is the fund-first model, with MoMo's own tip that side cash still needs logging.
 - Scenario 3: MoMo frames reminders as removing the awkwardness of chasing.
-- Scenario 4 / [A08](../../../assumptions.md): full visibility of the fund to all members.
-- See also the [MoMo blog](../news/src-momo-blog-split-apps.md) and the [competitor scan](../../../competitor-scan.md).
+- Scenario 4 / [A08](../../assumptions.md): full visibility of the fund to all members.
+- See also the [MoMo blog](../04-news-and-surveys/src-momo-blog-split-apps.md) and the [competitor scan](competitor-scan.md).

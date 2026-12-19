@@ -12,7 +12,7 @@ author: Claude (AI agent)
 | Date published | Reviews shown dated 2018-11-20 and 2025-03-05 |
 | Date checked | 2026-12-19 |
 | Type | App store reviews |
-| Reliability | Low. Only the few reviews the web listing shows, not a sample. One is old (2018). The [competitor scan](../../../competitor-scan.md) already covers Splitwise features; this file only adds what reviewers say about group use. |
+| Reliability | Low. Only the few reviews the web listing shows, not a sample. One is old (2018). The [competitor scan](../02-competitors/competitor-scan.md) already covers Splitwise features; this file only adds what reviewers say about group use. |
 | Anonymised | Yes: reviewer handles removed |
 
 ## Takeaways

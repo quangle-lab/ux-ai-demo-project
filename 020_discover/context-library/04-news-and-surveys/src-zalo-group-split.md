@@ -28,4 +28,4 @@ author: Claude (AI agent)
 
 - Context §2 row "messaging in the group chat": the chat app itself now offers an even-split request. Interviews should check whether people know or use it.
 - Scenario 3 (settle in one round) and scenario 2 (by dish): even split only, as described.
-- **Enrich competitor scan:** the [competitor scan](../../../competitor-scan.md) lists "group chat" as not covered and found no ZaloPay split. This Zalo chat feature is a candidate row. To verify in the app.
+- **Enrich competitor scan:** the [competitor scan](../02-competitors/competitor-scan.md) lists "group chat" as not covered and found no ZaloPay split. This Zalo chat feature is a candidate row. To verify in the app.

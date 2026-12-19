@@ -11,7 +11,7 @@ Check every assumption against what we know. This skill links and judges evidenc
 
 - Follow `CLAUDE.md` and `010_setup/data-rules.md`.
 - Two kinds of source, never mixed up:
-  - **Desk research:** `020_discover/context-library/` and `020_discover/competitor-scan.md`. We don't know how these sources reached their conclusions, so they count up to Evidence 3 and can never contradict a row.
+  - **Desk research:** `020_discover/context-library/` (including `020_discover/context-library/02-competitors/competitor-scan.md`). We don't know how these sources reached their conclusions, so they count up to Evidence 3 and can never contradict a row.
   - **Our own notes:** `020_discover/interviews/P0x_notes.md`, `020_discover/insights.md`, `060_test/sessions/T0x_notes.md`. Only these reach 4–5 or contradict a row.
 - AI output and synthetic users are never evidence.
 - Never invent or paraphrase a quote into something the source doesn't say. Quote the note's words, under 25 words.

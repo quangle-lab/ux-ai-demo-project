@@ -36,7 +36,7 @@ By default, read `000_project-brief/brief.md` and `000_project-brief/context.md`
 | Source | How | Read for |
 |---|---|---|
 | Brief and context | local | Every row's quote. Always read. |
-| Project files | local | `010_setup/product-draft.md`, `020_discover/business-questions.md`: beliefs the team added |
+| Project files | local | `010_setup/product-draft.md`: beliefs the team added |
 | Team meetings | meeting connector | Beliefs the team says out loud |
 | Shared docs | Drive or Docs connector | Team drafts, mentor feedback |
 | Email or chat | Gmail or chat connector | Mentor or stakeholder messages |

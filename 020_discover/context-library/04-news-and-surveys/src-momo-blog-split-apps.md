@@ -24,7 +24,7 @@ author: Claude (AI agent)
 - Notes risks of link-based no-signup apps: anyone with the link can see the data.
 - Mentions that some domestic bank apps let you send a split-bill request, with support varying by bank (no bank named).
 - Cites a Zelle survey reported by Newsweek (June 2026) on Gen Z fronting money for friends and not being fully repaid. **Second-hand; not checked at the original.** Don't reuse the figure without opening the original.
-- Says non-MoMo users can contribute to a MoMo fund and all members see the fund's ins and outs (same claim already noted in the [competitor scan](../../../competitor-scan.md)).
+- Says non-MoMo users can contribute to a MoMo fund and all members see the fund's ins and outs (same claim already noted in the [competitor scan](../02-competitors/competitor-scan.md)).
 
 ## Could inform
 

@@ -5,7 +5,7 @@ description: Compares competitors on five axes (capture, joining, splitting, set
 
 # Competitor scan
 
-Find out what competitors offer and what they are building, so the builder can spot gaps. Results go in `020_discover/competitor-scan.md`.
+Find out what competitors offer and what they are building, so the builder can spot gaps. Results go in `020_discover/context-library/02-competitors/competitor-scan.md`.
 
 ## Rules
 

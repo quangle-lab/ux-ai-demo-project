@@ -19,32 +19,32 @@ A short summary of what the sources say, grouped by the brief's four scenarios. 
 
 ### Current workarounds and joining
 
-- **One person ends up keeping the books.** Even when the app supports sharing, the organiser or "treasurer" logs for everyone. ([Rick Steves forum](desk-research/app-usage/src-ricksteves-forum-non-app-member.md), [Splitwise reviews](desk-research/app-usage/src-splitwise-appstore-reviews.md), [Spliit](desk-research/app-usage/app-spliit.md), [Chia Tiền Nhóm](desk-research/app-usage/app-chia-tien-nhom.md), [spreadsheets](desk-research/app-usage/app-spreadsheet.md))
-- **Getting everyone to install or sign up is a common reason to drop an app.** Answers seen: join by link with no account (Spliit), a web view (Settle Up), a shared sheet, or pen and paper. ([Rick Steves forum](desk-research/app-usage/src-ricksteves-forum-non-app-member.md), [Splitwise reviews](desk-research/app-usage/src-splitwise-appstore-reviews.md), [Settle Up](desk-research/app-usage/app-settle-up.md), [Spliit](desk-research/app-usage/app-spliit.md))
-- **The group chat now has its own split.** Zalo's "Chia tiền nhóm" sends an even-split request per bill inside the chat. It isn't a running trip ledger. ([Zalo news](desk-research/news/src-zalo-group-split.md), [Zalo flow](desk-research/app-usage/app-zalo-chia-tien-nhom.md))
-- **Spreadsheets are the classic way.** One person owns the sheet. Sources describe it as hard to use on a phone and with no reminders. No Vietnamese source was found. ([spreadsheets](desk-research/app-usage/app-spreadsheet.md))
+- **One person ends up keeping the books.** Even when the app supports sharing, the organiser or "treasurer" logs for everyone. ([Rick Steves forum](03-user-voices/src-ricksteves-forum-non-app-member.md), [Splitwise reviews](03-user-voices/src-splitwise-appstore-reviews.md), [Spliit](02-competitors/app-spliit.md), [Chia Tiền Nhóm](02-competitors/app-chia-tien-nhom.md), [spreadsheets](02-competitors/app-spreadsheet.md))
+- **Getting everyone to install or sign up is a common reason to drop an app.** Answers seen: join by link with no account (Spliit), a web view (Settle Up), a shared sheet, or pen and paper. ([Rick Steves forum](03-user-voices/src-ricksteves-forum-non-app-member.md), [Splitwise reviews](03-user-voices/src-splitwise-appstore-reviews.md), [Settle Up](02-competitors/app-settle-up.md), [Spliit](02-competitors/app-spliit.md))
+- **The group chat now has its own split.** Zalo's "Chia tiền nhóm" sends an even-split request per bill inside the chat. It isn't a running trip ledger. ([Zalo news](04-news-and-surveys/src-zalo-group-split.md), [Zalo flow](02-competitors/app-zalo-chia-tien-nhom.md))
+- **Spreadsheets are the classic way.** One person owns the sheet. Sources describe it as hard to use on a phone and with no reminders. No Vietnamese source was found. ([spreadsheets](02-competitors/app-spreadsheet.md))
 
 ### Scenario 1: log a cost in seconds
 
-- Apps keep adding fast with a default ("paid by you, split equally") or by starting from who paid. ([Splitwise](desk-research/app-usage/app-splitwise.md), [Settle Up](desk-research/app-usage/app-settle-up.md))
-- A Vietnamese reviewer finds ticking every member for each expense tedious. ([Chia Tiền Nhóm](desk-research/app-usage/app-chia-tien-nhom.md))
+- Apps keep adding fast with a default ("paid by you, split equally") or by starting from who paid. ([Splitwise](02-competitors/app-splitwise.md), [Settle Up](02-competitors/app-settle-up.md))
+- A Vietnamese reviewer finds ticking every member for each expense tedious. ([Chia Tiền Nhóm](02-competitors/app-chia-tien-nhom.md))
 
 ### Scenario 2: split a meal by dish
 
-- Splitting by item is rarely offered. Splitwise puts it in the paid Pro plan; Zalo's request is even split only. ([competitor scan](../competitor-scan.md), [Splitwise](desk-research/app-usage/app-splitwise.md), [Zalo flow](desk-research/app-usage/app-zalo-chia-tien-nhom.md))
-- Even split versus by item is a social choice as well as a maths one: people stay silent or overpay for fear of looking petty. ([CafeF](desk-research/news/src-cafef-reunion-bill.md))
-- In a US survey, splitting fairly when friends have different spending priorities is a top stress point on group trips. ([Experian](desk-research/news/src-experian-group-travel-survey.md))
+- Splitting by item is rarely offered. Splitwise puts it in the paid Pro plan; Zalo's request is even split only. ([competitor scan](02-competitors/competitor-scan.md), [Splitwise](02-competitors/app-splitwise.md), [Zalo flow](02-competitors/app-zalo-chia-tien-nhom.md))
+- Even split versus by item is a social choice as well as a maths one: people stay silent or overpay for fear of looking petty. ([CafeF](04-news-and-surveys/src-cafef-reunion-bill.md))
+- In a US survey, splitting fairly when friends have different spending priorities is a top stress point on group trips. ([Experian](04-news-and-surveys/src-experian-group-travel-survey.md))
 
 ### Scenario 3: settle in one round
 
-- **Two models:** split later (log who paid, settle at the end) or pay in first (a group fund). MoMo suggests mixing them on trips. ([MoMo blog](desk-research/news/src-momo-blog-split-apps.md), [MoMo Quỹ Nhóm](desk-research/app-usage/app-momo-quy-nhom.md), [competitor scan](../competitor-scan.md))
-- **The payer finds chasing small debts awkward.** Built-in reminders are pitched as the fix. ([Tuổi Trẻ](desk-research/news/src-tuoitre-office-food-debts.md), [MoMo Quỹ Nhóm](desk-research/app-usage/app-momo-quy-nhom.md), [Chia Tiền Nhóm](desk-research/app-usage/app-chia-tien-nhom.md), [spreadsheets](desk-research/app-usage/app-spreadsheet.md))
-- **Taking turns to pay** is a way to settle without transfers. Settle Up builds it in as "who pays next". ([Rick Steves forum](desk-research/app-usage/src-ricksteves-forum-non-app-member.md), [Settle Up](desk-research/app-usage/app-settle-up.md))
+- **Two models:** split later (log who paid, settle at the end) or pay in first (a group fund). MoMo suggests mixing them on trips. ([MoMo blog](04-news-and-surveys/src-momo-blog-split-apps.md), [MoMo Quỹ Nhóm](02-competitors/app-momo-quy-nhom.md), [competitor scan](02-competitors/competitor-scan.md))
+- **The payer finds chasing small debts awkward.** Built-in reminders are pitched as the fix. ([Tuổi Trẻ](04-news-and-surveys/src-tuoitre-office-food-debts.md), [MoMo Quỹ Nhóm](02-competitors/app-momo-quy-nhom.md), [Chia Tiền Nhóm](02-competitors/app-chia-tien-nhom.md), [spreadsheets](02-competitors/app-spreadsheet.md))
+- **Taking turns to pay** is a way to settle without transfers. Settle Up builds it in as "who pays next". ([Rick Steves forum](03-user-voices/src-ricksteves-forum-non-app-member.md), [Settle Up](02-competitors/app-settle-up.md))
 
 ### Scenario 4: see your own share privately
 
-- In most products checked, every member sees every expense or fund transaction. ([competitor scan](../competitor-scan.md), [Splitwise](desk-research/app-usage/app-splitwise.md), [Settle Up](desk-research/app-usage/app-settle-up.md), [Spliit](desk-research/app-usage/app-spliit.md), [MoMo Quỹ Nhóm](desk-research/app-usage/app-momo-quy-nhom.md))
-- Tricount reviewers ask for a "my expenses only" view. This is a request, not evidence of a privacy need. ([Tricount](desk-research/app-usage/app-tricount.md))
+- In most products checked, every member sees every expense or fund transaction. ([competitor scan](02-competitors/competitor-scan.md), [Splitwise](02-competitors/app-splitwise.md), [Settle Up](02-competitors/app-settle-up.md), [Spliit](02-competitors/app-spliit.md), [MoMo Quỹ Nhóm](02-competitors/app-momo-quy-nhom.md))
+- Tricount reviewers ask for a "my expenses only" view. This is a request, not evidence of a privacy need. ([Tricount](02-competitors/app-tricount.md))
 
 ## Coverage map
 
@@ -52,61 +52,79 @@ Which products and workarounds each part of the library covers. A blank cell is 
 
 | Product or workaround | Market | Competitor scan (scores) | How it's used (flow, screenshots) | What users say |
 |---|---|---|---|---|
-| Splitwise | Global (US store) | ✓ | [app-splitwise](desk-research/app-usage/app-splitwise.md) | [US reviews](desk-research/app-usage/src-splitwise-appstore-reviews.md) |
-| Tricount | Global (US store) | ✓ | [app-tricount](desk-research/app-usage/app-tricount.md) | US reviews 2026 (in app file); older ones in scan |
-| Settle Up | Global (US store) | ✓ | [app-settle-up](desk-research/app-usage/app-settle-up.md) | US reviews 2025–26 (in app file) |
-| Spliit | Global (US store) | ✓ | [app-spliit](desk-research/app-usage/app-spliit.md) | 4 US reviews (in app file); GitHub issues in scan |
+| Splitwise | Global (US store) | ✓ | [app-splitwise](02-competitors/app-splitwise.md) | [US reviews](03-user-voices/src-splitwise-appstore-reviews.md) |
+| Tricount | Global (US store) | ✓ | [app-tricount](02-competitors/app-tricount.md) | US reviews 2026 (in app file); older ones in scan |
+| Settle Up | Global (US store) | ✓ | [app-settle-up](02-competitors/app-settle-up.md) | US reviews 2025–26 (in app file) |
+| Spliit | Global (US store) | ✓ | [app-spliit](02-competitors/app-spliit.md) | 4 US reviews (in app file); GitHub issues in scan |
 | Splid | Global | ✓ | | Reviews in scan only |
-| Chia Tiền Nhóm | Vietnam | ✓ | [app-chia-tien-nhom](desk-research/app-usage/app-chia-tien-nhom.md) | VN reviews 2026 (in app file) |
-| MoMo Quỹ Nhóm | Vietnam | ✓ | [app-momo-quy-nhom](desk-research/app-usage/app-momo-quy-nhom.md) | None found |
+| Chia Tiền Nhóm | Vietnam | ✓ | [app-chia-tien-nhom](02-competitors/app-chia-tien-nhom.md) | VN reviews 2026 (in app file) |
+| MoMo Quỹ Nhóm | Vietnam | ✓ | [app-momo-quy-nhom](02-competitors/app-momo-quy-nhom.md) | None found |
 | Techcombank group fund | Vietnam | ✓ | | |
-| Zalo "Chia tiền nhóm" | Vietnam | | [app-zalo-chia-tien-nhom](desk-research/app-usage/app-zalo-chia-tien-nhom.md) (no screenshot) | None found |
-| Other bank split-bill requests | Vietnam | | | Mentioned in [MoMo blog](desk-research/news/src-momo-blog-split-apps.md) and [Tuổi Trẻ](desk-research/news/src-tuoitre-office-food-debts.md), no bank named |
-| Spreadsheets | Outside VN | | [app-spreadsheet](desk-research/app-usage/app-spreadsheet.md) | 1 first-person article (in app file) |
-| Pen and paper, memory | US | | | [Rick Steves forum](desk-research/app-usage/src-ricksteves-forum-non-app-member.md), [Experian](desk-research/news/src-experian-group-travel-survey.md) |
-| Taking turns to pay | US | | Settle Up's "who pays next" | [Rick Steves forum](desk-research/app-usage/src-ricksteves-forum-non-app-member.md) |
+| Zalo "Chia tiền nhóm" | Vietnam | | [app-zalo-chia-tien-nhom](02-competitors/app-zalo-chia-tien-nhom.md) (no screenshot) | None found |
+| Other bank split-bill requests | Vietnam | | | Mentioned in [MoMo blog](04-news-and-surveys/src-momo-blog-split-apps.md) and [Tuổi Trẻ](04-news-and-surveys/src-tuoitre-office-food-debts.md), no bank named |
+| Spreadsheets | Outside VN | | [app-spreadsheet](02-competitors/app-spreadsheet.md) | 1 first-person article (in app file) |
+| Pen and paper, memory | US | | | [Rick Steves forum](03-user-voices/src-ricksteves-forum-non-app-member.md), [Experian](04-news-and-surveys/src-experian-group-travel-survey.md) |
+| Taking turns to pay | US | | Settle Up's "who pays next" | [Rick Steves forum](03-user-voices/src-ricksteves-forum-non-app-member.md) |
 
 Left out of the scan on purpose: Ví Ting (listing last updated February 2025) and ZaloPay (no split feature found).
 
 ## Source index
 
+The library has four folders, one per kind of source:
+
+```text
+context-library/
+  README.md                 this page
+  01-product-context/       the course's brief and context, summarised
+  02-competitors/           the competitor scan, plus one file per product or workaround
+  03-user-voices/           forum threads and review sets
+  04-news-and-surveys/      articles, vendor blogs and surveys
+```
+
+Screenshots for `02-competitors/` live in [`assets/context-library/app-usage/`](../../assets/context-library/app-usage/). They are vendor marketing or guide images, not observed use.
+
 All library files were checked on 2026-12-19. The competitor scan was checked on 2026-12-16. Reliability is copied from each file's header; "features / real use" means the vendor's own material is fair for what the app offers but staged for how people use it.
 
-### Project material and competitors
+### 01 · Product context
 
 | File | Type | Origin | Market | Reliability | Good for |
 |---|---|---|---|---|---|
-| [product-context.md](product-context/product-context.md) | Project's own material | [brief](../../000_project-brief/brief.md), [context](../../000_project-brief/context.md) | n.a. | Hypotheses only | Scenarios, hard cases, starting hypotheses |
-| [competitor-scan.md](../competitor-scan.md) | Competitor analysis (kept in `020_discover/`) | Official pages and store listings | VN + global | Marketing pages, not hands-on | Scores on capture, joining, splitting, settling up and privacy for 8 products; direction; complaints |
+| [product-context.md](01-product-context/product-context.md) | Project's own material | [brief](../../000_project-brief/brief.md), [context](../../000_project-brief/context.md) | n.a. | Hypotheses only | Scenarios, hard cases, starting hypotheses |
 
-### How people use apps (`desk-research/app-usage/`)
+No PRD, past research, reviews or tickets exist for this project yet. Add them here, one file each, if any turn up.
 
-One file per app with official screenshots and the flow step by step, plus forum threads and review sets. Screenshots live in [`assets/context-library/app-usage/`](../../assets/context-library/app-usage/). They are vendor marketing or guide images, not observed use.
+### 02 · Competitors
 
-| File | Type | Origin | Market | Reliability | Good for | Anonymised |
-|---|---|---|---|---|---|---|
-| [app-zalo-chia-tien-nhom.md](desk-research/app-usage/app-zalo-chia-tien-nhom.md) | News description of the flow; no screenshot | [znews.vn](https://znews.vn/nhung-cap-nhat-quan-trong-tren-zalo-trong-thang-2-post1625524.html) | Vietnam | Medium; not checked in app | Zalo in-chat even-split request, step by step. Pairs with the Zalo news file. | n.a. |
-| [app-momo-quy-nhom.md](desk-research/app-usage/app-momo-quy-nhom.md) | Vendor guide screenshots (3) + guide | [momo.vn](https://www.momo.vn/tai-chinh/quy-nhom) | Vietnam | Medium flow (2024 images) / low real use | Fund-first flow: create, invite, top up, remind; full visibility | y (account photo and name cropped out) |
-| [app-chia-tien-nhom.md](desk-research/app-usage/app-chia-tien-nhom.md) | Store screenshots (4) + VN reviews | [App Store VN](https://apps.apple.com/vn/app/id1665079610) | Vietnam | Medium features / low real use | Vietnamese trip app: per-member balances, payment suggestions, reminders | y (no reviewer names) |
-| [app-splitwise.md](desk-research/app-usage/app-splitwise.md) | Store screenshots (5) + listing | [App Store](https://apps.apple.com/us/app/splitwise/id458023433) | Global (US store) | Medium features / low real use | Default equal split, edit history, record a payment; itemising is paid. Pairs with the Splitwise reviews file. | y (no reviewer names) |
-| [app-tricount.md](desk-research/app-usage/app-tricount.md) | Store screenshots (4) + US reviews | [App Store](https://apps.apple.com/us/app/tricount/id349866256) | Global (US store) | Medium features / low real use | Weights per person, multi-currency; users ask for a "my expenses" view | y (no reviewer names) |
-| [app-settle-up.md](desk-research/app-usage/app-settle-up.md) | Store screenshots (5) + US reviews | [App Store](https://apps.apple.com/app/id737534985) | Global (US store) | Medium features / low real use | "Who pays next" (taking turns), minimise debts, paid receipts | y (no reviewer names) |
-| [app-spliit.md](desk-research/app-usage/app-spliit.md) | Store screenshots (4) + US reviews | [App Store](https://apps.apple.com/app/id6737742507) | Global (US store) | Medium features / low real use (4 reviews) | No-account link groups; anyone with the link can edit | y (no reviewer names) |
-| [app-spreadsheet.md](desk-research/app-usage/app-spreadsheet.md) | Add-on listing screenshots (2) + how-to + first-person article | [Workspace Marketplace](https://workspace.google.com/marketplace/app/splitsheet/704628576470), [chandoo.org](https://chandoo.org/wp/how-to-sharing-trip-expenses-using-excel), [androidauthority.com](https://www.androidauthority.com/excel-sheets-vs-splitwise-3493094/) | Outside VN | Low–medium | The classic way: one person's sheet, row per expense, formulas; hard on a phone | y (profile photo and URL cropped; author name not used) |
-| [src-ricksteves-forum-non-app-member.md](desk-research/app-usage/src-ricksteves-forum-non-app-member.md) | Forum thread | [community.ricksteves.com](https://community.ricksteves.com/travel-forum/tech-tips/recommendations-for-expense-sharing-apps-but-there-s-a-catch) | US/EU travel | Low | Members who won't install an app; taking turns to pay | y (usernames removed) |
-| [src-splitwise-appstore-reviews.md](desk-research/app-usage/src-splitwise-appstore-reviews.md) | App store reviews | [apps.apple.com](https://apps.apple.com/us/app/splitwise/id458023433) | US | Low (few reviews, one from 2018) | Family bookkeeper; sign-up friction; itemising | y (handles removed) |
-
-### News, blogs and surveys (`desk-research/news/`)
+The scan scores each product; the `app-*` files show how each one is used, step by step, with official screenshots.
 
 | File | Type | Origin | Market | Reliability | Good for | Anonymised |
 |---|---|---|---|---|---|---|
-| [src-momo-blog-split-apps.md](desk-research/news/src-momo-blog-split-apps.md) | Vendor blog | [momo.vn](https://www.momo.vn/tai-chinh/blog/app-chia-tien-5307) | Vietnam | Low–medium (favours MoMo) | Pay-in-first vs split-later framing, deposit risk | n.a. |
-| [src-cafef-reunion-bill.md](desk-research/news/src-cafef-reunion-bill.md) | Lifestyle article | [cafef.vn](https://cafef.vn/vi-sao-bay-gio-nhieu-nguoi-di-hop-lop-lai-chia-hoa-don-rach-roi-188261019085955528.chn) | Vietnam | Low (opinion, no data) | Even split vs by-item as a social choice; fear of looking petty | y (author omitted) |
-| [src-tuoitre-office-food-debts.md](desk-research/news/src-tuoitre-office-food-debts.md) | Reader column | [tuoitre.vn](https://tuoitre.vn/dat-do-an-gium-ca-phong-toi-met-moi-vi-sau-do-phai-di-doi-no-nhung-khoan-vat-vai-chuc-ngan-10026111520333159.htm) | Vietnam | Low–medium (one person's account) | Colleague payer chasing small debts; reminders | y (author removed) |
-| [src-zalo-group-split.md](desk-research/news/src-zalo-group-split.md) | Product-update news | [znews.vn](https://znews.vn/nhung-cap-nhat-quan-trong-tren-zalo-trong-thang-2-post1625524.html) | Vietnam | Medium; not checked in app | Zalo's in-chat even-split request. Pairs with the Zalo app-usage file. | n.a. |
-| [src-experian-group-travel-survey.md](desk-research/news/src-experian-group-travel-survey.md) | Commissioned survey | [experian.com](https://www.experian.com/blogs/ask-experian/survey-financial-stress-of-traveling-with-friends/) | US | Medium-low (US sample, method partly shown) | Size of money stress on friend trips; age and tracking habits | n.a. |
+| [competitor-scan.md](02-competitors/competitor-scan.md) | Competitor analysis | Official pages and store listings | VN + global | Marketing pages, not hands-on | Scores on capture, joining, splitting, settling up and privacy for 8 products; direction; complaints | n.a. |
+| [app-zalo-chia-tien-nhom.md](02-competitors/app-zalo-chia-tien-nhom.md) | News description of the flow; no screenshot | [znews.vn](https://znews.vn/nhung-cap-nhat-quan-trong-tren-zalo-trong-thang-2-post1625524.html) | Vietnam | Medium; not checked in app | Zalo in-chat even-split request, step by step. Pairs with the Zalo news file. | n.a. |
+| [app-momo-quy-nhom.md](02-competitors/app-momo-quy-nhom.md) | Vendor guide screenshots (3) + guide | [momo.vn](https://www.momo.vn/tai-chinh/quy-nhom) | Vietnam | Medium flow (2024 images) / low real use | Fund-first flow: create, invite, top up, remind; full visibility | y (account photo and name cropped out) |
+| [app-chia-tien-nhom.md](02-competitors/app-chia-tien-nhom.md) | Store screenshots (4) + VN reviews | [App Store VN](https://apps.apple.com/vn/app/id1665079610) | Vietnam | Medium features / low real use | Vietnamese trip app: per-member balances, payment suggestions, reminders | y (no reviewer names) |
+| [app-splitwise.md](02-competitors/app-splitwise.md) | Store screenshots (5) + listing | [App Store](https://apps.apple.com/us/app/splitwise/id458023433) | Global (US store) | Medium features / low real use | Default equal split, edit history, record a payment; itemising is paid. Pairs with the Splitwise reviews file. | y (no reviewer names) |
+| [app-tricount.md](02-competitors/app-tricount.md) | Store screenshots (4) + US reviews | [App Store](https://apps.apple.com/us/app/tricount/id349866256) | Global (US store) | Medium features / low real use | Weights per person, multi-currency; users ask for a "my expenses" view | y (no reviewer names) |
+| [app-settle-up.md](02-competitors/app-settle-up.md) | Store screenshots (5) + US reviews | [App Store](https://apps.apple.com/app/id737534985) | Global (US store) | Medium features / low real use | "Who pays next" (taking turns), minimise debts, paid receipts | y (no reviewer names) |
+| [app-spliit.md](02-competitors/app-spliit.md) | Store screenshots (4) + US reviews | [App Store](https://apps.apple.com/app/id6737742507) | Global (US store) | Medium features / low real use (4 reviews) | No-account link groups; anyone with the link can edit | y (no reviewer names) |
+| [app-spreadsheet.md](02-competitors/app-spreadsheet.md) | Add-on listing screenshots (2) + how-to + first-person article | [Workspace Marketplace](https://workspace.google.com/marketplace/app/splitsheet/704628576470), [chandoo.org](https://chandoo.org/wp/how-to-sharing-trip-expenses-using-excel), [androidauthority.com](https://www.androidauthority.com/excel-sheets-vs-splitwise-3493094/) | Outside VN | Low–medium | The classic way: one person's sheet, row per expense, formulas; hard on a phone | y (profile photo and URL cropped; author name not used) |
 
-No PRD, past research, reviews or tickets exist for this project yet. Add them under "Project material", one file each, if any turn up.
+### 03 · User voices
+
+| File | Type | Origin | Market | Reliability | Good for | Anonymised |
+|---|---|---|---|---|---|---|
+| [src-ricksteves-forum-non-app-member.md](03-user-voices/src-ricksteves-forum-non-app-member.md) | Forum thread | [community.ricksteves.com](https://community.ricksteves.com/travel-forum/tech-tips/recommendations-for-expense-sharing-apps-but-there-s-a-catch) | US/EU travel | Low | Members who won't install an app; taking turns to pay | y (usernames removed) |
+| [src-splitwise-appstore-reviews.md](03-user-voices/src-splitwise-appstore-reviews.md) | App store reviews | [apps.apple.com](https://apps.apple.com/us/app/splitwise/id458023433) | US | Low (few reviews, one from 2018) | Family bookkeeper; sign-up friction; itemising | y (handles removed) |
+
+### 04 · News and surveys
+
+| File | Type | Origin | Market | Reliability | Good for | Anonymised |
+|---|---|---|---|---|---|---|
+| [src-momo-blog-split-apps.md](04-news-and-surveys/src-momo-blog-split-apps.md) | Vendor blog | [momo.vn](https://www.momo.vn/tai-chinh/blog/app-chia-tien-5307) | Vietnam | Low–medium (favours MoMo) | Pay-in-first vs split-later framing, deposit risk | n.a. |
+| [src-cafef-reunion-bill.md](04-news-and-surveys/src-cafef-reunion-bill.md) | Lifestyle article | [cafef.vn](https://cafef.vn/vi-sao-bay-gio-nhieu-nguoi-di-hop-lop-lai-chia-hoa-don-rach-roi-188261019085955528.chn) | Vietnam | Low (opinion, no data) | Even split vs by-item as a social choice; fear of looking petty | y (author omitted) |
+| [src-tuoitre-office-food-debts.md](04-news-and-surveys/src-tuoitre-office-food-debts.md) | Reader column | [tuoitre.vn](https://tuoitre.vn/dat-do-an-gium-ca-phong-toi-met-moi-vi-sau-do-phai-di-doi-no-nhung-khoan-vat-vai-chuc-ngan-10026111520333159.htm) | Vietnam | Low–medium (one person's account) | Colleague payer chasing small debts; reminders | y (author removed) |
+| [src-zalo-group-split.md](04-news-and-surveys/src-zalo-group-split.md) | Product-update news | [znews.vn](https://znews.vn/nhung-cap-nhat-quan-trong-tren-zalo-trong-thang-2-post1625524.html) | Vietnam | Medium; not checked in app | Zalo's in-chat even-split request. Pairs with the Zalo app-usage file. | n.a. |
+| [src-experian-group-travel-survey.md](04-news-and-surveys/src-experian-group-travel-survey.md) | Commissioned survey | [experian.com](https://www.experian.com/blogs/ask-experian/survey-financial-stress-of-traveling-with-friends/) | US | Medium-low (US sample, method partly shown) | Size of money stress on friend trips; age and tracking habits | n.a. |
 
 ## Gaps and to check
 
@@ -146,8 +164,9 @@ The competitor scan was checked three days before the library. To bring it up to
 
 1. Public sources only. Never paste participant data or private work material here (see [data rules](../../010_setup/data-rules.md)).
 2. One file per source, with the header table: source URL, publisher, date published, date checked, type, reliability, anonymised.
-   - Articles, blogs, surveys: `desk-research/news/src-<short-slug>.md`.
-   - How an app is used: `desk-research/app-usage/app-<slug>.md` (one per app; sections Screenshots, How people use it, What users say, Could inform). Forum threads and review sets about using apps: `desk-research/app-usage/src-<short-slug>.md`.
+   - How a product or workaround is used: `02-competitors/app-<slug>.md` (one per product; sections Screenshots, How people use it, What users say, Could inform). Scores stay in `02-competitors/competitor-scan.md`.
+   - Forum threads and review sets: `03-user-voices/src-<short-slug>.md`.
+   - Articles, blogs, surveys: `04-news-and-surveys/src-<short-slug>.md`.
    - Screenshots: only from official sources (store listing, vendor site or guide), saved in `assets/context-library/app-usage/<slug>/NN-short-name.ext`, under 1 MB. Crop or drop anything showing a real person's name, photo, phone, account number or payment QR. Say in the caption that it's a vendor image, not observed use.
 3. Takeaways in your own words, at most one short quote. No numbers the source doesn't state.
 4. End with "Could inform": which scenario, hard case or context row it relates to.
@@ -176,3 +195,4 @@ The competitor scan was checked three days before the library. To bring it up to
 | 2026-12-19 | `app-spliit.md` | No-account link model and its privacy trade-off |
 | 2026-12-19 | `app-spreadsheet.md` | Spreadsheets (Sheets, Excel) as the classic way, at the builder's request; no VN source found |
 | 2026-12-20 | `README.md` | Restructured for team and head-of-product review: summary, coverage map, gaps vs competitor scan |
+| 2026-12-20 | all files | Reorganised into `01-product-context/`, `02-competitors/` (competitor scan moved in from `020_discover/`), `03-user-voices/` and `04-news-and-surveys/` at the builder's request; links updated |

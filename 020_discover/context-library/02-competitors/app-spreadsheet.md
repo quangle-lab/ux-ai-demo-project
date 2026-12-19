@@ -22,9 +22,9 @@ Neither Google's nor Microsoft's own template galleries showed an official image
 
 | |
 |---|
-| ![SplitSheet: one row per expense with payer and tick boxes per person, settlement summary on the right](../../../../assets/context-library/app-usage/spreadsheet/01-splitsheet-row-per-expense.png) |
+| ![SplitSheet: one row per expense with payer and tick boxes per person, settlement summary on the right](../../../assets/context-library/app-usage/spreadsheet/01-splitsheet-row-per-expense.png) |
 | 1. SplitSheet add-on in Google Sheets: one row per expense (date, expense, amount, paid by, category), a tick box per person for who shares it, a per-person share column, a "Settled directly" box, and a settlement summary (who pays whom, total paid per person). |
-| ![SplitExpense: balance table per person, then one block of rows per payer](../../../../assets/context-library/app-usage/spreadsheet/02-splitexpense-balances-per-payer.png) |
+| ![SplitExpense: balance table per person, then one block of rows per payer](../../../assets/context-library/app-usage/spreadsheet/02-splitexpense-balances-per-payer.png) |
 | 2. SplitExpense add-on: a summary table (name, symbol, dates present, used, paid, balance in red if owed), then one block of rows per payer (item, price, users, price per person, date). "Users" are letters, `*` for the whole group; two people have a date to show they joined late. Cropped to remove the account photo and document URL. |
 
 **Placeholder for the builder:** add a screenshot of your own (or a participant's, with permission and blurred) trip sheet with made-up data, to show a real Vietnamese example.
@@ -48,15 +48,15 @@ What the sources say spreadsheets don't do well:
 
 ## What users say
 
-- The Android Authority author (8 friends, a trip abroad) moved from Excel/Sheets to Splitwise for the phone, the automatic balances and the reminders, then noted Splitwise only works if everyone installs it. That's the same trade-off as in the [Rick Steves thread](src-ricksteves-forum-non-app-member.md), where one reply suggests pen and paper for a 4-person trip.
+- The Android Authority author (8 friends, a trip abroad) moved from Excel/Sheets to Splitwise for the phone, the automatic balances and the reminders, then noted Splitwise only works if everyone installs it. That's the same trade-off as in the [Rick Steves thread](../03-user-voices/src-ricksteves-forum-non-app-member.md), where one reply suggests pen and paper for a 4-person trip.
 - No Vietnamese forum post or guide on a trip-splitting sheet could be found or opened. Searches for "file excel chia tiền du lịch" and "chia tiền google sheet" returned only general Excel guides, a trip-itinerary template and the add-ons above.
 
 ## Could inform
 
-- [Context §2](../../../../000_project-brief/context.md), row "Ghi chú hoặc bảng tính của một người": sources agree one person builds and keeps the sheet; whether others ever add rows is open.
-- Scenario 1 (log in seconds on the go): spreadsheets are described as painful on a phone. [A12](../../../assumptions.md) (one person logs everything).
-- Scenario 3 (settle in one round): balances are easy, the fewest-transfers list is not. [A16](../../../assumptions.md).
+- [Context §2](../../../000_project-brief/context.md), row "Ghi chú hoặc bảng tính của một người": sources agree one person builds and keeps the sheet; whether others ever add rows is open.
+- Scenario 1 (log in seconds on the go): spreadsheets are described as painful on a phone. [A12](../../assumptions.md) (one person logs everything).
+- Scenario 3 (settle in one round): balances are easy, the fewest-transfers list is not. [A16](../../assumptions.md).
 - Scenario 3: the payer's burden of chasing people.
-- Members who won't install an app: a shared sheet needs no new app. [A11](../../../assumptions.md).
-- Hard case "vắng một phần chuyến": handled by hand with date ranges. [A17](../../../assumptions.md).
+- Members who won't install an app: a shared sheet needs no new app. [A11](../../assumptions.md).
+- Hard case "vắng một phần chuyến": handled by hand with date ranges. [A17](../../assumptions.md).
 - Interview prompt idea (past event): "On your last trip, did anyone keep a sheet? Who made it, who added rows, and when did they stop?"

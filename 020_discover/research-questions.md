@@ -9,7 +9,7 @@ One research question for each of the three assumptions the builder chose in the
 
 Each question is written so the answer could go either way. None of them names a solution.
 
-**Scope:** still open in [business-questions.md](business-questions.md). All three questions fit option A (where settling goes wrong) and option B (what the payer carries).
+**Scope:** still open. All three questions fit option A (where settling goes wrong) and option B (what the payer carries).
 
 ## Tracking
 

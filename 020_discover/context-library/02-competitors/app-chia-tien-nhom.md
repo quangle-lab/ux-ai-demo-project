@@ -22,12 +22,12 @@ These are the developer's App Store marketing images, not observed use.
 
 | | | | |
 |---|---|---|---|
-| ![Trip group overview with balances](../../../../assets/context-library/app-usage/chia-tien-nhom/01-group-overview.png) | ![Add expense split among members](../../../../assets/context-library/app-usage/chia-tien-nhom/02-add-expense.png) | ![Trip activity feed](../../../../assets/context-library/app-usage/chia-tien-nhom/03-activity-feed.png) | ![Payment suggestions](../../../../assets/context-library/app-usage/chia-tien-nhom/04-payment-suggestions.png) |
+| ![Trip group overview with balances](../../../assets/context-library/app-usage/chia-tien-nhom/01-group-overview.png) | ![Add expense split among members](../../../assets/context-library/app-usage/chia-tien-nhom/02-add-expense.png) | ![Trip activity feed](../../../assets/context-library/app-usage/chia-tien-nhom/03-activity-feed.png) | ![Payment suggestions](../../../assets/context-library/app-usage/chia-tien-nhom/04-payment-suggestions.png) |
 | 1. "Đà Nẵng Trip 3N2Đ": group total 12,025,000đ, buttons for split suggestion, debt reminder, Excel/PDF report, photo library; each member's + or − balance. An eye icon (top right) may hide amounts; not stated. | 2. Add expense: amount, title ("Bánh mì…"), who paid, "chi tiêu cho" 3 people at 25,000đ each, edit per person | 3. Trip activity: dated list of expenses, each with "chi bởi" (paid by) and amount, including a transfer between two members | 4. "Gợi ý chia tiền": suggested transfers (who pays whom, how much), tick each as done |
 
 ## How people use it
 
-1. Create a trip group and invite friends (QR, per [competitor scan](../../../competitor-scan.md)). Account needs not stated.
+1. Create a trip group and invite friends (QR, per [competitor scan](competitor-scan.md)). Account needs not stated.
 2. Log each expense: amount, title, who paid, who it's for. Split is automatic and equal by default; amounts per person can be edited (screenshot 2).
 3. The group screen shows the total and each member's balance.
 4. "Gợi ý chia tiền" suggests who transfers to whom; "Thông báo nhắc nợ" sends reminders. Members tick payments as done.
@@ -44,7 +44,7 @@ From recent VN App Store reviews (Nov–Dec 2026), anonymised:
 
 ## Could inform
 
-- [A12](../../../assumptions.md): reviewers frame it as a tool for the group's treasurer.
+- [A12](../../assumptions.md): reviewers frame it as a tool for the group's treasurer.
 - Scenario 1: per-expense member selection is a friction point (review).
 - Scenario 3: built-in debt reminders, so the payer doesn't chase in person.
 - The only Vietnamese trip-split app in the library with trip-specific screenshots.
