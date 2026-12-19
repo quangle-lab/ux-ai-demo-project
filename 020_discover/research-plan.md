@@ -31,7 +31,7 @@ Status: **Not started** → **Scheduled** → **Done**, or **Dropped** with a re
 | # | Step | Serves | Effort | Planned date | Status |
 |---|---|---|---|---|---|
 | 1 | Recruit 2 participants (message below) | All | 1 h, plus waiting for replies | 2026-12-19 to 2026-12-21 | Not started |
-| 2 | Write the interview plan and draft questions in [interviews/guide.md](interviews/guide.md) | All | 2 h | 2026-12-20 | Not started |
+| 2 | Write the interview plan and draft questions in [interviews/guide.md](interviews/guide.md) | All | 2 h | 2026-12-20 | Done (draft, 2026-12-19) |
 | 3 | App check: try Zalo's split, Splitwise and Chia Tiền Nhóm hands-on with made-up data. Note who can add costs and what others see. | RQ2 | 2–3 h | 2026-12-21 | Not started |
 | 4 | Interview P01 (payer or bookkeeper), with artefact review if they agree | RQ1–3 | 45–60 min, plus 30 min notes | 2026-12-22 | Not started |
 | 5 | Interview P02 (regular member), with artefact review if they agree | RQ1–3 | 45–60 min, plus 30 min notes | 2026-12-23 | Not started |
