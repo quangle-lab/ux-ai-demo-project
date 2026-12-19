@@ -94,14 +94,15 @@ details[open] > summary .chev { transform: rotate(45deg); }
 .pages .lvl2 { padding-left: 12px; }
 .sub-label { padding: 8px 10px 2px; font-size: 12px; color: var(--fg-muted); }
 .group-row {
-  display: flex; align-items: baseline; gap: 8px;
-  padding: 5px 10px; border-radius: 6px; font-size: 14px; line-height: 1.45;
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 7px 10px; border-radius: 6px; font-size: 14px; font-weight: 600; line-height: 1.45;
   cursor: pointer; list-style: none;
 }
 .group-row::-webkit-details-marker { display: none; }
+.group-row::marker { content: ""; }
 .group-row:hover { background: var(--bg-subtle); }
 .group-name { flex: 1; }
-.group-row .count { font-size: 12px; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
+.group-row .count { font-family: var(--mono); font-size: .85em; font-weight: 400; color: var(--fg-muted); font-variant-numeric: tabular-nums; }
 .pages .group ul { margin: 2px 0 6px 10px; padding-left: 8px; border-left: 1px solid var(--border); }
 .num { font-family: var(--mono); font-size: .85em; color: var(--fg-muted); margin-right: 8px; font-variant-numeric: tabular-nums; }
 
