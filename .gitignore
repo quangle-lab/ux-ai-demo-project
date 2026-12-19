@@ -33,3 +33,6 @@
 # Personal editor state and logs
 .obsidian/workspace*.json
 *.log
+
+# Personal notes and open questions (not shared)
+questions.md

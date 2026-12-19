@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Rick Steves travel forum: expense-sharing app when one traveller won't install it
 
 | | |

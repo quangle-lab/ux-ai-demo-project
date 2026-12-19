@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Chia Tiền Nhóm – Trip & Fun: how people use it
 
 | | |
@@ -41,5 +46,5 @@ From recent VN App Store reviews (Nov–Dec 2026), anonymised:
 
 - [A12](../../../assumptions.md): reviewers frame it as a tool for the group's treasurer.
 - Scenario 1: per-expense member selection is a friction point (review).
-- Scenario 3 / [A05](../../../assumptions.md): built-in debt reminders, so the payer doesn't chase in person.
+- Scenario 3: built-in debt reminders, so the payer doesn't chase in person.
 - The only Vietnamese trip-split app in the library with trip-specific screenshots.

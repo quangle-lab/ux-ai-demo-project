@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Tuổi Trẻ: Đặt đồ ăn giùm cả phòng, tôi mệt mỏi vì sau đó phải đi 'đòi nợ'
 
 | | |

@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # CafeF: Vì sao bây giờ nhiều người đi họp lớp lại chia hóa đơn rạch ròi?
 
 | | |

@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Business questions
 
 The main question this phase should answer, and its scope. A good main question doesn't name a solution: no app, feature or "how might we build".

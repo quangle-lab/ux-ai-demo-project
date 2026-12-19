@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-16
+author: Claude (AI agent)
+---
+
 # Competitor scan
 
 Checked on 2026-12-16 from official pages and store listings. No app was used hands-on, so there are no step counts or timings.

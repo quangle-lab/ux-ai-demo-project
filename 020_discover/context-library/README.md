@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Context library
 
 Everything we know about the problem space before and outside our own interviews: the course's product context and public sources. One file per source, each with where it came from and when it was checked.

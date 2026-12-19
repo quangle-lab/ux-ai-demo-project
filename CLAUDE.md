@@ -20,6 +20,21 @@ Rules for any AI agent working in this repo. For orientation, read [README.md](R
 - Never invent participants, quotes, numbers or test results. If something is missing, say so and leave a placeholder.
 - Interview questions ask about real past events ("On your last trip…"), not opinions or hypotheticals.
 
+## Metadata
+
+- Every research file and generated document starts with Obsidian properties (YAML front matter):
+
+  ```yaml
+  ---
+  date_checked: 2026-12-19
+  author: Claude (AI agent)
+  ---
+  ```
+
+- `date_checked`: the day the content was last checked against its sources, as `YYYY-MM-DD`. Update it when you re-check.
+- `author`: who wrote the file. Agents write `Claude (AI agent)`; files the builder writes use the builder's name or handle.
+- Keep any existing properties (such as `title`) and add these two.
+
 ## The builder decides
 
 - The target group, the solution form, which hard cases to solve and which concept to pick are the builder's calls.

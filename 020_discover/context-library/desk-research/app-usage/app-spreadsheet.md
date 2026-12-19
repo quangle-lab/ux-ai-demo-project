@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Spreadsheets (Google Sheets, Excel): how people use them
 
 | | |
@@ -51,7 +56,7 @@ What the sources say spreadsheets don't do well:
 - [Context §2](../../../../000_project-brief/context.md), row "Ghi chú hoặc bảng tính của một người": sources agree one person builds and keeps the sheet; whether others ever add rows is open.
 - Scenario 1 (log in seconds on the go): spreadsheets are described as painful on a phone. [A12](../../../assumptions.md) (one person logs everything).
 - Scenario 3 (settle in one round): balances are easy, the fewest-transfers list is not. [A16](../../../assumptions.md).
-- Payer's burden of chasing people: [A05](../../../assumptions.md).
+- Scenario 3: the payer's burden of chasing people.
 - Members who won't install an app: a shared sheet needs no new app. [A11](../../../assumptions.md).
 - Hard case "vắng một phần chuyến": handled by hand with date ranges. [A17](../../../assumptions.md).
 - Interview prompt idea (past event): "On your last trip, did anyone keep a sheet? Who made it, who added rows, and when did they stop?"

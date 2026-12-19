@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # Experian survey: how travelers handle group vacation costs
 
 | | |

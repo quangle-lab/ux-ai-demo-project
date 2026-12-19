@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # MoMo blog: App chia tiền nhóm, 10 lựa chọn
 
 | | |

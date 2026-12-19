@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-19
+author: Claude (AI agent)
+---
+
 # MoMo Quỹ Nhóm: how people use it
 
 | | |
@@ -40,7 +45,7 @@ No recent App Store review (50 most recent, VN store) mentions Quỹ Nhóm. No f
 
 ## Could inform
 
-- [A15](../../../assumptions.md) (settle after vs fund first): this is the fund-first model, with MoMo's own tip that side cash still needs logging.
-- [A05](../../../assumptions.md): MoMo frames reminders as removing the awkwardness of chasing.
+- Settle after vs fund first: this is the fund-first model, with MoMo's own tip that side cash still needs logging.
+- Scenario 3: MoMo frames reminders as removing the awkwardness of chasing.
 - Scenario 4 / [A08](../../../assumptions.md): full visibility of the fund to all members.
 - See also the [MoMo blog](../news/src-momo-blog-split-apps.md) and the [competitor scan](../../../competitor-scan.md).
