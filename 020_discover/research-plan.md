@@ -4,7 +4,6 @@ author: Claude (AI agent)
 status: draft
 ---
 
-# Research plan
 
 How we answer each [research question](research-questions.md), and which decision each answer serves. The methods and the number of interviews are the builder's choices (2026-12-19). Dates are proposals: move them to fit your week.
 
