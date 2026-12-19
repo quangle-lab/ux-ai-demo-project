@@ -1,78 +1,79 @@
 ---
 name: assumption-extraction
-description: Step 1 of the assumption logger. Pulls beliefs out of the project files and, when the builder allows, connected sources (meetings, Drive, email), rewrites each as a testable statement and adds it to the assumption log as Untested. Use when the builder says "extract assumptions", "start the assumption log" or "find our assumptions".
+description: Step 1 of the assumption logger. Breaks the project brief and context into assumptions, quotes each one word for word, restates it as "We believe that...", sorts it into User, Problem, Solution or Business, and adds it to the assumption map. Use when the builder says "extract assumptions", "break the brief", "start the assumption map" or "find our assumptions".
 ---
 
 # Assumption extraction
 
-Turn everything the team believes into a list of testable assumptions. This skill finds and words assumptions. It never decides whether they are true; that is `evidence-matching`.
+Turn what the brief and context take for granted into a list of assumptions. This skill finds and words assumptions. It never judges whether they are true; that is `evidence-matching`.
 
 ## Rules
 
 - Follow `CLAUDE.md` and `010_setup/data-rules.md`. Never edit `000_project-brief/`.
-- Everything extracted is an assumption, even if it sounds obvious or comes from the course context.
-- Raw meeting transcripts, emails and documents from connectors are never saved in the repo. Only the anonymised one-line statement is saved.
+- Everything extracted is an assumption, even if it sounds obvious.
+- Each row starts with the brief's or context's own words, quoted exactly. Never rewrite the quote.
+- Beliefs found anywhere else (the context library, meetings, mentor feedback) go in only with the builder's OK, with their source in **Quoted from**.
+- Raw meeting transcripts, emails and documents from connectors are never saved in the repo.
 - If a source contains personal data you can't remove cleanly, stop and tell the builder. Don't copy it anywhere.
 
-## The assumption log
+## The assumption map
 
-All three skills share one file. Use the path the builder chose. If no log exists yet, ask the builder where to put it (suggest `030_research/assumptions.md`) and don't create it without a yes.
+All three skills share `020_discover/assumptions.md`, which follows the [assumptions-map template](https://github.com/vannguyen2910/ai-design-workflow-template/blob/main/project/travel-app/work/assumptions-map.md). If the builder points to another path, use that. Don't create a new map without a yes.
 
-Log format, one row per assumption:
+The map has four tables, one per group (User, Problem, Solution, Business), each with these columns:
 
-| ID | We believe… | Type | Origin | Status | Evidence | Strength | Impact | Score | Zone | Next step |
-|---|---|---|---|---|---|---|---|---|---|---|
+| # | Quote | Quoted from | We believe that... | Importance | Evidence | Source of evidence | How to test |
+|---|---|---|---|---|---|---|---|
 
-This skill fills **ID, We believe…, Type, Origin** and sets **Status = Untested**. It leaves the other columns empty.
+This skill fills **#, Quote, Quoted from, We believe that...** and the group. It leaves the other columns empty for `evidence-matching` and `risk-scoring`.
 
 ## Steps
 
 ### 1.1 Choose sources (builder validates ✅)
 
-Ask the builder which sources to read for this run, and for connectors, which date range. Offer only those available:
+By default, read `000_project-brief/brief.md` and `000_project-brief/context.md`. Ask the builder before reading anything else, and which date range for connectors:
 
 | Source | How | Read for |
 |---|---|---|
-| Project files | local | `000_project-brief/brief.md`, `context.md`, `010_setup/product-draft.md`, `020_discover/principles.md`, `business-questions.md` |
-| Team meetings | meeting connector (e.g. Fireflies, Meetings) | Beliefs the team says out loud |
+| Brief and context | local | Every row's quote. Always read. |
+| Project files | local | `010_setup/product-draft.md`, `020_discover/business-questions.md`: beliefs the team added |
+| Team meetings | meeting connector | Beliefs the team says out loud |
 | Shared docs | Drive or Docs connector | Team drafts, mentor feedback |
 | Email or chat | Gmail or chat connector | Mentor or stakeholder messages |
-| Desk research | web | Competitor pages, app reviews: context, never evidence |
 
 Don't read a source the builder didn't approve.
 
-### 1.2 Pull and anonymise (builder spot-checks ✅)
+### 1.2 Break the brief
 
-Read each source. Before anything leaves your working memory:
-- replace names with roles ("the team", "mentor") or source IDs
-- remove phone numbers, emails, handles, addresses, workplaces, account numbers and amounts
+Go through the brief line by line, then the context sections. For each line, write down what has to be true for it to hold. Look for:
 
-Show the builder 2–3 anonymised samples before going on.
+- Explicit claims: "hiếm khi ai ghi lại", "Thường chỉ một đến hai người trả tiền".
+- What a scenario takes for granted. Example: "ghi khoản đó trong vài giây" assumes the payer logs it themself, on a phone, right away.
+- Hypotheses the context marks as such (the §2 table, "[to confirm]").
+- Places where the brief and the context disagree. Keep both quotes on one row and say they disagree.
 
-### 1.3 Find beliefs
+### 1.3 Quote and restate (builder validates ✅)
 
-Look for:
-- Explicit: "users want…", "people always…", "we think…", "obviously…"
-- Implicit: what a scenario or design idea takes for granted. Example: "log a taxi in a few seconds" assumes the payer has their phone out and free at that moment.
-- Hypotheses the course marks as such (context §2 table, "[to confirm]").
+For each assumption:
 
-### 1.4 Rewrite as testable (builder validates ✅)
+- **Quote:** the exact words, in Vietnamese, in quotation marks. Several short quotes can be joined with " · ".
+- **Quoted from:** `brief`, `brief, scenario 2`, `context §3` and so on, linked to the file.
+- **We believe that...:** [who] [does or wants what] [when]. One idea per row; split on "and". Keep the quote's subject: if the brief says "người giữ sổ", don't change it to "the group". Don't add numbers or details the quote doesn't have.
 
-Rewrite each one as: **We believe [who] [does or feels what] when [situation].**
-- One idea per statement. Split "and".
-- Use observable behaviour where possible, not feelings about the product.
-- Keep the original meaning. If unsure, keep the source's words in Origin.
+### 1.4 Group
 
-### 1.5 Remove duplicates
+| Group | What goes in it | Example |
+|---|---|---|
+| User | What we assume people do today: their actions and habits | "hiếm khi ai ghi lại" |
+| Problem | The problems we assume they have | "Một người trả lẻ tẻ cả chuyến, khó nhớ hết…" |
+| Solution | How we assume a solution works for them, as the scenarios describe it | "Một người nhập hết, người khác không thấy ngay" |
+| Business | The market and the model around the solution | "Chia tiền trong app ngân hàng hoặc ví điện tử" |
 
-Merge statements that say the same thing. Keep every origin on the merged row.
+### 1.5 Remove duplicates and number
 
-### 1.6 Tag
-
-- **Type:** Desirability (do they want it), Viability (does it fit the group and its norms), Feasibility (can it be built), Usability (can they use it on the go).
-- **Origin:** short pointer, e.g. `context §2`, `brief scenario 1`, `team meeting 2026-12-10`, `product-draft`. Add "(implicit)" when the source takes the belief for granted and you worded it.
-- **ID:** `A01`, `A02`… continue from the highest existing ID. Never reuse or renumber.
+- Merge rows that say the same thing. Keep every quote on the merged row.
+- **#:** `A01`, `A02`… continue from the highest existing ID. Never reuse or renumber, because other files link to the IDs.
 
 ## Gate A: hand-off
 
-Show the builder the new rows and ask them to add missing ones, merge, reword or delete. Write to the log only after their OK. Then suggest running `evidence-matching`.
+Show the builder the new rows by group, plus any beliefs from other sources listed separately. Ask them to add, merge, reword, move or delete. Write to the map only after their OK. Then suggest running `evidence-matching`.

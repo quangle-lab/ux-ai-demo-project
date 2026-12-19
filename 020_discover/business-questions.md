@@ -5,44 +5,49 @@ author: Claude (AI agent)
 
 # Business questions
 
-The main question this phase should answer, and its scope. A good main question doesn't name a solution: no app, feature or "how might we build".
+The main question this phase answers, and its scope. It sums up the three [research questions](research-questions.md), which follow one trip before, during and after through the builder's top 3 assumptions: [A01](assumptions.md), [A12](assumptions.md) and [A03](assumptions.md). It names no solution.
 
-The sources listed are [context library](context-library/README.md) files. They show why a question matters. They aren't evidence: only interview notes (`P01`…) can answer it.
+## Business question
 
-## Options — pending builder choice
+*Draft, builder to confirm.*
 
-### Option A: Where does settling up go wrong, for whom?
+> On recent group trips, how does money move from the people who pay, through whoever records it, to settling up at the end, and where does it break down?
 
-> On recent group trips, at which moment does the money get lost, disputed or left unpaid, and who carries the cost of fixing it?
+*Vietnamese:* Trong các chuyến đi nhóm gần đây, tiền đi từ người trả, qua người ghi lại, đến lúc chốt tiền cuối chuyến như thế nào, và đứt gãy ở đâu?
 
-- **In:** friends, colleagues and family; domestic trips of 2+ nights; all four moments (paying, logging, splitting, settling).
-- **Out:** foreign currency; one-off meals and office orders, used only as comparison.
-- **Decision it informs:** which moment to design for first, and which group feels it most (the target group).
-- **Trade-offs:** widest view and the safest for week 3 (persona, journey map). But 2–3 interviews across three group types and four moments will be thin, so you may end with a list of pains and no clear target.
-- **Relevant sources:** [product-context](context-library/product-context/product-context.md), [Experian survey](context-library/desk-research/news/src-experian-group-travel-survey.md) (fairness and unexpected costs as top stress, US only), [MoMo blog](context-library/desk-research/news/src-momo-blog-split-apps.md) (deposit risk, feelings over amounts), [Zalo group split](context-library/desk-research/news/src-zalo-group-split.md) (the chat app already offers an even-split request, so it's worth asking where today's tools fall short).
+| Part of the question | Research question | Assumption |
+|---|---|---|
+| the people who pay | RQ1 · Before | [A01](assumptions.md) |
+| whoever records it | RQ2 · During | [A12](assumptions.md) |
+| settling up at the end | RQ3 · After | [A03](assumptions.md) |
 
-### Option B: What does the person who pays carry?
+## Scope
 
-> On their last group trip, how did the person who paid most keep track of what they were owed, and what did it cost them (time, awkwardness, money never paid back)?
+*Draft, builder to confirm.*
 
-- **In:** the payer or bookkeeper's side; friends and colleagues; trips and repeated small fronting (meals, orders) as comparison.
-- **Out:** members who only pay back (asked about only as the payer sees them); family groups where one person treats everyone; foreign currency.
-- **Decision it informs:** whether the core problem is *logging* (forgetting costs) or *collecting* (chasing people), and so whether the solution should track debts or also move money.
-- **Trade-offs:** sharp and quick to recruit for (ask "who paid most on your last trip?"). It ignores members' needs and the privacy scenario, which the brief requires, and it bets on the bookkeeper being the right user.
-- **Relevant sources:** [Tuổi Trẻ column](context-library/desk-research/news/src-tuoitre-office-food-debts.md) (payer chasing small debts, fear of looking petty), [Rick Steves forum](context-library/desk-research/app-usage/src-ricksteves-forum-non-app-member.md) (organiser ends up logging for everyone), [Splitwise reviews](context-library/desk-research/app-usage/src-splitwise-appstore-reviews.md) (bookkeeper for a family of 14).
+**In:**
 
-### Option C: How does the group agree what's fair?
+| | Why |
+|---|---|
+| Domestic group trips of 2+ nights, in the last 3 months | Long enough for shared costs to pile up, recent enough to remember the details (context §4). Matches the recruiting criteria in the [research plan](research-plan.md). |
+| The payer or bookkeeper, and a regular member who pays back | The two views the context suggests, and the two interviews planned (P01, P02). |
+| Before, during and after the trip | The three moments RQ1–RQ3 cover: who fronts the money, who records it, how the group settles. |
 
-> On recent group trips, how did the group decide how to split each kind of cost, who had a say, and when did someone feel the result was unfair or too exposing?
+**Out for now:**
 
-- **In:** friends vs colleagues vs family as the main contrast; the split and visibility moments (scenarios 2 and 4); hard cases by dish, part of the trip, treating, rounding.
-- **Out:** speed of logging (scenario 1); the mechanics of transfers; foreign currency.
-- **Decision it informs:** which split rules and privacy defaults matter, and which group type has the most tension (the target group).
-- **Trade-offs:** goes at the social side that the library points to and that competitors cover least (privacy gap in the competitor scan). It's harder to ask about without leading, depends on people recalling uncomfortable moments, and says little about the everyday logging problem.
-- **Relevant sources:** [CafeF article](context-library/desk-research/news/src-cafef-reunion-bill.md) (even vs by-item split as a social choice), [Experian survey](context-library/desk-research/news/src-experian-group-travel-survey.md) (different budgets as the top challenge, especially for millennials; pressure to spend more than comfortable), [competitor scan](competitor-scan.md) (no product describes hiding personal spending).
+| | Why |
+|---|---|
+| Privacy of personal spending ([A08](assumptions.md), [A22](assumptions.md)) | Not in the top 3. No research question asks about it, so the interviews won't test it. |
+| Splitting meals by dish ([A06](assumptions.md)) | Not in the top 3. It may come up when people describe settling up (RQ3), but no question targets it. |
+| Foreign currency ([A18](assumptions.md)) | Trips in scope are domestic. |
+| Comparing friends, colleagues and family ([A09](assumptions.md), [A10](assumptions.md)) | Two interviews can't compare group types. RQ1 notes the group type of each trip, but the target-group decision needs more people. |
+| Other hard cases: part of the trip, circular debts, someone treating the group ([A17](assumptions.md), [A25](assumptions.md), [A26](assumptions.md)) | Not in the top 3. Note them if they come up. |
+| How a solution would work: logging in seconds, installing an app, bank and e-wallet split features ([A20](assumptions.md), [A11](assumptions.md), [A14](assumptions.md)) | This phase looks at what happens today. RQ2 may show who logs (A20 vs A12), but solution rows need concept or usability tests later. |
 
-## Chosen
+## Considered
 
-**Chosen:** _[builder to fill: A, B, C or a mix, with one line on why]_
+The three options drafted before the top 3 was chosen. None was taken as is.
 
-**Scope:** _[builder to fill]_
+- **A. Where does settling up go wrong, for whom?** All groups, all four moments. Its focus on the whole journey lives on in the before–during–after order, but "for whom" across three group types is too wide for two interviews.
+- **B. What does the person who pays carry?** Payer or bookkeeper only. Its payer focus is kept, but the scope adds the regular member (P02) and the "during" moment.
+- **C. How does the group agree what's fair?** Group types compared on splitting and privacy. Its privacy and fairness strands (A08, A06) are out of the top 3. Only "how the group agrees" survives, inside RQ1.
