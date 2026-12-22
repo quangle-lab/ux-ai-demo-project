@@ -1,3 +1,8 @@
+---
+date_checked: 2026-12-22
+author: Claude (AI agent)
+---
+
 # Product draft
 
 A first draft of what we're building and for whom. Domain background is in [context.md](../000_project-brief/context.md). Revise this file after Week 3 research. Don't keep old versions alongside it.
@@ -46,7 +51,10 @@ From the brief:
 - Fast settling
 - Protects each person's privacy
 
-Others: **to determine.**
+Drafts based on interviews P01–P04:
+
+- [Product principles](product-principles.md): what we choose to build and what we give up for it
+- [Design principles](design-principles.md): how that shows up when someone uses the product
 
 ## In scope / out of scope
 
