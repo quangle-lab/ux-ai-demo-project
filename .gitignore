@@ -22,6 +22,8 @@
 *participant-list*
 020_discover/interviews/P01_notes.md
 020_discover/interviews/P02_notes.md
+020_discover/interviews/P03_notes.md
+020_discover/interviews/*.json
 
 # Secrets
 .env
