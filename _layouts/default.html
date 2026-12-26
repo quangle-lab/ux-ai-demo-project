@@ -63,10 +63,31 @@
                 {%- for p in docs -%}
                   {%- assign seg = p.path | split: "/" -%}
                   {%- if seg[0] != top or seg[1] != sub or seg.size != 3 -%}{%- continue -%}{%- endif -%}
+                  {%- if p.strength -%}{%- continue -%}{%- endif -%}
                   {%- assign w = p.content | strip_html | number_of_words -%}
                   {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
                   {%- assign written = written | append: p.url | append: "|" -%}
                   <li class="lvl2"><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{% if p.name == "README.md" %}Overview{% else %}{{ p.title | default: p.name }}{% endif %}</a></li>
+                {%- endfor -%}
+                {%- comment -%} Insights: one collapsible group per evidence strength (the `strength` property), strongest first. {%- endcomment -%}
+                {%- assign levels = "very high|high|medium|weak" | split: "|" -%}
+                {%- assign sub_prefix = top | append: "/" | append: sub | append: "/" -%}
+                {%- for level in levels -%}
+                  {%- assign count = 0 -%}
+                  {%- capture group_items -%}
+                    {%- for p in docs -%}
+                      {%- unless p.strength == level and p.path contains sub_prefix -%}{%- continue -%}{%- endunless -%}
+                      {%- assign written = written | append: p.url | append: "|" -%}
+                      {%- assign count = count | plus: 1 -%}
+                      <li class="lvl3"><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
+                    {%- endfor -%}
+                  {%- endcapture -%}
+                  {%- if count > 0 -%}
+                    <li class="lvl2 group"><details{% if page.strength == level and page.path contains sub_prefix %} open{% endif %}>
+                      <summary class="group-row"><span class="group-name"><span class="pill {{ level | replace: " ", "-" }}">{{ level | capitalize }}</span></span><span class="count">{{ count }}</span><span class="chev" aria-hidden="true"></span></summary>
+                      <ul>{{ group_items }}</ul>
+                    </details></li>
+                  {%- endif -%}
                 {%- endfor -%}
                 {%- assign groups = "|" -%}
                 {%- for p in docs -%}
@@ -146,6 +167,7 @@
     <article class="doc">
       {%- assign words = content | strip_html | number_of_words -%}
       {%- if page.title -%}<h1>{{ page.title }}</h1>{%- endif -%}
+      {%- if page.strength -%}<p class="strength"><span class="pill {{ page.strength | replace: " ", "-" }}">{{ page.strength | capitalize }}</span> evidence</p>{%- endif -%}
       {{ content }}
       {%- if words < 8 and is_home == false -%}
         <p class="empty-note">Nothing here yet. This step hasn't been written.</p>

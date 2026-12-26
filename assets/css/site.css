@@ -131,6 +131,11 @@ details[open] > summary .chev { transform: rotate(45deg); }
 
 /* Insights: evidence label and expandable quotes */
 .doc .strength { font-size: 14px; color: var(--fg-muted); }
+.pill { display: inline-block; padding: 1px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; line-height: 1.6; white-space: nowrap; background: var(--pill-bg); color: var(--pill-fg); }
+.pill.weak { --pill-bg: light-dark(#e4e8ec, #30363d); --pill-fg: light-dark(#424a53, #c9d1d9); }
+.pill.medium { --pill-bg: light-dark(#ffdcc2, #5a2a06); --pill-fg: light-dark(#7a3000, #ffb77c); }
+.pill.high { --pill-bg: light-dark(#fff1a3, #4a3f00); --pill-fg: light-dark(#5c4600, #f5dd55); }
+.pill.very-high { --pill-bg: light-dark(#c4f0cf, #0f4422); --pill-fg: light-dark(#0f5323, #7ee2a0); }
 .doc details { margin: 0 0 24px; border: 1px solid var(--border); border-radius: 6px; }
 .doc details > summary { padding: 8px 16px; font-size: 15px; font-weight: 600; color: var(--accent); cursor: pointer; }
 .doc details > summary:hover { background: var(--bg-subtle); }

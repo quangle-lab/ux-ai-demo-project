@@ -18,7 +18,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I02 · Bring scattered payments together](I02_bring-scattered-payments-together.md)
 
-<span class="strength">8 of 8: P01, P02, P03, P04, P05, P06, P07, P08</span>
+<span class="strength"><span class="pill very-high">Very high</span> 8 of 8: P01, P02, P03, P04, P05, P06, P07, P08</span>
 
 > A group member who pays because they happen to be the handy one needs their payment counted together with everyone else's, so the group can split the total without having planned who pays.
 
@@ -62,7 +62,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I07 · Pay only for what you took part in](I07_pay-only-for-your-part.md)
 
-<span class="strength">6 of 8: P01, P04, P05, P06, P07, P08</span>
+<span class="strength"><span class="pill high">High</span> 6 of 8: P01, P04, P05, P06, P07, P08</span>
 
 > A person splitting a shared cost needs to count only the people who took part, by the group's own rules, so nobody pays for something they didn't have.
 
@@ -100,7 +100,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I03 · Less typing and adding up](I03_less-typing-and-adding-up.md)
 
-<span class="strength">5 of 8: P01, P02, P03, P05, P07</span>
+<span class="strength"><span class="pill medium">Medium</span> 5 of 8: P01, P02, P03, P05, P07</span>
 
 > A person who keeps the group's costs in a note or a spreadsheet needs to record and total them on their phone in fewer steps, so they don't have to add everything up by hand after the trip.
 
@@ -134,7 +134,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I08 · See what the total covers](I08_see-what-the-total-covers.md)
 
-<span class="strength">5 of 8: P01, P02, P06, P07, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 5 of 8: P01, P02, P06, P07, P08</span>
 
 > A group member who is told how much they owe needs to see which costs make up that amount, so they know what their money went on and feel at ease paying.
 
@@ -172,7 +172,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I01 · Log costs without stopping the fun](I01_log-without-stopping.md)
 
-<span class="strength">4 of 8: P01, P02, P04 (background), P05, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8: P01, P02, P04 (background), P05, P08</span>
 
 > A traveller who pays for something in the middle of an activity needs to keep hold of what they paid without stopping to log it, so they can stay in the moment and still have the full list later.
 
@@ -208,7 +208,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I05 · Nothing new to learn for the group](I05_nothing-new-to-learn.md)
 
-<span class="strength">4 of 8: P01, P02, P05, P06</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8: P01, P02, P05, P06</span>
 
 > A group member who wants everyone to track costs together needs a way that fits what their friends already use, so the others join in and the tracking doesn't fall back on one person.
 
@@ -244,7 +244,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I13 · Someone to take the lead on money](I13_someone-to-take-the-lead.md)
 
-<span class="strength">4 of 8: P02, P04, P05, P06</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8: P02, P04, P05, P06</span>
 
 > A group member who dislikes tracking and calculating needs someone they trust to take the lead and tell them what to pay, so the costs get settled without them doing the work.
 
@@ -276,7 +276,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I18 · Capture what leaves no trace](I18_capture-what-leaves-no-trace.md)
 
-<span class="strength">4 of 8: P05, P06, P07, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8: P05, P06, P07, P08</span>
 
 > A traveller who pays in cash or gets no receipt needs to capture the cost before moving on, so nobody has to guess later who paid and how much.
 
@@ -304,7 +304,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I04 · Payment details at hand](I04_payment-details-at-hand.md)
 
-<span class="strength">3 of 8: P01, P05, P07</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8: P01, P05, P07</span>
 
 > A group member who is ready to pay someone back needs that person's payment details at hand, so they can transfer the money without asking for a QR code.
 
@@ -332,7 +332,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I14 · A lighter load for the organiser](I14_lighter-load-for-the-organiser.md)
 
-<span class="strength">3 of 8: P04, P05, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8: P04, P05, P08</span>
 
 > An organiser who settles the costs after a trip needs every cost, and who paid it, already in one place, so they don't spend hours piecing it together.
 
@@ -366,7 +366,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I16 · Get your own payment on record](I16_own-payment-on-record.md)
 
-<span class="strength">3 of 8: P01, P03, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8: P01, P03, P08</span>
 
 > A group member who has paid for the group needs a reliable trace of that payment, so it gets split even if they add it late and doesn't turn into a treat.
 
@@ -394,7 +394,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I19 · Keep up with who was there](I19_keep-up-with-who-was-there.md)
 
-<span class="strength">3 of 8: P05, P07, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8: P05, P07, P08</span>
 
 > An organiser of a group where people come and go needs each cost tied to the people who took part, so the sums come out right without reworking them by hand.
 
@@ -426,7 +426,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I21 · Settle on the spot](I21_settle-on-the-spot.md)
 
-<span class="strength">3 of 8: P03, P07, P08</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8: P03, P07, P08</span>
 
 > A member of a small group that pays as it goes needs to split and pay back each bill right away, so there is nothing left to remember or work out later.
 
@@ -456,7 +456,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I22 · Let small things go](I22_let-small-things-go.md)
 
-<span class="strength">3 of 8: P01, P06, P07</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8: P01, P06, P07</span>
 
 > A person who treats friends or covers a small cost needs to be able to leave it out of the split, so a kind gesture doesn't turn into a debt.
 
@@ -484,7 +484,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I10 · Follow how the number was worked out](I10_follow-the-calculation.md)
 
-<span class="strength">2 of 8: P03, P05</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8: P03, P05</span>
 
 > A group member who gets a final amount from an app or a spreadsheet needs to follow how it was worked out, so they can trust it and pay without redoing the sums.
 
@@ -518,7 +518,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I11 · Get paid back without chasing](I11_get-paid-back-without-chasing.md)
 
-<span class="strength">2 of 8: P02, P07</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8: P02, P07</span>
 
 > A person who has paid for the group needs to be paid back without having to ask friends for money, so they get it back without feeling awkward.
 
@@ -546,7 +546,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I12 · Check a cost without asking](I12_check-without-asking.md)
 
-<span class="strength">2 of 8: P02, P08</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8: P02, P08</span>
 
 > A group member who is unsure about a cost needs to look it up for themselves, so they get an answer without making things awkward for themselves or the payer.
 
@@ -574,7 +574,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I17 · Choose what to share](I17_choose-what-to-share.md)
 
-<span class="strength">2 of 8: P01, P06</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8: P01, P06</span>
 
 > A person who welcomes help with logging costs needs to keep their location, personal details and bank account number to themselves, so they can use that help without feeling intruded on.
 
@@ -606,7 +606,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I20 · See who has paid](I20_see-who-has-paid.md)
 
-<span class="strength">2 of 8: P05, P08</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8: P05, P08</span>
 
 > A person collecting money from a larger group needs to know who has paid and who hasn't, so they can close the trip without checking their bank and messaging people one by one.
 
@@ -636,7 +636,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I06 · Shares that fit what people can afford](I06_shares-that-fit-means.md)
 
-<span class="strength">1 of 8: P01</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8: P01</span>
 
 > A group travelling with people who earn less needs to agree on smaller shares and later payment for them, so that everyone can come along on terms the group finds fair.
 
@@ -664,7 +664,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I09 · Keep an eye on spending](I09_keep-an-eye-on-spending.md)
 
-<span class="strength">1 of 8: P02</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8: P02</span>
 
 > A traveller who has regretted past spending needs to keep track of what they spend on a trip, so they can enjoy it without feeling afterwards that they wasted money.
 
@@ -690,7 +690,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I15 · Everyone has a part in the trip](I15_everyone-has-a-part.md)
 
-<span class="strength">1 of 8: P02</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8: P02</span>
 
 > A group member who would otherwise just follow the person holding the money needs a cost of their own to take care of, so they feel involved in the trip.
 
@@ -714,7 +714,7 @@ What the eight interviews suggest people need when they split money on group tri
 
 ### [I23 · Free for a few trips a year](I23_free-for-a-few-trips-a-year.md)
 
-<span class="strength">1 of 8: P06</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8: P06</span>
 
 > A person who only travels with friends a few times a year needs to log as many costs as they like without a subscription, so they don't have to work around the app's limits.
 

@@ -51,29 +51,29 @@ The explanations and more quotes are in [section 4](#4-detailed-findings).
 
 | Insight | Strength | Example quote and what it means |
 |---|---|---|
-| **[I02 · Bring scattered payments together](023_insights/I02_bring-scattered-payments-together.md)**<br>A group member who pays because they happen to be the handy one needs their payment counted together with everyone else's, so the group can split the total without having planned who pays. | Very high<br>8 of 8 | "lúc đấy thằng nào tiện thì thằng ấy trả thôi"<br>*Whoever is handy pays.* ([P03-030](023_insights/I02_bring-scattered-payments-together.md#p03-030)) |
-| **[I07 · Pay only for what you took part in](023_insights/I07_pay-only-for-your-part.md)**<br>A person splitting a shared cost needs to count only the people who took part, by the group's own rules, so nobody pays for something they didn't have. | High<br>6 of 8 | "ủa món này em đâu có ăn đâu"<br>*A friend objects to being charged for a dish they didn't have.* ([P08-020](023_insights/I07_pay-only-for-your-part.md#p08-020)) |
-| **[I03 · Less typing and adding up](023_insights/I03_less-typing-and-adding-up.md)**<br>A person who keeps the group's costs in a note or a spreadsheet needs to record and total them on their phone in fewer steps, so they don't have to add everything up by hand after the trip. | Medium<br>5 of 8 | "điện thoại đâu có sinh ra để sử dụng Google Sheet đâu"<br>*Sheets belong on a computer, not a phone.* ([P05-066](023_insights/I03_less-typing-and-adding-up.md#p05-066)) |
-| **[I08 · See what the total covers](023_insights/I08_see-what-the-total-covers.md)**<br>A group member who is told how much they owe needs to see which costs make up that amount, so they know what their money went on and feel at ease paying. | Medium<br>5 of 8 | "Tui gửi nguyên cái bảng luôn, chứ không chỉ nhắn mỗi con số, để ai thắc mắc thì tự dò."<br>*Sends the whole table so anyone with a question can check.* ([P08-016](023_insights/I08_see-what-the-total-covers.md#p08-016)) |
-| **[I01 · Log costs without stopping the fun](023_insights/I01_log-without-stopping.md)**<br>A traveller who pays for something in the middle of an activity needs to keep hold of what they paid without stopping to log it, so they can stay in the moment and still have the full list later. | Medium<br>4 of 8 | "Mua xong tui chụp lại gửi vào group rồi thôi, đi chơi tiếp."<br>*A photo to the group chat is enough to carry on. The sums wait.* ([P08-008](023_insights/I01_log-without-stopping.md#p08-008)) |
-| **[I05 · Nothing new to learn for the group](023_insights/I05_nothing-new-to-learn.md)**<br>A group member who wants everyone to track costs together needs a way that fits what their friends already use, so the others join in and the tracking doesn't fall back on one person. | Medium<br>4 of 8 | "bắt buộc người đi cùng trip sẽ cần phải có app và liên kết với nhau"<br>*Part of why P05 stopped using Tricount: another app, and everyone needs it.* ([P05-150](023_insights/I05_nothing-new-to-learn.md#p05-150)) |
-| **[I13 · Someone to take the lead on money](023_insights/I13_someone-to-take-the-lead.md)**<br>A group member who dislikes tracking and calculating needs someone they trust to take the lead and tell them what to pay, so the costs get settled without them doing the work. | Medium<br>4 of 8 | "Phải có người push chứ không có người push là càm ràm, không có ai muốn làm."<br>*Without someone pushing, nobody wants to do it.* ([P04-020](023_insights/I13_someone-to-take-the-lead.md#p04-020)) |
-| **[I18 · Capture what leaves no trace](023_insights/I18_capture-what-leaves-no-trace.md)**<br>A traveller who pays in cash or gets no receipt needs to capture the cost before moving on, so nobody has to guess later who paid and how much. | Medium<br>4 of 8 | "mấy món ăn vặt là hay bị nhất (…) mỗi đứa nhớ một kiểu, phải ngồi nhẩm lại"<br>*Snacks get forgotten most, and everyone remembers them differently.* ([P08-010](023_insights/I18_capture-what-leaves-no-trace.md#p08-010)) |
-| **[I04 · Payment details at hand](023_insights/I04_payment-details-at-hand.md)**<br>A group member who is ready to pay someone back needs that person's payment details at hand, so they can transfer the money without asking for a QR code. | Medium<br>3 of 8 | "em đưa QR là mọi người chuyển"<br>*Sends a QR code along with the amounts, and people pay.* ([P05-098](023_insights/I04_payment-details-at-hand.md#p05-098)) |
-| **[I14 · A lighter load for the organiser](023_insights/I14_lighter-load-for-the-organiser.md)**<br>An organiser who settles the costs after a trip needs every cost, and who paid it, already in one place, so they don't spend hours piecing it together. | Medium<br>3 of 8 | "nhiều khi đưa cũng là làm cả buổi, mất cả ngày. Kiếm hết người này tiền nhiêu, tiền nhiêu."<br>*Finding out who spent what can take all day.* ([P04-038](023_insights/I14_lighter-load-for-the-organiser.md#p04-038)) |
-| **[I16 · Get your own payment on record](023_insights/I16_own-payment-on-record.md)**<br>A group member who has paid for the group needs a reliable trace of that payment, so it gets split even if they add it late and doesn't turn into a treat. | Medium<br>3 of 8 | "cái bánh tráng hôm đấy ai trả ấy nhỉ, hết bao nhiêu?"<br>*Later, nobody is sure who paid or how much.* ([P08-010](023_insights/I16_own-payment-on-record.md#p08-010)) |
-| **[I19 · Keep up with who was there](023_insights/I19_keep-up-with-who-was-there.md)**<br>An organiser of a group where people come and go needs each cost tied to the people who took part, so the sums come out right without reworking them by hand. | Medium<br>3 of 8 | "nó chỉ khó chịu khi mà trong trường hợp đấy là nó bị lẻ người"<br>*Named as the most annoying part: formulas when the headcount changes.* ([P05-128](023_insights/I19_keep-up-with-who-was-there.md#p05-128)) |
-| **[I21 · Settle on the spot](023_insights/I21_settle-on-the-spot.md)**<br>A member of a small group that pays as it goes needs to split and pay back each bill right away, so there is nothing left to remember or work out later. | Medium<br>3 of 8 | "Tiền ăn thì chủ yếu là bọn em split luôn tại quán."<br>*In the US, the group mostly splits meals at the restaurant.* ([P03-024](023_insights/I21_settle-on-the-spot.md#p03-024)) |
-| **[I22 · Let small things go](023_insights/I22_let-small-things-go.md)**<br>A person who treats friends or covers a small cost needs to be able to leave it out of the split, so a kind gesture doesn't turn into a debt. | Medium<br>3 of 8 | "có mấy khoản Grab không quá lớn thì em cũng không đòi lại mọi người luôn"<br>*Doesn't claim small rides they also took.* ([P07-066](023_insights/I22_let-small-things-go.md#p07-066)) |
-| **[I10 · Follow how the number was worked out](023_insights/I10_follow-the-calculation.md)**<br>A group member who gets a final amount from an app or a spreadsheet needs to follow how it was worked out, so they can trust it and pay without redoing the sums. | Weak<br>2 of 8 | "Em rà soát lại file để em biết được là các cái công thức bên trong nó đúng."<br>*As a member, checks the formulas in the sheet.* ([P05-120](023_insights/I10_follow-the-calculation.md#p05-120)) |
-| **[I11 · Get paid back without chasing](023_insights/I11_get-paid-back-without-chasing.md)**<br>A person who has paid for the group needs to be paid back without having to ask friends for money, so they get it back without feeling awkward. | Weak<br>2 of 8 | "mình cứ rất ngại đi đòi tiền người ta ấy, mặc dù là đấy là tiền của mình"<br>*Feels awkward asking, even for their own money.* ([P02-084](023_insights/I11_get-paid-back-without-chasing.md#p02-084)) |
-| **[I12 · Check a cost without asking](023_insights/I12_check-without-asking.md)**<br>A group member who is unsure about a cost needs to look it up for themselves, so they get an answer without making things awkward for themselves or the payer. | Weak<br>2 of 8 | "nếu mà nhóm quá chung quá thì mình cũng hơi ngại ấy (…) em sẽ hỏi riêng cái bạn đã trả chi như vậy"<br>*Too shy to ask in the group chat, so asks the payer in private.* ([P02-066](023_insights/I12_check-without-asking.md#p02-066)) |
-| **[I17 · Choose what to share](023_insights/I17_choose-what-to-share.md)**<br>A person who welcomes help with logging costs needs to keep their location, personal details and bank account number to themselves, so they can use that help without feeling intruded on. | Weak<br>2 of 8 | "Nếu lúc nào app cũng truy cập vị trí 24/7 thì thấy không hay, có cảm giác bị xâm phạm."<br>*Constant location tracking feels intrusive.* ([P01-062](023_insights/I17_choose-what-to-share.md#p01-062)) |
-| **[I20 · See who has paid](023_insights/I20_see-who-has-paid.md)**<br>A person collecting money from a larger group needs to know who has paid and who hasn't, so they can close the trip without checking their bank and messaging people one by one. | Weak<br>2 of 8 | "tui còn phải ngồi ghép, đứa này bank cho đứa kia bao nhiêu (…) Cũng có đứa im im, tui phải hú một câu."<br>*Matches who pays whom, then nudges the quiet ones.* ([P08-018](023_insights/I20_see-who-has-paid.md#p08-018)) |
-| **[I06 · Shares that fit what people can afford](023_insights/I06_shares-that-fit-means.md)**<br>A group travelling with people who earn less needs to agree on smaller shares and later payment for them, so that everyone can come along on terms the group finds fair. | Weak<br>1 of 8 | "có bạn intern chưa có tiền ngay phải chờ có lương mới trả được"<br>*An intern had to wait for payday.* ([P01-018](023_insights/I06_shares-that-fit-means.md#p01-018)) |
-| **[I09 · Keep an eye on spending](023_insights/I09_keep-an-eye-on-spending.md)**<br>A traveller who has regretted past spending needs to keep track of what they spend on a trip, so they can enjoy it without feeling afterwards that they wasted money. | Weak<br>1 of 8 | "em muốn vừa tiết kiệm nhưng mà vẫn đảm bảo được trải nghiệm của mình"<br>*Wants to save and still enjoy the trip.* ([P02-060](023_insights/I09_keep-an-eye-on-spending.md#p02-060)) |
-| **[I15 · Everyone has a part in the trip](023_insights/I15_everyone-has-a-part.md)**<br>A group member who would otherwise just follow the person holding the money needs a cost of their own to take care of, so they feel involved in the trip. | Weak<br>1 of 8 | "Phân công mỗi người sẽ có thể chi một khoản nào đấy trong chuyến đi. (…) mỗi người sẽ involve vào cái chuyến trip đấy bằng cái đấy chứ không phải dồn cho một người là sẽ giữ tiền"<br>*On the Taiwan trip, each person was given something to pay for, and P02 liked how it involved everyone.* ([P02-106](023_insights/I15_everyone-has-a-part.md#p02-106)) |
-| **[I23 · Free for a few trips a year](023_insights/I23_free-for-a-few-trips-a-year.md)**<br>A person who only travels with friends a few times a year needs to log as many costs as they like without a subscription, so they don't have to work around the app's limits. | Weak<br>1 of 8 | "không muốn trả tiền cho app mà một năm chỉ dùng vài lần"<br>*Plans to leave Splitwise over the price.* ([P06-032](023_insights/I23_free-for-a-few-trips-a-year.md#p06-032)) |
+| **[I02 · Bring scattered payments together](023_insights/I02_bring-scattered-payments-together.md)**<br>A group member who pays because they happen to be the handy one needs their payment counted together with everyone else's, so the group can split the total without having planned who pays. | <span class="pill very-high">Very high</span><br>8 of 8 | "lúc đấy thằng nào tiện thì thằng ấy trả thôi"<br>*Whoever is handy pays.* ([P03-030](023_insights/I02_bring-scattered-payments-together.md#p03-030)) |
+| **[I07 · Pay only for what you took part in](023_insights/I07_pay-only-for-your-part.md)**<br>A person splitting a shared cost needs to count only the people who took part, by the group's own rules, so nobody pays for something they didn't have. | <span class="pill high">High</span><br>6 of 8 | "ủa món này em đâu có ăn đâu"<br>*A friend objects to being charged for a dish they didn't have.* ([P08-020](023_insights/I07_pay-only-for-your-part.md#p08-020)) |
+| **[I03 · Less typing and adding up](023_insights/I03_less-typing-and-adding-up.md)**<br>A person who keeps the group's costs in a note or a spreadsheet needs to record and total them on their phone in fewer steps, so they don't have to add everything up by hand after the trip. | <span class="pill medium">Medium</span><br>5 of 8 | "điện thoại đâu có sinh ra để sử dụng Google Sheet đâu"<br>*Sheets belong on a computer, not a phone.* ([P05-066](023_insights/I03_less-typing-and-adding-up.md#p05-066)) |
+| **[I08 · See what the total covers](023_insights/I08_see-what-the-total-covers.md)**<br>A group member who is told how much they owe needs to see which costs make up that amount, so they know what their money went on and feel at ease paying. | <span class="pill medium">Medium</span><br>5 of 8 | "Tui gửi nguyên cái bảng luôn, chứ không chỉ nhắn mỗi con số, để ai thắc mắc thì tự dò."<br>*Sends the whole table so anyone with a question can check.* ([P08-016](023_insights/I08_see-what-the-total-covers.md#p08-016)) |
+| **[I01 · Log costs without stopping the fun](023_insights/I01_log-without-stopping.md)**<br>A traveller who pays for something in the middle of an activity needs to keep hold of what they paid without stopping to log it, so they can stay in the moment and still have the full list later. | <span class="pill medium">Medium</span><br>4 of 8 | "Mua xong tui chụp lại gửi vào group rồi thôi, đi chơi tiếp."<br>*A photo to the group chat is enough to carry on. The sums wait.* ([P08-008](023_insights/I01_log-without-stopping.md#p08-008)) |
+| **[I05 · Nothing new to learn for the group](023_insights/I05_nothing-new-to-learn.md)**<br>A group member who wants everyone to track costs together needs a way that fits what their friends already use, so the others join in and the tracking doesn't fall back on one person. | <span class="pill medium">Medium</span><br>4 of 8 | "bắt buộc người đi cùng trip sẽ cần phải có app và liên kết với nhau"<br>*Part of why P05 stopped using Tricount: another app, and everyone needs it.* ([P05-150](023_insights/I05_nothing-new-to-learn.md#p05-150)) |
+| **[I13 · Someone to take the lead on money](023_insights/I13_someone-to-take-the-lead.md)**<br>A group member who dislikes tracking and calculating needs someone they trust to take the lead and tell them what to pay, so the costs get settled without them doing the work. | <span class="pill medium">Medium</span><br>4 of 8 | "Phải có người push chứ không có người push là càm ràm, không có ai muốn làm."<br>*Without someone pushing, nobody wants to do it.* ([P04-020](023_insights/I13_someone-to-take-the-lead.md#p04-020)) |
+| **[I18 · Capture what leaves no trace](023_insights/I18_capture-what-leaves-no-trace.md)**<br>A traveller who pays in cash or gets no receipt needs to capture the cost before moving on, so nobody has to guess later who paid and how much. | <span class="pill medium">Medium</span><br>4 of 8 | "mấy món ăn vặt là hay bị nhất (…) mỗi đứa nhớ một kiểu, phải ngồi nhẩm lại"<br>*Snacks get forgotten most, and everyone remembers them differently.* ([P08-010](023_insights/I18_capture-what-leaves-no-trace.md#p08-010)) |
+| **[I04 · Payment details at hand](023_insights/I04_payment-details-at-hand.md)**<br>A group member who is ready to pay someone back needs that person's payment details at hand, so they can transfer the money without asking for a QR code. | <span class="pill medium">Medium</span><br>3 of 8 | "em đưa QR là mọi người chuyển"<br>*Sends a QR code along with the amounts, and people pay.* ([P05-098](023_insights/I04_payment-details-at-hand.md#p05-098)) |
+| **[I14 · A lighter load for the organiser](023_insights/I14_lighter-load-for-the-organiser.md)**<br>An organiser who settles the costs after a trip needs every cost, and who paid it, already in one place, so they don't spend hours piecing it together. | <span class="pill medium">Medium</span><br>3 of 8 | "nhiều khi đưa cũng là làm cả buổi, mất cả ngày. Kiếm hết người này tiền nhiêu, tiền nhiêu."<br>*Finding out who spent what can take all day.* ([P04-038](023_insights/I14_lighter-load-for-the-organiser.md#p04-038)) |
+| **[I16 · Get your own payment on record](023_insights/I16_own-payment-on-record.md)**<br>A group member who has paid for the group needs a reliable trace of that payment, so it gets split even if they add it late and doesn't turn into a treat. | <span class="pill medium">Medium</span><br>3 of 8 | "cái bánh tráng hôm đấy ai trả ấy nhỉ, hết bao nhiêu?"<br>*Later, nobody is sure who paid or how much.* ([P08-010](023_insights/I16_own-payment-on-record.md#p08-010)) |
+| **[I19 · Keep up with who was there](023_insights/I19_keep-up-with-who-was-there.md)**<br>An organiser of a group where people come and go needs each cost tied to the people who took part, so the sums come out right without reworking them by hand. | <span class="pill medium">Medium</span><br>3 of 8 | "nó chỉ khó chịu khi mà trong trường hợp đấy là nó bị lẻ người"<br>*Named as the most annoying part: formulas when the headcount changes.* ([P05-128](023_insights/I19_keep-up-with-who-was-there.md#p05-128)) |
+| **[I21 · Settle on the spot](023_insights/I21_settle-on-the-spot.md)**<br>A member of a small group that pays as it goes needs to split and pay back each bill right away, so there is nothing left to remember or work out later. | <span class="pill medium">Medium</span><br>3 of 8 | "Tiền ăn thì chủ yếu là bọn em split luôn tại quán."<br>*In the US, the group mostly splits meals at the restaurant.* ([P03-024](023_insights/I21_settle-on-the-spot.md#p03-024)) |
+| **[I22 · Let small things go](023_insights/I22_let-small-things-go.md)**<br>A person who treats friends or covers a small cost needs to be able to leave it out of the split, so a kind gesture doesn't turn into a debt. | <span class="pill medium">Medium</span><br>3 of 8 | "có mấy khoản Grab không quá lớn thì em cũng không đòi lại mọi người luôn"<br>*Doesn't claim small rides they also took.* ([P07-066](023_insights/I22_let-small-things-go.md#p07-066)) |
+| **[I10 · Follow how the number was worked out](023_insights/I10_follow-the-calculation.md)**<br>A group member who gets a final amount from an app or a spreadsheet needs to follow how it was worked out, so they can trust it and pay without redoing the sums. | <span class="pill weak">Weak</span><br>2 of 8 | "Em rà soát lại file để em biết được là các cái công thức bên trong nó đúng."<br>*As a member, checks the formulas in the sheet.* ([P05-120](023_insights/I10_follow-the-calculation.md#p05-120)) |
+| **[I11 · Get paid back without chasing](023_insights/I11_get-paid-back-without-chasing.md)**<br>A person who has paid for the group needs to be paid back without having to ask friends for money, so they get it back without feeling awkward. | <span class="pill weak">Weak</span><br>2 of 8 | "mình cứ rất ngại đi đòi tiền người ta ấy, mặc dù là đấy là tiền của mình"<br>*Feels awkward asking, even for their own money.* ([P02-084](023_insights/I11_get-paid-back-without-chasing.md#p02-084)) |
+| **[I12 · Check a cost without asking](023_insights/I12_check-without-asking.md)**<br>A group member who is unsure about a cost needs to look it up for themselves, so they get an answer without making things awkward for themselves or the payer. | <span class="pill weak">Weak</span><br>2 of 8 | "nếu mà nhóm quá chung quá thì mình cũng hơi ngại ấy (…) em sẽ hỏi riêng cái bạn đã trả chi như vậy"<br>*Too shy to ask in the group chat, so asks the payer in private.* ([P02-066](023_insights/I12_check-without-asking.md#p02-066)) |
+| **[I17 · Choose what to share](023_insights/I17_choose-what-to-share.md)**<br>A person who welcomes help with logging costs needs to keep their location, personal details and bank account number to themselves, so they can use that help without feeling intruded on. | <span class="pill weak">Weak</span><br>2 of 8 | "Nếu lúc nào app cũng truy cập vị trí 24/7 thì thấy không hay, có cảm giác bị xâm phạm."<br>*Constant location tracking feels intrusive.* ([P01-062](023_insights/I17_choose-what-to-share.md#p01-062)) |
+| **[I20 · See who has paid](023_insights/I20_see-who-has-paid.md)**<br>A person collecting money from a larger group needs to know who has paid and who hasn't, so they can close the trip without checking their bank and messaging people one by one. | <span class="pill weak">Weak</span><br>2 of 8 | "tui còn phải ngồi ghép, đứa này bank cho đứa kia bao nhiêu (…) Cũng có đứa im im, tui phải hú một câu."<br>*Matches who pays whom, then nudges the quiet ones.* ([P08-018](023_insights/I20_see-who-has-paid.md#p08-018)) |
+| **[I06 · Shares that fit what people can afford](023_insights/I06_shares-that-fit-means.md)**<br>A group travelling with people who earn less needs to agree on smaller shares and later payment for them, so that everyone can come along on terms the group finds fair. | <span class="pill weak">Weak</span><br>1 of 8 | "có bạn intern chưa có tiền ngay phải chờ có lương mới trả được"<br>*An intern had to wait for payday.* ([P01-018](023_insights/I06_shares-that-fit-means.md#p01-018)) |
+| **[I09 · Keep an eye on spending](023_insights/I09_keep-an-eye-on-spending.md)**<br>A traveller who has regretted past spending needs to keep track of what they spend on a trip, so they can enjoy it without feeling afterwards that they wasted money. | <span class="pill weak">Weak</span><br>1 of 8 | "em muốn vừa tiết kiệm nhưng mà vẫn đảm bảo được trải nghiệm của mình"<br>*Wants to save and still enjoy the trip.* ([P02-060](023_insights/I09_keep-an-eye-on-spending.md#p02-060)) |
+| **[I15 · Everyone has a part in the trip](023_insights/I15_everyone-has-a-part.md)**<br>A group member who would otherwise just follow the person holding the money needs a cost of their own to take care of, so they feel involved in the trip. | <span class="pill weak">Weak</span><br>1 of 8 | "Phân công mỗi người sẽ có thể chi một khoản nào đấy trong chuyến đi. (…) mỗi người sẽ involve vào cái chuyến trip đấy bằng cái đấy chứ không phải dồn cho một người là sẽ giữ tiền"<br>*On the Taiwan trip, each person was given something to pay for, and P02 liked how it involved everyone.* ([P02-106](023_insights/I15_everyone-has-a-part.md#p02-106)) |
+| **[I23 · Free for a few trips a year](023_insights/I23_free-for-a-few-trips-a-year.md)**<br>A person who only travels with friends a few times a year needs to log as many costs as they like without a subscription, so they don't have to work around the app's limits. | <span class="pill weak">Weak</span><br>1 of 8 | "không muốn trả tiền cho app mà một năm chỉ dùng vài lần"<br>*Plans to leave Splitwise over the price.* ([P06-032](023_insights/I23_free-for-a-few-trips-a-year.md#p06-032)) |
 
 ## 4. Detailed findings
 
@@ -85,7 +85,7 @@ Related to [RQ1](research-questions.md).
 
 #### I02 · Bring scattered payments together
 
-<span class="strength">Evidence: very high, 8 of 8</span>
+<span class="strength"><span class="pill very-high">Very high</span> 8 of 8 participants</span>
 
 > A group member who pays because they happen to be the handy one needs their payment counted together with everyone else's, so the group can split the total without having planned who pays.
 
@@ -114,7 +114,7 @@ Who pays depends on the moment: the person with cash, in the queue, or free to b
 
 #### I15 · Everyone has a part in the trip
 
-<span class="strength">Evidence: weak, 1 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8 participants</span>
 
 > A group member who would otherwise just follow the person holding the money needs a cost of their own to take care of, so they feel involved in the trip.
 
@@ -139,7 +139,7 @@ On one trip, each person was given something to pay for, and P02 liked how it in
 
 #### I22 · Let small things go
 
-<span class="strength">Evidence: medium, 3 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8 participants</span>
 
 > A person who treats friends or covers a small cost needs to be able to leave it out of the split, so a kind gesture doesn't turn into a debt.
 
@@ -170,7 +170,7 @@ Related to [RQ2](research-questions.md).
 
 #### I01 · Log costs without stopping the fun
 
-<span class="strength">Evidence: medium, 4 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8 participants</span>
 
 > A traveller who pays for something in the middle of an activity needs to keep hold of what they paid without stopping to log it, so they can stay in the moment and still have the full list later.
 
@@ -200,7 +200,7 @@ People are talking, moving on or having fun, so logging waits, often until the e
 
 #### I18 · Capture what leaves no trace
 
-<span class="strength">Evidence: medium, 4 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8 participants</span>
 
 > A traveller who pays in cash or gets no receipt needs to capture the cost before moving on, so nobody has to guess later who paid and how much.
 
@@ -229,7 +229,7 @@ Cash and street food are the exception to waiting. They leave nothing to look up
 
 #### I16 · Get your own payment on record
 
-<span class="strength">Evidence: medium, 3 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8 participants</span>
 
 > A group member who has paid for the group needs a reliable trace of that payment, so it gets split even if they add it late and doesn't turn into a treat.
 
@@ -258,7 +258,7 @@ In P03's group, a cost nobody logs counts as the payer's treat, though payment h
 
 #### I03 · Less typing and adding up
 
-<span class="strength">Evidence: medium, 5 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 5 of 8 participants</span>
 
 > A person who keeps the group's costs in a note or a spreadsheet needs to record and total them on their phone in fewer steps, so they don't have to add everything up by hand after the trip.
 
@@ -286,7 +286,7 @@ P02 names noting and adding up by hand as the most tiresome part. P01, P03 and P
 
 #### I13 · Someone to take the lead on money
 
-<span class="strength">Evidence: medium, 4 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8 participants</span>
 
 > A group member who dislikes tracking and calculating needs someone they trust to take the lead and tell them what to pay, so the costs get settled without them doing the work.
 
@@ -316,7 +316,7 @@ In P04's group of about 47 people, one organiser fills in everything. P02 and P0
 
 #### I05 · Nothing new to learn for the group
 
-<span class="strength">Evidence: medium, 4 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 4 of 8 participants</span>
 
 > A group member who wants everyone to track costs together needs a way that fits what their friends already use, so the others join in and the tracking doesn't fall back on one person.
 
@@ -344,7 +344,7 @@ Friends didn't take up the app P02 suggested, so P02 did it all. P05 left Tricou
 
 #### I23 · Free for a few trips a year
 
-<span class="strength">Evidence: weak, 1 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8 participants</span>
 
 > A person who only travels with friends a few times a year needs to log as many costs as they like without a subscription, so they don't have to work around the app's limits.
 
@@ -372,7 +372,7 @@ P06 works around a daily limit on free entries by keeping notes and adding one t
 
 #### I07 · Pay only for what you took part in
 
-<span class="strength">Evidence: high, 6 of 8</span>
+<span class="strength"><span class="pill high">High</span> 6 of 8 participants</span>
 
 > A person splitting a shared cost needs to count only the people who took part, by the group's own rules, so nobody pays for something they didn't have.
 
@@ -401,7 +401,7 @@ Groups leave out people who didn't eat, split by dish when the gap is large, or 
 
 #### I06 · Shares that fit what people can afford
 
-<span class="strength">Evidence: weak, 1 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8 participants</span>
 
 > A group travelling with people who earn less needs to agree on smaller shares and later payment for them, so that everyone can come along on terms the group finds fair.
 
@@ -429,7 +429,7 @@ In P01's group, two interns pay a smaller share, agreed before the trip, and can
 
 #### I19 · Keep up with who was there
 
-<span class="strength">Evidence: medium, 3 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8 participants</span>
 
 > An organiser of a group where people come and go needs each cost tied to the people who took part, so the sums come out right without reworking them by hand.
 
@@ -460,7 +460,7 @@ When people come and go, the person doing the sums has to remember who was there
 
 #### I08 · See what the total covers
 
-<span class="strength">Evidence: medium, 5 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 5 of 8 participants</span>
 
 > A group member who is told how much they owe needs to see which costs make up that amount, so they know what their money went on and feel at ease paying.
 
@@ -490,7 +490,7 @@ P02 wants to know which costs make up the amount. P06 wants to see everything, i
 
 #### I10 · Follow how the number was worked out
 
-<span class="strength">Evidence: weak, 2 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8 participants</span>
 
 > A group member who gets a final amount from an app or a spreadsheet needs to follow how it was worked out, so they can trust it and pay without redoing the sums.
 
@@ -519,7 +519,7 @@ P05 checks the formulas, even a close friend's. P03's app doesn't show its steps
 
 #### I12 · Check a cost without asking
 
-<span class="strength">Evidence: weak, 2 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8 participants</span>
 
 > A group member who is unsure about a cost needs to look it up for themselves, so they get an answer without making things awkward for themselves or the payer.
 
@@ -548,7 +548,7 @@ P02 is shy about asking in the group chat and asks the payer in private. P08 get
 
 #### I09 · Keep an eye on spending
 
-<span class="strength">Evidence: weak, 1 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 1 of 8 participants</span>
 
 > A traveller who has regretted past spending needs to keep track of what they spend on a trip, so they can enjoy it without feeling afterwards that they wasted money.
 
@@ -589,7 +589,7 @@ Related to [RQ3](research-questions.md).
 
 #### I14 · A lighter load for the organiser
 
-<span class="strength">Evidence: medium, 3 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8 participants</span>
 
 > An organiser who settles the costs after a trip needs every cost, and who paid it, already in one place, so they don't spend hours piecing it together.
 
@@ -619,7 +619,7 @@ The work is in piecing costs together. P08 searched the whole group chat bill by
 
 #### I20 · See who has paid
 
-<span class="strength">Evidence: weak, 2 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8 participants</span>
 
 > A person collecting money from a larger group needs to know who has paid and who hasn't, so they can close the trip without checking their bank and messaging people one by one.
 
@@ -649,7 +649,7 @@ After the sums, someone has to see who has paid. P05 asks everyone to confirm, a
 
 #### I11 · Get paid back without chasing
 
-<span class="strength">Evidence: weak, 2 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8 participants</span>
 
 > A person who has paid for the group needs to be paid back without having to ask friends for money, so they get it back without feeling awkward.
 
@@ -677,7 +677,7 @@ P02 puts off asking for their own money, and P07 would feel pushy reminding a fr
 
 #### I04 · Payment details at hand
 
-<span class="strength">Evidence: medium, 3 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8 participants</span>
 
 > A group member who is ready to pay someone back needs that person's payment details at hand, so they can transfer the money without asking for a QR code.
 
@@ -706,7 +706,7 @@ P01's group asks each other for QR codes, because the ones in the app go unnotic
 
 #### I21 · Settle on the spot
 
-<span class="strength">Evidence: medium, 3 of 8</span>
+<span class="strength"><span class="pill medium">Medium</span> 3 of 8 participants</span>
 
 > A member of a small group that pays as it goes needs to split and pay back each bill right away, so there is nothing left to remember or work out later.
 
@@ -740,7 +740,7 @@ P07's group splits and pays at the table, so there is little to settle later. P0
 
 #### I17 · Choose what to share
 
-<span class="strength">Evidence: weak, 2 of 8</span>
+<span class="strength"><span class="pill weak">Weak</span> 2 of 8 participants</span>
 
 > A person who welcomes help with logging costs needs to keep their location, personal details and bank account number to themselves, so they can use that help without feeling intruded on.
 
