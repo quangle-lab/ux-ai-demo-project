@@ -5,17 +5,20 @@ status: draft
 code: I14
 themes:
   - To get the dreaded job done by handing it to one person
-quotes: [P04-038, P04-046, P04-024, P04-032]
-participants: [P04]
+  - To spare themselves manual work and fuss
+quotes: [P04-038, P04-046, P04-024, P04-032, P08-012, P08-024, P05-036]
+participants: [P04, P05, P08]
+strength: medium
 ---
 
 # I14 · A lighter load for the organiser
 
-> An organiser who settles the costs for a large group needs to collect what each household spent and work out the shares with less effort, so it doesn't take up their whole day.
+> An organiser who settles the costs after a trip needs every cost, and who paid it, already in one place, so they don't spend hours piecing it together.
 
 ## Themes
 
 - [To get the dreaded job done by handing it to one person](../themes.md#to-get-the-dreaded-job-done-by-handing-it-to-one-person)
+- [To spare themselves manual work and fuss](../themes.md#to-spare-themselves-manual-work-and-fuss)
 
 ## Quotes
 
@@ -31,11 +34,21 @@ participants: [P04]
 - **P04-032** · To be fair to people with different means or shares<br>
   "Cũng 10 nhà (…) 47 người"<br>
   *The scale: about 10 households and 47 people.*
+- **P08-012** · To spare themselves manual work and fuss<br>
+  "Về đến nhà tui phải kéo lại nguyên cái group chat, lướt từ ngày đầu tiên. (…) gõ tay vào Excel: tên món, bao nhiêu tiền, ai trả"<br>
+  *Rebuilds the trip from the group chat, bill by bill. Calls it the hardest part.*
+- **P08-024** · To spare themselves manual work and fuss<br>
+  "chỉ có lúc về ngồi mò lại cái group chat là oải thôi á"<br>
+  *The trip was fun. Digging through the chat was the tiring part.*
+- **P05-036** · To not forget what can't be looked up later<br>
+  "nó sẽ bị mất công là phải rà soát lại theo thứ tự thời gian và lục các app mà mình đã thanh toán"<br>
+  *Without a laptop on the trip, has to search payment apps afterwards.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 3 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- Second-hand: P04 describes the organiser's work, and the organiser wasn't interviewed. **Interview an organiser before building on this.**
+- P08 and P05 do this work themselves. P04 describes someone else's, and that organiser wasn't interviewed.
 - P04-046 came after the interviewer brought up an app.
-- P02 kept the books for four people and found it manageable (P02-056), so the load may depend on group size.
+- **Points the other way:** P02 found the job manageable for four people (P02-056), and P06 calls the end of the trip very quick, because costs were logged along the way (P06-038).
+- Close to [I03](I03_less-typing-and-adding-up.md) (typing and sums) and [I19](I19_keep-up-with-who-was-there.md) (who took part). This one is about gathering scattered costs.

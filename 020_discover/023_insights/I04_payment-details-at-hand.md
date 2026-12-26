@@ -5,8 +5,9 @@ status: draft
 code: I04
 themes:
   - To spare themselves manual work and fuss
-quotes: [P01-072, P01-034]
-participants: [P01]
+quotes: [P01-072, P01-034, P07-080, P05-098]
+participants: [P01, P05, P07]
+strength: medium
 ---
 
 # I04 · Payment details at hand
@@ -25,10 +26,17 @@ participants: [P01]
 - **P01-034** · Unclassified<br>
   "Trả tiền bằng cách chuyển khoản, hỏi mã QR/thông tin ngân hàng."<br>
   *Asking for bank details is part of settling up.*
+- **P07-080** · To spare themselves manual work and fuss<br>
+  "có một cái nút bấm vào một cái là mở qua app ngân hàng là được"<br>
+  *Wants one tap to open the bank app, without linking an account.*
+- **P05-098** · Unclassified<br>
+  "em đưa QR là mọi người chuyển"<br>
+  *Sends a QR code along with the amounts, and people pay.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 3 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- One participant only.
-- **Tension with [I17](I17_choose-what-to-share.md):** P01 also doesn't want AI to read account numbers (P01-066).
+- P07 was reacting to a bank link the interviewer described, but compares it with something they know in Zalo (P07-080).
+- **Points the other way:** P06's close friends already have each other's account numbers (P06-042).
+- **Tension with [I17](I17_choose-what-to-share.md):** P01 doesn't want AI to read account numbers (P01-066), and P07 doesn't want to link an account (P07-080).

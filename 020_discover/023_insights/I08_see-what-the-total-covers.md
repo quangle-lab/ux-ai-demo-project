@@ -5,8 +5,9 @@ status: draft
 code: I08
 themes:
   - To know where their money went and not waste it
-quotes: [P02-062, P02-060, P02-080, P02-112, P01-054, P01-042]
-participants: [P01, P02]
+quotes: [P02-062, P02-060, P02-080, P02-112, P01-054, P01-042, P08-016, P06-056, P07-070]
+participants: [P01, P02, P06, P07, P08]
+strength: medium
 ---
 
 # I08 · See what the total covers
@@ -37,10 +38,19 @@ participants: [P01, P02]
 - **P01-042** · Unclassified<br>
   "Mỗi lần có khoản mới mình đều vào xem."<br>
   *P01 checks every new entry.*
+- **P08-016** · To know where their money went and not waste it<br>
+  "Tui gửi nguyên cái bảng luôn, chứ không chỉ nhắn mỗi con số, để ai thắc mắc thì tự dò."<br>
+  *Sends the whole table so anyone with a question can check.*
+- **P06-056** · To know where their money went and not waste it<br>
+  "chị vẫn muốn nhìn thấy tất cả vì sợ có những khoản tưởng không liên quan mà lại liên quan"<br>
+  *Wants to see every cost, in case one turns out to concern them.*
+- **P07-070** · To believe the final number<br>
+  "Em chỉ coi lại mình có trả cái này, ăn cái này thì ok"<br>
+  *Skims the list to recognise what they took part in.*
 
-Quotes come from 2 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 5 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- **Points the other way:** P04 simply pays the amount asked ("kêu đưa nhiêu tiền đưa", P04-042), and P02's friends didn't check P02's figures (P02-058).
-- P01's turns show the behaviour but give no reason, so the "feel at ease" part rests on P02 alone.
+- The need varies. P06 only glances through (P06-054), P04 simply pays the amount asked (P04-042), and P02's friends didn't check P02's figures (P02-058).
+- P01's turns show the behaviour but give no reason. "Feel at ease" rests mainly on P02 (P02-060).

@@ -5,8 +5,9 @@ status: draft
 code: I11
 themes:
   - To avoid awkwardness with friends
-quotes: [P02-084, P02-086, P02-050]
-participants: [P02]
+quotes: [P02-084, P02-086, P02-050, P07-064]
+participants: [P02, P07]
+strength: weak
 ---
 
 # I11 · Get paid back without chasing
@@ -28,10 +29,13 @@ participants: [P02]
 - **P02-050** · To avoid awkwardness with friends<br>
   "em không đòi ngay thôi. Em note hết vào chứ em chưa đòi thôi"<br>
   *Writes everything down but puts off asking.*
+- **P07-064** · To avoid awkwardness with friends<br>
+  "mình nhắc lại giống như kiểu đòi hay push người ta thì cũng hơi ngại tại cũng là bạn bè mình mà"<br>
+  *Reminding a friend feels like pushing them.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 2 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- One participant only, and P02's friends paid soon after one message (P02-084). The discomfort is real, but no unpaid money was reported.
-- **Points the other way:** P03 messages the group to settle and mentions no discomfort (P03-048). In P01's group, nobody has to remind anyone (P01-018).
+- P02's friends paid soon after one message (P02-084), and P07 says they've never had to chase anyone (P07-060). P07-064 answers a "what if" question.
+- **Points the other way:** P03 and P08 message the group and mention no discomfort (P03-048, P08-018). P06 travels only with close friends and never has to ask (P06-044).

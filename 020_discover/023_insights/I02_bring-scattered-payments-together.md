@@ -5,8 +5,9 @@ status: draft
 code: I02
 themes:
   - To get the payment done with whoever is handy
-quotes: [P03-030, P03-002, P03-024, P02-052, P04-012, P01-012, P03-038]
-participants: [P01, P02, P03, P04]
+quotes: [P03-030, P03-002, P03-024, P02-052, P04-012, P01-012, P03-038, P05-024, P06-012, P07-014, P08-006]
+participants: [P01, P02, P03, P04, P05, P06, P07, P08]
+strength: very high
 ---
 
 # I02 · Bring scattered payments together
@@ -40,10 +41,22 @@ participants: [P01, P02, P03, P04]
 - **P03-038** · To believe the final number<br>
   "cả 6 thằng cùng trả chẳng hạn. Thì dòng tiền nó bị kiểu rối vào nhau"<br>
   *With many payers, the money gets hard to untangle.*
+- **P05-024** · To get the payment done with whoever is handy<br>
+  "Cũng chả ai dặn ai hay gì đâu."<br>
+  *Nobody agrees who pays. P05 simply pays when the bill comes.*
+- **P06-012** · To get the payment done with whoever is handy<br>
+  "người nào tiện có tiền mặt nhất thì sẽ trả và thay phiên nhau"<br>
+  *Whoever has the most cash pays, in turns.*
+- **P07-014** · To get the payment done with whoever is handy<br>
+  "ai tiện thì trả xong rồi sẽ chia lại trực tiếp cái khoản đó"<br>
+  *Whoever is handy pays, and that cost is split directly.*
+- **P08-006** · To get the payment done with whoever is handy<br>
+  "Kiểu đến quán, ai tiện thì người đó trả trước"<br>
+  *At each place, whoever is handy pays.*
 
-Quotes come from 4 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: very high**, 8 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- P02 paid for the whole Đà Lạt trip alone (P02-014), so scattered payments don't happen on every trip.
+- **Points the other way:** P02 paid for the whole Đà Lạt trip (P02-014), and P05 pays first about 80% of the time (P05-014).
 - P03-038 is an example P03 made up to explain the problem, not a specific event.

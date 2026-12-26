@@ -5,8 +5,9 @@ status: draft
 code: I13
 themes:
   - To get the dreaded job done by handing it to one person
-quotes: [P04-020, P04-038, P04-042, P02-056]
-participants: [P02, P04]
+quotes: [P04-020, P04-038, P04-042, P02-056, P06-052, P05-122]
+participants: [P02, P04, P05, P06]
+strength: medium
 ---
 
 # I13 · Someone to take the lead on money
@@ -31,10 +32,16 @@ participants: [P02, P04]
 - **P02-056** · To get the dreaded job done by handing it to one person<br>
   "trong một nhóm bạn thì sẽ có một người như thế, và là cái người đấy là cái người mà bọn em sẽ hay tin tưởng là người sẽ chi trước"<br>
   *P02's friends usually rely on one trusted person.*
+- **P06-052** · To get the dreaded job done by handing it to one person<br>
+  "chị không giỏi toán, chỉ tính được phần của mình còn lại phải nhờ mọi người tính giúp"<br>
+  *Before using an app, relied on others for the sums.*
+- **P05-122** · To get the dreaded job done by handing it to one person<br>
+  "nó cũng chỉ cần điền tiền thôi. Còn người làm hàm sẽ là em"<br>
+  *P05's friend only fills in amounts, and P05 does the formulas.*
 
-Quotes come from 2 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 4 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- **Points the other way:** in P01's and P03's groups, each payer logs their own costs in an app (P01-012, P03-020).
+- **Points the other way:** in P01's, P03's and P06's groups, each payer records their own costs (P01-012, P03-020, P06-018). P07's group on the Đà Lạt trip had no one in charge of money (P07-014).
 - **Tension with [I15](I15_everyone-has-a-part.md):** P02 also liked a trip where everyone paid for something.

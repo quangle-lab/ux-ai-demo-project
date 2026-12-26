@@ -6,8 +6,9 @@ code: I05
 themes:
   - To stick with what the group already has or does
   - To spare themselves manual work and fuss
-quotes: [P02-122, P02-128, P02-132, P02-134, P01-070]
-participants: [P01, P02]
+quotes: [P02-122, P02-128, P02-132, P02-134, P01-070, P05-150, P06-020, P05-168]
+participants: [P01, P02, P05, P06]
+strength: medium
 ---
 
 # I05 · Nothing new to learn for the group
@@ -36,10 +37,20 @@ participants: [P01, P02]
 - **P01-070** · To spare themselves manual work and fuss<br>
   "không bắt tạo tài khoản. Chỉ cần 1 bạn tạo nhóm rồi gửi link qua Zalo, mọi người bấm vào link là tham gia được luôn"<br>
   *Where joining took one tap in a chat they already used, the group joined.*
+- **P05-150** · To stick with what the group already has or does<br>
+  "bắt buộc người đi cùng trip sẽ cần phải có app và liên kết với nhau"<br>
+  *Part of why P05 stopped using Tricount: another app, and everyone needs it.*
+- **P06-020** · To stick with what the group already has or does<br>
+  "chị vẫn dùng Splitwise như một thói quen"<br>
+  *Stays with an app out of habit, though others are free.*
+- **P05-168** · To stick with what the group already has or does<br>
+  "Cho tới khi mà thực sự là có một con app gọi là khiến tôi suy nghĩ lại thì chắc nó cũng phải wow lắm đấy."<br>
+  *A new app would have to be very good to replace the sheet.*
 
-Quotes come from 2 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 4 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- Why the friends didn't join is P02's reading of them. None of them was interviewed.
+- Why P02's friends didn't join is P02's reading of them. None of them was interviewed.
+- P05 isn't sure of the reasons for leaving Tricount: it was long ago (P05-150). P01 says joining needs only a link and no account (P01-070).
 - P02-132 suggests some people may not want to track at all, and an easier way in wouldn't change that.

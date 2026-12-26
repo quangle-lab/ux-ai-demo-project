@@ -5,8 +5,9 @@ status: draft
 code: I07
 themes:
   - To be fair to people with different means or shares
-quotes: [P01-026, P01-030, P04-028, P04-032]
-participants: [P01, P04]
+quotes: [P01-026, P01-030, P04-028, P04-032, P05-130, P07-050, P06-028, P08-020]
+participants: [P01, P04, P05, P06, P07, P08]
+strength: high
 ---
 
 # I07 · Pay only for what you took part in
@@ -31,10 +32,22 @@ participants: [P01, P04]
 - **P04-032** · To be fair to people with different means or shares<br>
   "[Nhà A] là 2 người lớn, 1 em bé 8 tuổi thì là 2 đầu người. (…) [nhà B] thì em bé 10 tuổi là tính là 3 đầu người"<br>
   *The same rule applied to two real households.*
+- **P05-130** · To be fair to people with different means or shares<br>
+  "Có lúc thì kiểu chênh ít thì bọn em sẽ chia bằng. (…) món nào mà chênh quá thì bọn em cũng sẽ chụp lại hóa đơn để note lại"<br>
+  *Splits equally when the gap is small, by dish when it's large.*
+- **P07-050** · To be fair to people with different means or shares<br>
+  "ai ăn cái gì hay hoạt động chi tiêu gì thì sẽ trả đúng cái số đó thôi chứ sẽ không chia đều"<br>
+  *On the Thailand company trip, everyone paid for exactly what they had.*
+- **P06-028** · To be fair to people with different means or shares<br>
+  "Trừ khi có người không ăn gì, chỉ ngồi uống ly nước thì mới tính riêng."<br>
+  *Leaves out someone who didn't eat, otherwise splits equally.*
+- **P08-020** · To be fair to people with different means or shares<br>
+  "ủa món này em đâu có ăn đâu"<br>
+  *A friend objects to being charged for a dish they didn't have.*
 
-Quotes come from 2 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: high**, 6 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- **Points the other way:** P02's group splits everything equally, even when dishes differ, because exact splitting is a hassle (P02-102).
+- **Points the other way:** equal split is often good enough. P02's group splits everything equally, because exact splitting is a hassle (P02-102), and P06's does so 99% of the time (P06-028).
 - P04 isn't sure of the exact age limit: both 8 and 10 come up (P04-028).

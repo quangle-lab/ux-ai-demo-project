@@ -5,8 +5,9 @@ status: draft
 code: I03
 themes:
   - To spare themselves manual work and fuss
-quotes: [P02-094, P01-050, P01-052, P03-058]
-participants: [P01, P02, P03]
+quotes: [P02-094, P01-050, P01-052, P03-058, P05-058, P05-066, P07-074]
+participants: [P01, P02, P03, P05, P07]
+strength: medium
 ---
 
 # I03 · Less typing and adding up
@@ -31,10 +32,20 @@ participants: [P01, P02, P03]
 - **P03-058** · To spare themselves manual work and fuss<br>
   "em không quen dùng Google Sheet bằng điện thoại lắm. Thỉnh thoảng cứ lại phải mở máy tính ra. Hơi rắc rối."<br>
   *Sheets are awkward on a phone. The notes file marks this turn with ⚠️.*
+- **P05-058** · To spare themselves manual work and fuss<br>
+  "nó không bị double. Tức là thì mình chỉ cần ghi một lần thôi"<br>
+  *Would rather write each cost once than copy it from a note to a sheet.*
+- **P05-066** · To spare themselves manual work and fuss<br>
+  "điện thoại đâu có sinh ra để sử dụng Google Sheet đâu"<br>
+  *Sheets belong on a computer, not a phone.*
+- **P07-074** · To spare themselves manual work and fuss<br>
+  "có cái bill thì cách em làm là quăng vào ChatGPT"<br>
+  *Already hands restaurant bills to ChatGPT to do the split.*
 
-Quotes come from 3 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 5 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
 - The effort is modest for P02: "khoảng 15" for the sums, which we read as minutes (P02-144).
-- P01 and P03 now use an app, so their examples are about how they used to do it.
+- **Points the other way:** P05 is very happy with Google Sheets and finds copying notes into it no trouble (P05-164).
+- P01 and P03 now use an app, so their examples are about how they used to do it. P07-074 is about eating out, not a trip.

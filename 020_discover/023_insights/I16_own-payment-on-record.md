@@ -5,8 +5,9 @@ status: draft
 code: I16
 themes:
   - To not end up paying for it themselves
-quotes: [P03-034, P03-032, P01-022]
-participants: [P01, P03]
+quotes: [P03-034, P03-032, P01-022, P08-010]
+participants: [P01, P03, P08]
+strength: medium
 ---
 
 # I16 · Get your own payment on record
@@ -28,10 +29,13 @@ participants: [P01, P03]
 - **P01-022** · Unclassified<br>
   "Thường cuối ngày nếu nhớ ra thì mọi người ghi vào luôn, không thì nhắc nhau."<br>
   *In P01's group, logging depends on memory and reminders.*
+- **P08-010** · To not forget what can't be looked up later<br>
+  "cái bánh tráng hôm đấy ai trả ấy nhỉ, hết bao nhiêu?"<br>
+  *Later, nobody is sure who paid or how much.*
 
-Quotes come from 2 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 3 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
 - Only P03 states the rule that a forgotten cost is the payer's loss, and says it rarely happens (P03-034).
-- Close to [I01](I01_log-without-stopping.md). That one is about not interrupting the moment, this one about not losing money.
+- Close to [I18](I18_capture-what-leaves-no-trace.md). That one is about costs with no receipt, this one about the payer not losing money.

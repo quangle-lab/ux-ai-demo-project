@@ -6,8 +6,9 @@ code: I17
 themes:
   - To keep their privacy
   - To spare themselves manual work and fuss
-quotes: [P01-062, P01-064, P01-066, P01-060]
-participants: [P01]
+quotes: [P01-062, P01-064, P01-066, P01-060, P06-068, P06-066]
+participants: [P01, P06]
+strength: weak
 ---
 
 # I17 · Choose what to share
@@ -33,10 +34,17 @@ participants: [P01]
 - **P01-060** · To spare themselves manual work and fuss<br>
   "có tính năng đó thì tiện, đỡ phải điền tay từng khoản"<br>
   *Likes the idea of AI reading receipts.*
+- **P06-068** · To keep their privacy<br>
+  "Vị trí thời gian thực (location immediately) thì chị không muốn chia sẻ. (…) chị hơi lo là chụp hóa đơn lên liệu có bị lộ thông tin"<br>
+  *Won't share live location, and worries what a receipt photo gives away.*
+- **P06-066** · To keep their privacy<br>
+  "không thích bị công nghệ theo dõi quanh mình"<br>
+  *Dislikes being tracked by technology.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 2 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- One participant only, **reacting to features the interviewer described** (AI, GPS, bank link). It's an opinion about something imagined, not a past event, so treat it as weak evidence.
+- P01 and P06 were **reacting to features the interviewer described** (AI, GPS, bank link). These are opinions about something imagined, not past events, so treat them as weak evidence.
+- **Points the other way:** P07 sees nothing sensitive on a bill (P07-078) and is fine with location reminders (P07-076).
 - This is privacy from the app. It doesn't cover the brief's scenario 4, privacy from other group members, and no quote filed under the privacy theme does.

@@ -6,8 +6,9 @@ code: I12
 themes:
   - To avoid awkwardness with friends
   - To know where their money went and not waste it
-quotes: [P02-066, P02-064, P02-114]
-participants: [P02]
+quotes: [P02-066, P02-064, P02-114, P08-016]
+participants: [P02, P08]
+strength: weak
 ---
 
 # I12 · Check a cost without asking
@@ -30,10 +31,14 @@ participants: [P02]
 - **P02-114** · To know where their money went and not waste it<br>
   "nên có một cái app mà mọi người đều checking, checking số tiền đó"<br>
   *Repeats the wish that everyone can check.*
+- **P08-016** · To know where their money went and not waste it<br>
+  "để ai thắc mắc thì tự dò"<br>
+  *The other side: P08 sends the full table so friends can check for themselves.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 2 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- One participant only. P02 describes what they usually do, not one specific time.
+- The awkwardness is P02's alone, and P02 describes what they usually do, not one specific time.
+- **Points the other way:** one of P08's friends did ask openly about a dish (P08-020).
 - Close to [I08](I08_see-what-the-total-covers.md). That one is about what people see, this one about not having to ask.

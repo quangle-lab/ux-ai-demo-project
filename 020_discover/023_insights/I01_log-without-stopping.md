@@ -6,8 +6,9 @@ code: I01
 themes:
   - To avoid stopping the fun for money admin
   - To spend time with their people
-quotes: [P01-024, P02-044, P02-152, P01-010, P04-008]
-participants: [P01, P02, P04]
+quotes: [P01-024, P02-044, P02-152, P01-010, P04-008, P05-152, P05-156, P08-008]
+participants: [P01, P02, P04, P05, P08]
+strength: medium
 ---
 
 # I01 · Log costs without stopping the fun
@@ -36,11 +37,20 @@ participants: [P01, P02, P04]
 - **P04-008** · To spend time with their people<br>
   "giống như thư giãn bữa cuối trước khi vô học"<br>
   *Background: the trip is a time to relax.*
+- **P05-152** · To avoid stopping the fun for money admin<br>
+  "mình vừa mới thanh toán xong, mình còn kiểu moving, mình còn đi chỗ này chỗ kia"<br>
+  *Filling in an app right after paying gets in the way of moving on.*
+- **P05-156** · To avoid stopping the fun for money admin<br>
+  "để những khi nào mà hợp lý, thời gian hợp lý em sẽ ghi sau"<br>
+  *Prefers to log when there's a good moment.*
+- **P08-008** · To avoid stopping the fun for money admin<br>
+  "Mua xong tui chụp lại gửi vào group rồi thôi, đi chơi tiếp."<br>
+  *A photo to the group chat is enough to carry on. The sums wait.*
 
-Quotes come from 3 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: medium**, 4 of 8 participants, plus P04 as background. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- P04 is background only: the statement rests on P01 and P02.
-- **Points the other way:** P03 logs within seconds of paying, though friends wait until they're home (P03-032).
-- P02 says nothing was ever missed this way (P02-048). In P01's group, people sometimes need reminding (P01-022).
+- P04 is background only: the statement rests on P01, P02, P05 and P08.
+- **Points the other way:** P03 and P06 log within seconds of paying (P03-032, P06-022).
+- Putting it off has a cost. P02 says nothing was ever missed (P02-048), but P01's group needs reminding (P01-022) and P08's group forgets snacks (P08-010). See [I18](I18_capture-what-leaves-no-trace.md).

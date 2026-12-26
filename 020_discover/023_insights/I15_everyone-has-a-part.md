@@ -7,6 +7,7 @@ themes:
   - To have everyone take part
 quotes: [P02-106, P02-112]
 participants: [P02]
+strength: weak
 ---
 
 # I15 · Everyone has a part in the trip
@@ -26,9 +27,10 @@ participants: [P02]
   "không nhất thiết là phải là một người chi cho tất cả, mà có thể là nhiều người được nhập cái khoản chi mình vào"<br>
   *Suggests that several people can pay and enter their own costs.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 1 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
 - One participant and one trip. How the others felt about it isn't known.
 - **Tension with [I13](I13_someone-to-take-the-lead.md):** other groups would rather leave it all to one person.
+- P06 would like one person to pay for everything each day, to avoid mix-ups rather than to involve people (P06-060).

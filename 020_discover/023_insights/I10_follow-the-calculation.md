@@ -5,13 +5,14 @@ status: draft
 code: I10
 themes:
   - To believe the final number
-quotes: [P03-040, P03-042, P03-046, P03-036]
-participants: [P03]
+quotes: [P03-040, P03-042, P03-046, P03-036, P05-120, P05-124, P05-084]
+participants: [P03, P05]
+strength: weak
 ---
 
 # I10 · Follow how the number was worked out
 
-> A group member who gets a final amount from an app needs to follow how it was worked out, so they can trust it and pay without redoing the sums.
+> A group member who gets a final amount from an app or a spreadsheet needs to follow how it was worked out, so they can trust it and pay without redoing the sums.
 
 ## Themes
 
@@ -31,11 +32,20 @@ participants: [P03]
 - **P03-036** · To believe the final number<br>
   "chỉ có cách là tin nó thôi. Chứ không tự tính lại thì nó rắc rối quá (…) nó tách ra, nó dùng riêng"<br>
   *With many costs, checking by hand is too much. The friend now works out transfers separately. The notes file marks this turn with ⚠️.*
+- **P05-120** · To believe the final number<br>
+  "Em rà soát lại file để em biết được là các cái công thức bên trong nó đúng."<br>
+  *As a member, checks the formulas in the sheet.*
+- **P05-124** · To believe the final number<br>
+  "kể cả là nếu nó có làm hàm thì em vẫn sẽ rà soát lại"<br>
+  *Rechecks even when a close friend did the formulas.*
+- **P05-084** · To believe the final number<br>
+  "cái số tiền ở trong cái phần sum ở dưới cuối cùng nó sẽ bằng 0"<br>
+  *As bookkeeper, makes sure the balances add up to zero before sending.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 2 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
-- The distrust is one friend's, told by P03. The friend wasn't interviewed.
-- Part of the confusion comes from using the app for household costs too, not only trips (P03-036).
-- **Points the other way:** P02's friends didn't check, which P02 puts down to clear notes (P02-058).
+- In P03's group the distrust is one friend's, told by P03. The friend wasn't interviewed.
+- Part of that confusion comes from using the app for household costs too, not only trips (P03-036).
+- **Points the other way:** P06 trusts Splitwise completely (P06-042). P07 only wants the amount to look about right (P07-068). P02's friends didn't check (P02-058).

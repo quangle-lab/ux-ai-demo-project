@@ -7,6 +7,7 @@ themes:
   - To be fair to people with different means or shares
 quotes: [P01-014, P01-026, P01-018, P01-038]
 participants: [P01]
+strength: weak
 ---
 
 # I06 · Shares that fit what people can afford
@@ -32,9 +33,10 @@ participants: [P01]
   "Trừ bạn intern không đủ tiền ngay thì đợi tầm 1 tuần - 10 ngày có lương mới trả."<br>
   *Others pay in 1–3 days. Interns get 7–10.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 1 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
 - One participant and one group, told by a full-time colleague. The interns' own view is missing.
+- None of the other seven describes smaller shares for people who earn less.
 - The goal ("so that everyone can come along") is our interpretation. P01 describes the arrangement, not the reason.

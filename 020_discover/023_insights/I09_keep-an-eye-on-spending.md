@@ -7,6 +7,7 @@ themes:
   - To know where their money went and not waste it
 quotes: [P02-060, P02-134, P02-136]
 participants: [P02]
+strength: weak
 ---
 
 # I09 · Keep an eye on spending
@@ -29,7 +30,7 @@ participants: [P02]
   "em cũng đang cố gắng là quan tâm đến những khoản cá nhân nữa"<br>
   *Now watches personal spending too.*
 
-Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+**Evidence strength: weak**, 1 of 8 participants. Quotes are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
 
 ## Limits
 
