@@ -22,28 +22,28 @@ strength: medium
 
 ## Quotes
 
-- **P01-024** · To avoid stopping the fun for money admin<br>
+- <a id="p01-024"></a>**P01-024** · To avoid stopping the fun for money admin<br>
   "Thường là nói chuyện rồi chơi nên không nghĩ đến việc đưa lên app."<br>
   *Logging waits because people are talking and enjoying themselves.*
-- **P02-044** · To avoid stopping the fun for money admin<br>
+- <a id="p02-044"></a>**P02-044** · To avoid stopping the fun for money admin<br>
   "em tránh cái việc là kiểu em vừa chi tiền xong rồi em phải note lại ngay thì em sẽ thấy nó sẽ hơi bị mất thời gian (…) Khi em chuyển khoản thì em sẽ note vào cái phần lời nhắn"<br>
   *Avoids logging on the spot. The bank transfer message holds the detail until the end of the day.*
-- **P02-152** · To avoid stopping the fun for money admin<br>
+- <a id="p02-152"></a>**P02-152** · To avoid stopping the fun for money admin<br>
   "thay việc là mỗi lần hoạt động chị lại phải note một lần thì chị chỉ cần note một lần thôi, cuối ngày thôi"<br>
   *Prefers one round of notes a day over one per activity.*
-- **P01-010** · To spend time with their people<br>
+- <a id="p01-010"></a>**P01-010** · To spend time with their people<br>
   "Bình thường chơi với nhau khá thân nên rủ nhau đi chơi."<br>
   *Background: the trip is about being together.*
-- **P04-008** · To spend time with their people<br>
+- <a id="p04-008"></a>**P04-008** · To spend time with their people<br>
   "giống như thư giãn bữa cuối trước khi vô học"<br>
   *Background: the trip is a time to relax.*
-- **P05-152** · To avoid stopping the fun for money admin<br>
+- <a id="p05-152"></a>**P05-152** · To avoid stopping the fun for money admin<br>
   "mình vừa mới thanh toán xong, mình còn kiểu moving, mình còn đi chỗ này chỗ kia"<br>
   *Filling in an app right after paying gets in the way of moving on.*
-- **P05-156** · To avoid stopping the fun for money admin<br>
+- <a id="p05-156"></a>**P05-156** · To avoid stopping the fun for money admin<br>
   "để những khi nào mà hợp lý, thời gian hợp lý em sẽ ghi sau"<br>
   *Prefers to log when there's a good moment.*
-- **P08-008** · To avoid stopping the fun for money admin<br>
+- <a id="p08-008"></a>**P08-008** · To avoid stopping the fun for money admin<br>
   "Mua xong tui chụp lại gửi vào group rồi thôi, đi chơi tiếp."<br>
   *A photo to the group chat is enough to carry on. The sums wait.*
 

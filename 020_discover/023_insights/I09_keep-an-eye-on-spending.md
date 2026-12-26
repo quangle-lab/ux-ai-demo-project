@@ -20,13 +20,13 @@ strength: weak
 
 ## Quotes
 
-- **P02-060** · To know where their money went and not waste it<br>
+- <a id="p02-060"></a>**P02-060** · To know where their money went and not waste it<br>
   "em muốn vừa tiết kiệm nhưng mà vẫn đảm bảo được trải nghiệm của mình"<br>
   *Wants to save and still enjoy the trip.*
-- **P02-134** · To know where their money went and not waste it<br>
+- <a id="p02-134"></a>**P02-134** · To know where their money went and not waste it<br>
   "cái việc chi tiêu của mình nếu như mà mình không kiểm soát được nó thì nó rất là risky. Nó về sau mình sẽ bị hối hận."<br>
   *Links losing control of spending to later regret.*
-- **P02-136** · To know where their money went and not waste it<br>
+- <a id="p02-136"></a>**P02-136** · To know where their money went and not waste it<br>
   "em cũng đang cố gắng là quan tâm đến những khoản cá nhân nữa"<br>
   *Now watches personal spending too.*
 

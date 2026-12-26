@@ -20,19 +20,19 @@ strength: weak
 
 ## Quotes
 
-- **P05-102** · To be sure everyone has paid<br>
+- <a id="p05-102"></a>**P05-102** · To be sure everyone has paid<br>
   "đông người thì không đảm bảo, thì sẽ phải tự track lại ngân hàng xem là chuyển chưa, xong rồi remind"<br>
   *With more people, has to check the bank and send reminders.*
-- **P05-104** · To be sure everyone has paid<br>
+- <a id="p05-104"></a>**P05-104** · To be sure everyone has paid<br>
   "Cũng khá là bất tiện nhưng mà đấy là trong trường hợp nhóm đông thôi."<br>
   *A nuisance, but only in big groups.*
-- **P05-106** · To be sure everyone has paid<br>
+- <a id="p05-106"></a>**P05-106** · To be sure everyone has paid<br>
   "Đông là từ năm người đổ lên."<br>
   *"Big" starts at five people.*
-- **P05-110** · To be sure everyone has paid<br>
+- <a id="p05-110"></a>**P05-110** · To be sure everyone has paid<br>
   "Ai chuyển khoản xong rồi thì confirm lại cho tôi."<br>
   *Asks everyone to confirm once they've paid.*
-- **P08-018** · To be sure everyone has paid<br>
+- <a id="p08-018"></a>**P08-018** · To be sure everyone has paid<br>
   "tui còn phải ngồi ghép, đứa này bank cho đứa kia bao nhiêu (…) Cũng có đứa im im, tui phải hú một câu."<br>
   *Matches who pays whom, then nudges the quiet ones.*
 

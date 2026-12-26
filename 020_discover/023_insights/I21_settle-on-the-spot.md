@@ -20,19 +20,19 @@ strength: medium
 
 ## Quotes
 
-- **P07-032** · To settle right away and be done with it<br>
+- <a id="p07-032"></a>**P07-032** · To settle right away and be done with it<br>
   "chia nhau ngay tại quán rồi trả luôn ngay tại chỗ đó, chứ không có đợi tới cuối ngày"<br>
   *Splits and pays at the table.*
-- **P07-030** · To settle right away and be done with it<br>
+- <a id="p07-030"></a>**P07-030** · To settle right away and be done with it<br>
   "đi ăn xong rồi trả liền nên cũng không có trường hợp nào bị thiếu hay bị quên"<br>
   *Paying straight away means nothing gets forgotten.*
-- **P07-072** · To settle right away and be done with it<br>
+- <a id="p07-072"></a>**P07-072** · To settle right away and be done with it<br>
   "ưu tiên trả tại chỗ những khoản chi phí trong chuyến đi luôn"<br>
   *Would do it the same way again, because transfers are easy.*
-- **P08-022** · To settle right away and be done with it<br>
+- <a id="p08-022"></a>**P08-022** · To settle right away and be done with it<br>
   "mọi người bank lại luôn trong ngày, coi như xong rồi"<br>
   *Transport was paid back the same day and left out of the table.*
-- **P03-024** · To get the payment done with whoever is handy<br>
+- <a id="p03-024"></a>**P03-024** · To get the payment done with whoever is handy<br>
   "Tiền ăn thì chủ yếu là bọn em split luôn tại quán."<br>
   *In the US, the group mostly splits meals at the restaurant.*
 

@@ -22,13 +22,13 @@ strength: medium
 
 ## Quotes
 
-- **P06-036** · To let small things go between friends<br>
+- <a id="p06-036"></a>**P06-036** · To let small things go between friends<br>
   "Thỉnh thoảng chị ngẫu hứng khao mọi người (…) trả tiền xong thì chị bỏ qua luôn chứ không ghi vào app"<br>
   *Treats friends to coffee and never logs it.*
-- **P07-066** · To let small things go between friends<br>
+- <a id="p07-066"></a>**P07-066** · To let small things go between friends<br>
   "có mấy khoản Grab không quá lớn thì em cũng không đòi lại mọi người luôn"<br>
   *Doesn't claim small rides they also took.*
-- **P01-030** · To be fair to people with different means or shares<br>
+- <a id="p01-030"></a>**P01-030** · To be fair to people with different means or shares<br>
   "không phải bao cả nhóm mà chỉ bao riêng một người, ghi vào để chia cho những người còn lại"<br>
   *A treat for one person still gets logged, so the others share the rest.*
 

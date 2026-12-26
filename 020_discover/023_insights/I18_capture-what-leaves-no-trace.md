@@ -20,16 +20,16 @@ strength: medium
 
 ## Quotes
 
-- **P05-042** · To not forget what can't be looked up later<br>
+- <a id="p05-042"></a>**P05-042** · To not forget what can't be looked up later<br>
   "Nếu mà phải chi tiền mặt thì thường là dễ bị quên (…) vừa thanh toán xong bằng tiền mặt cái là ghi vào trong note luôn"<br>
   *Writes cash payments down at once, though everything else waits.*
-- **P07-046** · To not forget what can't be looked up later<br>
+- <a id="p07-046"></a>**P07-046** · To not forget what can't be looked up later<br>
   "Thường những cái ghi lại là những cái không có record kiểu hóa đơn hay bill, ví dụ đi ăn street food"<br>
   *The group only noted what had no receipt.*
-- **P08-010** · To not forget what can't be looked up later<br>
+- <a id="p08-010"></a>**P08-010** · To not forget what can't be looked up later<br>
   "mấy món ăn vặt là hay bị nhất (…) mỗi đứa nhớ một kiểu, phải ngồi nhẩm lại"<br>
   *Snacks get forgotten most, and everyone remembers them differently.*
-- **P06-022** · To not forget what can't be looked up later<br>
+- <a id="p06-022"></a>**P06-022** · To not forget what can't be looked up later<br>
   "vừa trả tiền xong là chị rút điện thoại ra lưu vào phần Notes ngay lập tức"<br>
   *Never forgets, because each payment goes into Notes at once.*
 

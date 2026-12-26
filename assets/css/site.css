@@ -127,6 +127,16 @@ details[open] > summary .chev { transform: rotate(45deg); }
 .doc table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
 .doc th, .doc td { border: 1px solid var(--border); padding: 7px 12px; text-align: left; vertical-align: top; }
 .doc th { background: var(--bg-subtle); font-weight: 600; }
+.doc h4 { font-size: 1.05rem; margin: 32px 0 6px; font-weight: 600; }
+
+/* Insights: evidence label and expandable quotes */
+.doc .strength { font-size: 14px; color: var(--fg-muted); }
+.doc details { margin: 0 0 24px; border: 1px solid var(--border); border-radius: 6px; }
+.doc details > summary { padding: 8px 16px; font-size: 15px; font-weight: 600; color: var(--accent); cursor: pointer; }
+.doc details > summary:hover { background: var(--bg-subtle); }
+.doc details[open] > summary { border-bottom: 1px solid var(--border); margin-bottom: 12px; }
+.doc details > summary .count { font-weight: 400; color: var(--fg-muted); }
+.doc details > :not(summary) { margin-left: 16px; margin-right: 16px; }
 .empty-note { color: var(--fg-muted); border: 1px dashed var(--border); border-radius: 6px; padding: 16px; }
 
 /* Previous / next */

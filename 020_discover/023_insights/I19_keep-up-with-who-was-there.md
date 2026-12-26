@@ -22,22 +22,22 @@ strength: medium
 
 ## Quotes
 
-- **P08-014** · To spare themselves manual work and fuss<br>
+- <a id="p08-014"></a>**P08-014** · To spare themselves manual work and fuss<br>
   "Nhóm tui lại người ra người vào liên tục, nên tui phải nhớ xem hôm đấy có những ai, trong đó có ai không ăn món này không. (…) Nhớ không nổi thì hỏi lại trong group"<br>
   *Has to remember who was there each day, or ask and wait.*
-- **P08-004** · Unclassified<br>
+- <a id="p08-004"></a>**P08-004** · Unclassified<br>
   "người đến người về lộn xộn lắm"<br>
   *The group went from 3 to 7 people and back to 4.*
-- **P05-128** · To spare themselves manual work and fuss<br>
+- <a id="p05-128"></a>**P05-128** · To spare themselves manual work and fuss<br>
   "nó chỉ khó chịu khi mà trong trường hợp đấy là nó bị lẻ người"<br>
   *Named as the most annoying part: formulas when the headcount changes.*
-- **P05-070** · To spare themselves manual work and fuss<br>
+- <a id="p05-070"></a>**P05-070** · To spare themselves manual work and fuss<br>
   "có khoản thì chỉ chia cho hai người thôi, có khoản thì lại chia cho ba người"<br>
   *On the last trip, costs were shared by two, three or four people.*
-- **P08-020** · To be fair to people with different means or shares<br>
+- <a id="p08-020"></a>**P08-020** · To be fair to people with different means or shares<br>
   "sửa một ô là số của mấy người kia cũng nhảy theo, nên tui phải gửi lại bảng"<br>
   *One wrong name changes everyone's amount, so the table goes out again.*
-- **P07-076** · To spare themselves manual work and fuss<br>
+- <a id="p07-076"></a>**P07-076** · To spare themselves manual work and fuss<br>
   "em chụp bill nhưng không nhớ bao nhiêu người đã order trong bill đó, phải đi hỏi lại"<br>
   *A bill photo doesn't say who ordered.*
 

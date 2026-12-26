@@ -20,16 +20,16 @@ strength: weak
 
 ## Quotes
 
-- **P02-084** · To avoid awkwardness with friends<br>
+- <a id="p02-084"></a>**P02-084** · To avoid awkwardness with friends<br>
   "mình cứ rất ngại đi đòi tiền người ta ấy, mặc dù là đấy là tiền của mình"<br>
   *Feels awkward asking, even for their own money.*
-- **P02-086** · To avoid awkwardness with friends<br>
+- <a id="p02-086"></a>**P02-086** · To avoid awkwardness with friends<br>
   "em là một kiểu type người bị ngại đi đòi tiền"<br>
   *Sees it as part of who they are.*
-- **P02-050** · To avoid awkwardness with friends<br>
+- <a id="p02-050"></a>**P02-050** · To avoid awkwardness with friends<br>
   "em không đòi ngay thôi. Em note hết vào chứ em chưa đòi thôi"<br>
   *Writes everything down but puts off asking.*
-- **P07-064** · To avoid awkwardness with friends<br>
+- <a id="p07-064"></a>**P07-064** · To avoid awkwardness with friends<br>
   "mình nhắc lại giống như kiểu đòi hay push người ta thì cũng hơi ngại tại cũng là bạn bè mình mà"<br>
   *Reminding a friend feels like pushing them.*
 

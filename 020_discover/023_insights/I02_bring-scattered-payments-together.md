@@ -20,37 +20,37 @@ strength: very high
 
 ## Quotes
 
-- **P03-030** · To get the payment done with whoever is handy<br>
+- <a id="p03-030"></a>**P03-030** · To get the payment done with whoever is handy<br>
   "lúc đấy thằng nào tiện thì thằng ấy trả thôi"<br>
   *Whoever is handy pays.*
-- **P03-002** · To get the payment done with whoever is handy<br>
+- <a id="p03-002"></a>**P03-002** · To get the payment done with whoever is handy<br>
   "có mỗi em có cash thôi nên là em cũng trả hết cho chúng nó"<br>
   *Paid for everyone because no one else had cash.*
-- **P03-024** · To get the payment done with whoever is handy<br>
+- <a id="p03-024"></a>**P03-024** · To get the payment done with whoever is handy<br>
   "cái thằng xếp hàng nó sẽ trả một phát sáu vé luôn. Thì cái đấy là nó lại điền vào cái app tiếp xong rồi chia"<br>
   *The person in the queue buys six tickets, then adds them to the shared list.*
-- **P02-052** · To get the payment done with whoever is handy<br>
+- <a id="p02-052"></a>**P02-052** · To get the payment done with whoever is handy<br>
   "nó cũng kiểu ngẫu nhiên ấy"<br>
   *Becoming the payer was by chance, not planned.*
-- **P04-012** · To get the payment done with whoever is handy<br>
+- <a id="p04-012"></a>**P04-012** · To get the payment done with whoever is handy<br>
   "rảnh thì chị book cho em luôn đi. Trả tiền cho chị"<br>
   *Whoever is free books for the others and gets paid back.*
-- **P01-012** · Unclassified<br>
+- <a id="p01-012"></a>**P01-012** · Unclassified<br>
   "Những khoản lặt vặt như mua nước đồ này nọ thì tùy, lúc người này người kia trả."<br>
   *Small costs are paid by different people.*
-- **P03-038** · To believe the final number<br>
+- <a id="p03-038"></a>**P03-038** · To believe the final number<br>
   "cả 6 thằng cùng trả chẳng hạn. Thì dòng tiền nó bị kiểu rối vào nhau"<br>
   *With many payers, the money gets hard to untangle.*
-- **P05-024** · To get the payment done with whoever is handy<br>
+- <a id="p05-024"></a>**P05-024** · To get the payment done with whoever is handy<br>
   "Cũng chả ai dặn ai hay gì đâu."<br>
   *Nobody agrees who pays. P05 simply pays when the bill comes.*
-- **P06-012** · To get the payment done with whoever is handy<br>
+- <a id="p06-012"></a>**P06-012** · To get the payment done with whoever is handy<br>
   "người nào tiện có tiền mặt nhất thì sẽ trả và thay phiên nhau"<br>
   *Whoever has the most cash pays, in turns.*
-- **P07-014** · To get the payment done with whoever is handy<br>
+- <a id="p07-014"></a>**P07-014** · To get the payment done with whoever is handy<br>
   "ai tiện thì trả xong rồi sẽ chia lại trực tiếp cái khoản đó"<br>
   *Whoever is handy pays, and that cost is split directly.*
-- **P08-006** · To get the payment done with whoever is handy<br>
+- <a id="p08-006"></a>**P08-006** · To get the payment done with whoever is handy<br>
   "Kiểu đến quán, ai tiện thì người đó trả trước"<br>
   *At each place, whoever is handy pays.*
 

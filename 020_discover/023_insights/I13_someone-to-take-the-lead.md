@@ -20,22 +20,22 @@ strength: medium
 
 ## Quotes
 
-- **P04-020** · To get the dreaded job done by handing it to one person<br>
+- <a id="p04-020"></a>**P04-020** · To get the dreaded job done by handing it to one person<br>
   "Phải có người push chứ không có người push là càm ràm, không có ai muốn làm."<br>
   *Without someone pushing, nobody wants to do it.*
-- **P04-038** · To get the dreaded job done by handing it to one person<br>
+- <a id="p04-038"></a>**P04-038** · To get the dreaded job done by handing it to one person<br>
   "Chứ không là không ai làm, mà mấy cái việc này đâu phải ai cũng thích làm đâu."<br>
   *It's a job few people enjoy.*
-- **P04-042** · To get the dreaded job done by handing it to one person<br>
+- <a id="p04-042"></a>**P04-042** · To get the dreaded job done by handing it to one person<br>
   "kêu đưa nhiêu tiền đưa. Kiểu phải có người quản lý làm này nọ"<br>
   *Happy to pay whatever the organiser says.*
-- **P02-056** · To get the dreaded job done by handing it to one person<br>
+- <a id="p02-056"></a>**P02-056** · To get the dreaded job done by handing it to one person<br>
   "trong một nhóm bạn thì sẽ có một người như thế, và là cái người đấy là cái người mà bọn em sẽ hay tin tưởng là người sẽ chi trước"<br>
   *P02's friends usually rely on one trusted person.*
-- **P06-052** · To get the dreaded job done by handing it to one person<br>
+- <a id="p06-052"></a>**P06-052** · To get the dreaded job done by handing it to one person<br>
   "chị không giỏi toán, chỉ tính được phần của mình còn lại phải nhờ mọi người tính giúp"<br>
   *Before using an app, relied on others for the sums.*
-- **P05-122** · To get the dreaded job done by handing it to one person<br>
+- <a id="p05-122"></a>**P05-122** · To get the dreaded job done by handing it to one person<br>
   "nó cũng chỉ cần điền tiền thôi. Còn người làm hàm sẽ là em"<br>
   *P05's friend only fills in amounts, and P05 does the formulas.*
 

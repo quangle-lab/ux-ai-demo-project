@@ -22,16 +22,16 @@ strength: weak
 
 ## Quotes
 
-- **P02-066** · To avoid awkwardness with friends<br>
+- <a id="p02-066"></a>**P02-066** · To avoid awkwardness with friends<br>
   "nếu mà nhóm quá chung quá thì mình cũng hơi ngại ấy (…) em sẽ hỏi riêng cái bạn đã trả chi như vậy"<br>
   *Too shy to ask in the group chat, so asks the payer in private.*
-- **P02-064** · To avoid awkwardness with friends<br>
+- <a id="p02-064"></a>**P02-064** · To avoid awkwardness with friends<br>
   "nó cũng sẽ hơi kỳ (…) có một cái app hoặc là một cái gì đấy để mọi người đều checking được cái việc đó một cách chủ động"<br>
   *Asking for every detail feels pushy. Would rather check for themselves.*
-- **P02-114** · To know where their money went and not waste it<br>
+- <a id="p02-114"></a>**P02-114** · To know where their money went and not waste it<br>
   "nên có một cái app mà mọi người đều checking, checking số tiền đó"<br>
   *Repeats the wish that everyone can check.*
-- **P08-016** · To know where their money went and not waste it<br>
+- <a id="p08-016"></a>**P08-016** · To know where their money went and not waste it<br>
   "để ai thắc mắc thì tự dò"<br>
   *The other side: P08 sends the full table so friends can check for themselves.*
 

@@ -20,13 +20,13 @@ strength: weak
 
 ## Quotes
 
-- **P06-018** · To not pay for an app they rarely use<br>
+- <a id="p06-018"></a>**P06-018** · To not pay for an app they rarely use<br>
   "Dùng bản free thì mỗi ngày chỉ được log khoảng 5 lần/thành viên (…) cuối ngày tổng hợp lại thành một khoản chung rồi nạp vào app một lần"<br>
   *Works around the free limit by keeping notes and adding one total a day.*
-- **P06-032** · To not pay for an app they rarely use<br>
+- <a id="p06-032"></a>**P06-032** · To not pay for an app they rarely use<br>
   "không muốn trả tiền cho app mà một năm chỉ dùng vài lần"<br>
   *Plans to leave Splitwise over the price.*
-- **P06-060** · To not pay for an app they rarely use<br>
+- <a id="p06-060"></a>**P06-060** · To not pay for an app they rarely use<br>
   "Chị muốn tìm app khác không bắt đăng ký membership"<br>
   *Wants an app without a membership.*
 

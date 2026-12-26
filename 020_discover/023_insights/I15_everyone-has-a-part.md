@@ -20,10 +20,10 @@ strength: weak
 
 ## Quotes
 
-- **P02-106** · To have everyone take part<br>
+- <a id="p02-106"></a>**P02-106** · To have everyone take part<br>
   "Phân công mỗi người sẽ có thể chi một khoản nào đấy trong chuyến đi. (…) mỗi người sẽ involve vào cái chuyến trip đấy bằng cái đấy chứ không phải dồn cho một người là sẽ giữ tiền"<br>
   *On the Taiwan trip, each person was given something to pay for, and P02 liked how it involved everyone.*
-- **P02-112** · To know where their money went and not waste it<br>
+- <a id="p02-112"></a>**P02-112** · To know where their money went and not waste it<br>
   "không nhất thiết là phải là một người chi cho tất cả, mà có thể là nhiều người được nhập cái khoản chi mình vào"<br>
   *Suggests that several people can pay and enter their own costs.*
 

@@ -22,22 +22,22 @@ strength: weak
 
 ## Quotes
 
-- **P01-062** · To keep their privacy<br>
+- <a id="p01-062"></a>**P01-062** · To keep their privacy<br>
   "Nếu lúc nào app cũng truy cập vị trí 24/7 thì thấy không hay, có cảm giác bị xâm phạm."<br>
   *Constant location tracking feels intrusive.*
-- **P01-064** · To keep their privacy<br>
+- <a id="p01-064"></a>**P01-064** · To keep their privacy<br>
   "Thông tin cá nhân và vị trí thì không muốn chia sẻ."<br>
   *Doesn't want to share personal details or location.*
-- **P01-066** · To keep their privacy<br>
+- <a id="p01-066"></a>**P01-066** · To keep their privacy<br>
   "Liên kết được với app thì tốt, nhưng nếu AI đọc được số tài khoản hay gì đó thì không muốn."<br>
   *A bank link is welcome, but not AI reading the account number.*
-- **P01-060** · To spare themselves manual work and fuss<br>
+- <a id="p01-060"></a>**P01-060** · To spare themselves manual work and fuss<br>
   "có tính năng đó thì tiện, đỡ phải điền tay từng khoản"<br>
   *Likes the idea of AI reading receipts.*
-- **P06-068** · To keep their privacy<br>
+- <a id="p06-068"></a>**P06-068** · To keep their privacy<br>
   "Vị trí thời gian thực (location immediately) thì chị không muốn chia sẻ. (…) chị hơi lo là chụp hóa đơn lên liệu có bị lộ thông tin"<br>
   *Won't share live location, and worries what a receipt photo gives away.*
-- **P06-066** · To keep their privacy<br>
+- <a id="p06-066"></a>**P06-066** · To keep their privacy<br>
   "không thích bị công nghệ theo dõi quanh mình"<br>
   *Dislikes being tracked by technology.*
 

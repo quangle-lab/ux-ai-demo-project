@@ -20,16 +20,16 @@ strength: medium
 
 ## Quotes
 
-- **P03-034** · To not end up paying for it themselves<br>
+- <a id="p03-034"></a>**P03-034** · To not end up paying for it themselves<br>
   "ông nào mà quên không ghi vào thì tiền đấy coi như là tiền ông bao luôn (…) Nó ghi lịch sử giao dịch ấy. Thì vẫn truy vết được."<br>
   *An unlogged cost counts as the payer's treat. Payment history lets people trace it later.*
-- **P03-032** · Unclassified<br>
+- <a id="p03-032"></a>**P03-032** · Unclassified<br>
   "Em trả phát giây sau em lấy em ghi lại luôn."<br>
   *P03 logs within seconds of paying.*
-- **P01-022** · Unclassified<br>
+- <a id="p01-022"></a>**P01-022** · Unclassified<br>
   "Thường cuối ngày nếu nhớ ra thì mọi người ghi vào luôn, không thì nhắc nhau."<br>
   *In P01's group, logging depends on memory and reminders.*
-- **P08-010** · To not forget what can't be looked up later<br>
+- <a id="p08-010"></a>**P08-010** · To not forget what can't be looked up later<br>
   "cái bánh tráng hôm đấy ai trả ấy nhỉ, hết bao nhiêu?"<br>
   *Later, nobody is sure who paid or how much.*
 

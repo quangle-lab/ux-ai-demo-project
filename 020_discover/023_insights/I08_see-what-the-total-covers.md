@@ -20,31 +20,31 @@ strength: medium
 
 ## Quotes
 
-- **P02-062** · To know where their money went and not waste it<br>
+- <a id="p02-062"></a>**P02-062** · To know where their money went and not waste it<br>
   "mình chỉ biết là à mình mất từng này, nhưng mà bản thân em chỉ mình biết là ok thì từng này số tiền đấy thì cụ thể nó là khoản gì"<br>
   *A bare total doesn't say what it was for.*
-- **P02-060** · To know where their money went and not waste it<br>
+- <a id="p02-060"></a>**P02-060** · To know where their money went and not waste it<br>
   "được xem xét lại về những khoản đã chi ấy một cách gọi là minh bạch. Tại vì như thế mình cũng cảm thấy yên tâm hơn đấy"<br>
   *Being able to look back over the costs is reassuring.*
-- **P02-080** · To know where their money went and not waste it<br>
+- <a id="p02-080"></a>**P02-080** · To know where their money went and not waste it<br>
   "em sẽ note hết chi tiết như khoản gì khoản gì khoản gì, chứ không phải là em thông báo mỗi con số không"<br>
   *As bookkeeper, P02 sends others the full breakdown.*
-- **P02-112** · To know where their money went and not waste it<br>
+- <a id="p02-112"></a>**P02-112** · To know where their money went and not waste it<br>
   "Sẽ cần một cái app để mọi người có thể checking các khoản chi tiền là như nào"<br>
   *Suggests that everyone can check the costs.*
-- **P01-054** · Unclassified<br>
+- <a id="p01-054"></a>**P01-054** · Unclassified<br>
   "Có xem chi tiết từng khoản."<br>
   *P01 also looks through each cost.*
-- **P01-042** · Unclassified<br>
+- <a id="p01-042"></a>**P01-042** · Unclassified<br>
   "Mỗi lần có khoản mới mình đều vào xem."<br>
   *P01 checks every new entry.*
-- **P08-016** · To know where their money went and not waste it<br>
+- <a id="p08-016"></a>**P08-016** · To know where their money went and not waste it<br>
   "Tui gửi nguyên cái bảng luôn, chứ không chỉ nhắn mỗi con số, để ai thắc mắc thì tự dò."<br>
   *Sends the whole table so anyone with a question can check.*
-- **P06-056** · To know where their money went and not waste it<br>
+- <a id="p06-056"></a>**P06-056** · To know where their money went and not waste it<br>
   "chị vẫn muốn nhìn thấy tất cả vì sợ có những khoản tưởng không liên quan mà lại liên quan"<br>
   *Wants to see every cost, in case one turns out to concern them.*
-- **P07-070** · To believe the final number<br>
+- <a id="p07-070"></a>**P07-070** · To believe the final number<br>
   "Em chỉ coi lại mình có trả cái này, ăn cái này thì ok"<br>
   *Skims the list to recognise what they took part in.*
 

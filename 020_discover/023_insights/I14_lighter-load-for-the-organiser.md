@@ -22,25 +22,25 @@ strength: medium
 
 ## Quotes
 
-- **P04-038** · To get the dreaded job done by handing it to one person<br>
+- <a id="p04-038"></a>**P04-038** · To get the dreaded job done by handing it to one person<br>
   "nhiều khi đưa cũng là làm cả buổi, mất cả ngày. Kiếm hết người này tiền nhiêu, tiền nhiêu."<br>
   *Finding out who spent what can take all day.*
-- **P04-046** · To get the dreaded job done by handing it to one person<br>
+- <a id="p04-046"></a>**P04-046** · To get the dreaded job done by handing it to one person<br>
   "năm sau quăng cho bả để bả đỡ làm"<br>
   *Wants to pass an app on to the organiser to ease the work.*
-- **P04-024** · Unclassified<br>
+- <a id="p04-024"></a>**P04-024** · Unclassified<br>
   "Chị điền luôn. Chị đi làm hết. Chị làm hết."<br>
   *The organiser fills in the whole file alone.*
-- **P04-032** · To be fair to people with different means or shares<br>
+- <a id="p04-032"></a>**P04-032** · To be fair to people with different means or shares<br>
   "Cũng 10 nhà (…) 47 người"<br>
   *The scale: about 10 households and 47 people.*
-- **P08-012** · To spare themselves manual work and fuss<br>
+- <a id="p08-012"></a>**P08-012** · To spare themselves manual work and fuss<br>
   "Về đến nhà tui phải kéo lại nguyên cái group chat, lướt từ ngày đầu tiên. (…) gõ tay vào Excel: tên món, bao nhiêu tiền, ai trả"<br>
   *Rebuilds the trip from the group chat, bill by bill. Calls it the hardest part.*
-- **P08-024** · To spare themselves manual work and fuss<br>
+- <a id="p08-024"></a>**P08-024** · To spare themselves manual work and fuss<br>
   "chỉ có lúc về ngồi mò lại cái group chat là oải thôi á"<br>
   *The trip was fun. Digging through the chat was the tiring part.*
-- **P05-036** · To not forget what can't be looked up later<br>
+- <a id="p05-036"></a>**P05-036** · To not forget what can't be looked up later<br>
   "nó sẽ bị mất công là phải rà soát lại theo thứ tự thời gian và lục các app mà mình đã thanh toán"<br>
   *Without a laptop on the trip, has to search payment apps afterwards.*
 

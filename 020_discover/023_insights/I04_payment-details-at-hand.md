@@ -20,16 +20,16 @@ strength: medium
 
 ## Quotes
 
-- **P01-072** · To spare themselves manual work and fuss<br>
+- <a id="p01-072"></a>**P01-072** · To spare themselves manual work and fuss<br>
   "đỡ phải hỏi nhau mã QR. Mặc dù app có cho up ảnh QR nhưng nhiều khi mọi người không để ý nên vẫn phải hỏi"<br>
   *People still ask for QR codes, because the uploaded ones go unnoticed.*
-- **P01-034** · Unclassified<br>
+- <a id="p01-034"></a>**P01-034** · Unclassified<br>
   "Trả tiền bằng cách chuyển khoản, hỏi mã QR/thông tin ngân hàng."<br>
   *Asking for bank details is part of settling up.*
-- **P07-080** · To spare themselves manual work and fuss<br>
+- <a id="p07-080"></a>**P07-080** · To spare themselves manual work and fuss<br>
   "có một cái nút bấm vào một cái là mở qua app ngân hàng là được"<br>
   *Wants one tap to open the bank app, without linking an account.*
-- **P05-098** · Unclassified<br>
+- <a id="p05-098"></a>**P05-098** · Unclassified<br>
   "em đưa QR là mọi người chuyển"<br>
   *Sends a QR code along with the amounts, and people pay.*
 

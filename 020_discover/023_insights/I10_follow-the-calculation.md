@@ -20,25 +20,25 @@ strength: weak
 
 ## Quotes
 
-- **P03-040** · To believe the final number<br>
+- <a id="p03-040"></a>**P03-040** · To believe the final number<br>
   "nó lại không hiện cái kiểu, cái cách nó tính từng bước để ra cái con số cuối cùng"<br>
   *The app hides the steps behind the final number.*
-- **P03-042** · To believe the final number<br>
+- <a id="p03-042"></a>**P03-042** · To believe the final number<br>
   "có người tin, có người không tin"<br>
   *The group is divided on whether to trust it.*
-- **P03-046** · To believe the final number<br>
+- <a id="p03-046"></a>**P03-046** · To believe the final number<br>
   "nó bảo là cái con này nó tính không giống tao. Thế là nó bảo là không được, tao không tin"<br>
   *A friend did the sums, got a different result and rejected the app's.*
-- **P03-036** · To believe the final number<br>
+- <a id="p03-036"></a>**P03-036** · To believe the final number<br>
   "chỉ có cách là tin nó thôi. Chứ không tự tính lại thì nó rắc rối quá (…) nó tách ra, nó dùng riêng"<br>
   *With many costs, checking by hand is too much. The friend now works out transfers separately. The notes file marks this turn with ⚠️.*
-- **P05-120** · To believe the final number<br>
+- <a id="p05-120"></a>**P05-120** · To believe the final number<br>
   "Em rà soát lại file để em biết được là các cái công thức bên trong nó đúng."<br>
   *As a member, checks the formulas in the sheet.*
-- **P05-124** · To believe the final number<br>
+- <a id="p05-124"></a>**P05-124** · To believe the final number<br>
   "kể cả là nếu nó có làm hàm thì em vẫn sẽ rà soát lại"<br>
   *Rechecks even when a close friend did the formulas.*
-- **P05-084** · To believe the final number<br>
+- <a id="p05-084"></a>**P05-084** · To believe the final number<br>
   "cái số tiền ở trong cái phần sum ở dưới cuối cùng nó sẽ bằng 0"<br>
   *As bookkeeper, makes sure the balances add up to zero before sending.*
 
