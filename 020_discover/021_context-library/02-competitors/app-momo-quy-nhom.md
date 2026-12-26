@@ -48,4 +48,4 @@ No recent App Store review (50 most recent, VN store) mentions Quỹ Nhóm. No f
 - Settle after vs fund first: this is the fund-first model, with MoMo's own tip that side cash still needs logging.
 - Scenario 3: MoMo frames reminders as removing the awkwardness of chasing.
 - Scenario 4 / [A08](../../assumptions.md): full visibility of the fund to all members.
-- See also the [MoMo blog](../04-news-and-surveys/src-momo-blog-split-apps.md) and the [competitor scan](competitor-scan.md).
+- See also the [MoMo blog](src-momo-blog-split-apps.md) and the [competitor scan](competitor-scan.md).

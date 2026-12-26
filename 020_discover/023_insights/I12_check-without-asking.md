@@ -1,0 +1,39 @@
+---
+date_checked: 2026-12-26
+author: Claude (AI agent)
+status: draft
+code: I12
+themes:
+  - To avoid awkwardness with friends
+  - To know where their money went and not waste it
+quotes: [P02-066, P02-064, P02-114]
+participants: [P02]
+---
+
+# I12 · Check a cost without asking
+
+> A group member who is unsure about a cost needs to look it up for themselves, so they get an answer without making things awkward for themselves or the payer.
+
+## Themes
+
+- [To avoid awkwardness with friends](../themes.md#to-avoid-awkwardness-with-friends)
+- [To know where their money went and not waste it](../themes.md#to-know-where-their-money-went-and-not-waste-it)
+
+## Quotes
+
+- **P02-066** · To avoid awkwardness with friends<br>
+  "nếu mà nhóm quá chung quá thì mình cũng hơi ngại ấy (…) em sẽ hỏi riêng cái bạn đã trả chi như vậy"<br>
+  *Too shy to ask in the group chat, so asks the payer in private.*
+- **P02-064** · To avoid awkwardness with friends<br>
+  "nó cũng sẽ hơi kỳ (…) có một cái app hoặc là một cái gì đấy để mọi người đều checking được cái việc đó một cách chủ động"<br>
+  *Asking for every detail feels pushy. Would rather check for themselves.*
+- **P02-114** · To know where their money went and not waste it<br>
+  "nên có một cái app mà mọi người đều checking, checking số tiền đó"<br>
+  *Repeats the wish that everyone can check.*
+
+Quotes come from 1 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+
+## Limits
+
+- One participant only. P02 describes what they usually do, not one specific time.
+- Close to [I08](I08_see-what-the-total-covers.md). That one is about what people see, this one about not having to ask.

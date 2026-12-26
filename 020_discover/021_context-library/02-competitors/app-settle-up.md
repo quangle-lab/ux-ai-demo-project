@@ -31,7 +31,7 @@ These are the vendor's App Store marketing images, not observed use.
 
 1. Create a group, share a link or QR so others can join (competitor scan).
 2. Add an expense: who paid, amount, then tick who it's for. Even split, unequal weights, or several payers (listing).
-3. The group view highlights who should pay next, so groups can take turns paying instead of transferring. This matches the "taking turns" habit in the [Rick Steves forum thread](../03-user-voices/src-ricksteves-forum-non-app-member.md).
+3. The group view highlights who should pay next, so groups can take turns paying instead of transferring. This matches the "taking turns" habit in the [Rick Steves forum thread](src-ricksteves-forum-non-app-member.md).
 4. "Minimize the number of debts" reduces transfers at the end. Reminders are automatic (competitor scan).
 5. Receipt photos are a paid feature (a 2026 reviewer complains about this).
 

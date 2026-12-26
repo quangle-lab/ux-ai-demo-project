@@ -48,7 +48,7 @@ What the sources say spreadsheets don't do well:
 
 ## What users say
 
-- The Android Authority author (8 friends, a trip abroad) moved from Excel/Sheets to Splitwise for the phone, the automatic balances and the reminders, then noted Splitwise only works if everyone installs it. That's the same trade-off as in the [Rick Steves thread](../03-user-voices/src-ricksteves-forum-non-app-member.md), where one reply suggests pen and paper for a 4-person trip.
+- The Android Authority author (8 friends, a trip abroad) moved from Excel/Sheets to Splitwise for the phone, the automatic balances and the reminders, then noted Splitwise only works if everyone installs it. That's the same trade-off as in the [Rick Steves thread](src-ricksteves-forum-non-app-member.md), where one reply suggests pen and paper for a 4-person trip.
 - No Vietnamese forum post or guide on a trip-splitting sheet could be found or opened. Searches for "file excel chia tiền du lịch" and "chia tiền google sheet" returned only general Excel guides, a trip-itinerary template and the add-ons above.
 
 ## Could inform

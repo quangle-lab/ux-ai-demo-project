@@ -20,11 +20,11 @@
 *consent*.pdf
 *consent*.docx
 *participant-list*
-020_discover/interviews/P01_notes.md
-020_discover/interviews/P02_notes.md
-020_discover/interviews/P03_notes.md
-020_discover/interviews/P04_notes.md
-020_discover/interviews/*.json
+020_discover/022_interviews/P01_notes.md
+020_discover/022_interviews/P02_notes.md
+020_discover/022_interviews/P03_notes.md
+020_discover/022_interviews/P04_notes.md
+020_discover/022_interviews/*.json
 
 # Secrets
 .env

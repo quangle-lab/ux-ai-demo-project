@@ -1,0 +1,49 @@
+---
+date_checked: 2026-12-26
+author: Claude (AI agent)
+status: draft
+code: I02
+themes:
+  - To get the payment done with whoever is handy
+quotes: [P03-030, P03-002, P03-024, P02-052, P04-012, P01-012, P03-038]
+participants: [P01, P02, P03, P04]
+---
+
+# I02 · Bring scattered payments together
+
+> A group member who pays because they happen to be the handy one needs their payment counted together with everyone else's, so the group can split the total without having planned who pays.
+
+## Themes
+
+- [To get the payment done with whoever is handy](../themes.md#to-get-the-payment-done-with-whoever-is-handy)
+
+## Quotes
+
+- **P03-030** · To get the payment done with whoever is handy<br>
+  "lúc đấy thằng nào tiện thì thằng ấy trả thôi"<br>
+  *Whoever is handy pays.*
+- **P03-002** · To get the payment done with whoever is handy<br>
+  "có mỗi em có cash thôi nên là em cũng trả hết cho chúng nó"<br>
+  *Paid for everyone because no one else had cash.*
+- **P03-024** · To get the payment done with whoever is handy<br>
+  "cái thằng xếp hàng nó sẽ trả một phát sáu vé luôn. Thì cái đấy là nó lại điền vào cái app tiếp xong rồi chia"<br>
+  *The person in the queue buys six tickets, then adds them to the shared list.*
+- **P02-052** · To get the payment done with whoever is handy<br>
+  "nó cũng kiểu ngẫu nhiên ấy"<br>
+  *Becoming the payer was by chance, not planned.*
+- **P04-012** · To get the payment done with whoever is handy<br>
+  "rảnh thì chị book cho em luôn đi. Trả tiền cho chị"<br>
+  *Whoever is free books for the others and gets paid back.*
+- **P01-012** · Unclassified<br>
+  "Những khoản lặt vặt như mua nước đồ này nọ thì tùy, lúc người này người kia trả."<br>
+  *Small costs are paid by different people.*
+- **P03-038** · To believe the final number<br>
+  "cả 6 thằng cùng trả chẳng hạn. Thì dòng tiền nó bị kiểu rối vào nhau"<br>
+  *With many payers, the money gets hard to untangle.*
+
+Quotes come from 4 of 4 participants. They are word-for-word excerpts, and (…) marks a cut. Full turns are in [themes.md](../themes.md).
+
+## Limits
+
+- P02 paid for the whole Đà Lạt trip alone (P02-014), so scattered payments don't happen on every trip.
+- P03-038 is an example P03 made up to explain the problem, not a specific event.

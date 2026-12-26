@@ -1,6 +1,6 @@
 # Agent rules
 
-Rules for any AI agent working in this repo. For orientation, read [README.md](README.md) first.
+Rules for any AI agent working in this repo. For orientation, read [README.md](demo-project/README.md) first.
 
 ## Before you work
 

@@ -38,7 +38,7 @@ These are the vendor's App Store marketing images, not observed use.
 
 ## What users say
 
-- See [Splitwise App Store reviews](../03-user-voices/src-splitwise-appstore-reviews.md): a family bookkeeper whose relatives wouldn't sign up stopped using it; itemising is paid.
+- See [Splitwise App Store reviews](src-splitwise-appstore-reviews.md): a family bookkeeper whose relatives wouldn't sign up stopped using it; itemising is paid.
 - Recent Tricount and Spliit reviewers say they moved away from Splitwise because of limits and ads in the free version (see [Tricount](app-tricount.md) and [Spliit](app-spliit.md)).
 
 ## Could inform

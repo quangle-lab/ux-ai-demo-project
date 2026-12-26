@@ -10,7 +10,7 @@ author: Claude (AI agent)
 | App | Zalo chat, "Chia tiền nhóm" request in group chats (payments by ZaloPay) |
 | Publisher | VNG (Zalo); ZaloPay |
 | Platforms | Inside the Zalo app |
-| Sources | [Znews article, 2026-02-05](https://znews.vn/nhung-cap-nhat-quan-trong-tren-zalo-trong-thang-2-post1625524.html) (summarised in [news](../04-news-and-surveys/src-zalo-group-split.md)), [Zalo App Store listing (VN)](https://apps.apple.com/vn/app/id579523206) |
+| Sources | [Znews article, 2026-02-05](https://znews.vn/nhung-cap-nhat-quan-trong-tren-zalo-trong-thang-2-post1625524.html) (summarised in [news](src-zalo-group-split.md)), [Zalo App Store listing (VN)](https://apps.apple.com/vn/app/id579523206) |
 | Date checked | 2026-12-19 |
 | Type | News description of the flow; **no screenshot** |
 | Reliability | Medium for the flow as described in Feb 2026; not checked in the app. |

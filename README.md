@@ -27,6 +27,13 @@ The brief describes four moments. These are the jobs the product must handle wel
 
 Whatever we build must be **simple, easy to use on the go, transparent about how money is split, quick to settle, and private** for each person.
 
+## What guides our choices
+
+Splitting costs should never cost a group its trip or its friendships, so we take the work off the organiser, include everyone, and keep things transparent, simple and fair by the group's own standards.
+
+- [Product principles](010_setup/product-principles.md): what we choose to build and what we give up for it
+- [Design principles](010_setup/design-principles.md): how those choices show up when someone uses the product
+
 ## Who it's for
 
 People who travel as a group and share the costs. Two roles matter:
@@ -48,7 +55,7 @@ Groups likely behave differently. These are starting assumptions from the course
 |---|---|
 | The outcome: log costs as they happen, split transparently, settle fast | Which group to serve first: friends, colleagues or family |
 | The four moments above | The form: app, feature, process or something else |
-| The principles: simple, on the go, transparent, fast, private | Which tricky situations to solve (below) |
+| The qualities it needs: simple, on the go, transparent, fast, private | Which tricky situations to solve (below) |
 | | Whether it moves money or only tracks who owes whom |
 
 Tricky situations the product may or may not handle:
@@ -70,8 +77,8 @@ Each week answers one question and builds on the week before. A file with only a
 
 | Week | Question it answers | Main outputs |
 |---|---|---|
-| 1 · Set up | What do we think we're building, and how do we protect participants? | [Product draft](010_setup/product-draft.md), [data rules](010_setup/data-rules.md) |
-| 2 · Discover | What really happens on group trips today? | [Research questions](020_discover/research-questions.md), interview notes, [insights](020_discover/insights.md), [competitor scan](020_discover/context-library/02-competitors/competitor-scan.md) |
+| 1 · Set up | What do we think we're building, and how do we protect participants? | [Product draft](010_setup/product-draft.md), [product principles](010_setup/product-principles.md), [design principles](010_setup/design-principles.md), [data rules](010_setup/data-rules.md) |
+| 2 · Discover | What really happens on group trips today? | [Research questions](020_discover/research-questions.md), interview notes, [themes](themes.md), [competitor scan](competitor-scan.md) |
 | 3 · Research | Who exactly are we designing for, and where does it hurt most? | [Persona](030_research/persona.md), [journey map](030_research/journey-map.md), [opportunities](030_research/opportunities.md), [problem brief](030_research/problem-brief.md) |
 | 4 · Ideate | What could we build, and which direction do we pick? | [Solutions](040_ideate/solutions.md), concept sketches, [user flow](040_ideate/user-flow.md) |
 | 5 · Prototype | What does it look and feel like? | Clickable browser prototype in `050_prototype/app/`, [design system](050_prototype/design-system.md) |
