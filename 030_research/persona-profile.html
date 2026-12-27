@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Claude (AI agent)">
+<meta name="date_checked" content="2026-12-27">
+<!-- Icons: Lucide v1.96.0, ISC License, https://lucide.dev -->
+<title>Linh · Persona profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --ink: #12302d; --soft: #4a625f; --teal: #0f5c55; --mint: #e3f1ec; --line: #cfdfda;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 16px/1.6 "Be Vietnam Pro", system-ui, sans-serif; }
+  .profile { display: grid; grid-template-columns: minmax(320px, 38%) 1fr; min-height: 100vh; }
+  .picture { background: var(--teal); }
+  .picture svg { display: block; position: sticky; top: 0; width: 100%; height: 100vh; }
+  main { padding: 56px clamp(24px, 5vw, 80px) 40px; max-width: 1000px; }
+  h1 { font-size: 56px; line-height: 1.1; letter-spacing: -.02em; margin: 0; }
+  h2 { font-size: 20px; line-height: 1.3; margin: 0 0 10px; color: var(--teal); display: flex; align-items: center; gap: 10px; }
+  h3 { font-size: 16px; margin: 12px 0 4px; }
+  p { margin: 0; text-wrap: pretty; }
+  ul { margin: 0; padding-left: 18px; }
+  li + li { margin-top: 8px; }
+  li::marker { color: var(--teal); }
+  .role { font-size: 20px; margin-top: 6px; }
+  .facts { color: var(--soft); margin-top: 6px; }
+  blockquote { margin: 28px 0 0; font-size: 20px; line-height: 1.5; font-weight: 600; }
+  blockquote footer { font-size: 14px; font-weight: 400; color: var(--soft); margin-top: 6px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 48px; margin-top: 40px; }
+  .need { background: var(--mint); border-radius: 16px; padding: 24px 28px; margin-top: 40px; }
+  .need p { font-size: 18px; font-weight: 500; }
+  .steps { margin-top: 40px; }
+  .steps ol { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .steps li { margin: 0; }
+  .icon { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .steps li .icon { width: 28px; height: 28px; color: var(--teal); }
+  .pains { margin-top: 40px; }
+  .pains ul { columns: 2; column-gap: 48px; }
+  .pains li { break-inside: avoid; margin: 0 0 10px; }
+  .note { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--soft); }
+  @media (max-width: 1000px) {
+    .two, .steps ol { grid-template-columns: 1fr; gap: 28px; }
+    .pains ul { columns: 1; }
+  }
+  @media (max-width: 760px) {
+    .profile { display: block; }
+    .picture { overflow: hidden; }
+    .picture svg { position: static; width: 404px; height: 640px; margin: -150px 0 0 calc(50% - 202px); overflow: visible; }
+    main { padding-top: 32px; }
+    h1 { font-size: 44px; }
+  }
+</style>
+</head>
+<body>
+<div class="profile">
+  <div class="picture">
+    <svg viewBox="0 0 480 760" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of Linh at a restaurant table, taking a photo of the bill with her phone">
+      <rect width="480" height="760" fill="#0f5c55"/>
+      <!-- evening sun and hills -->
+      <circle cx="240" cy="300" r="172" fill="#f6b73c"/>
+      <path d="M-300 520 Q-150 380 0 450 T230 420 T480 440 T800 430 V760 H-300Z" fill="#0b4641"/>
+      <!-- string lights -->
+      <path d="M-300 60 Q-100 150 60 80 Q240 170 420 80 Q600 150 800 60" fill="none" stroke="#0b4641" stroke-width="3"/>
+      <g fill="#ffe3a3"><circle cx="20" cy="104" r="8"/><circle cx="110" cy="110" r="8"/><circle cx="200" cy="133" r="8"/><circle cx="290" cy="132" r="8"/><circle cx="375" cy="109" r="8"/><circle cx="462" cy="104" r="8"/></g>
+      <!-- hair behind -->
+      <path d="M240 205 C160 205 142 270 144 335 C145 385 138 410 150 428 C185 446 295 446 330 428 C342 410 335 385 336 335 C338 270 320 205 240 205Z" fill="#1d1a26"/>
+      <!-- neck and body -->
+      <path d="M214 390 H266 V450 Q240 482 214 450Z" fill="#d9976c"/>
+      <path d="M212 438 C160 450 128 470 116 520 L100 660 H380 L364 520 C352 470 320 450 268 438 Q240 478 212 438Z" fill="#fff4e0"/>
+      <path d="M240 466 V660" stroke="#e6d3b3" stroke-width="3"/>
+      <!-- face -->
+      <path d="M180 300 C180 250 300 250 300 300 V338 C300 385 268 412 240 412 C212 412 180 385 180 338Z" fill="#efb48a"/>
+      <!-- fringe -->
+      <path d="M170 322 C168 250 200 226 244 226 C290 226 314 255 310 322 C303 300 296 288 286 280 C262 294 205 296 192 284 C182 294 176 306 170 322Z" fill="#1d1a26"/>
+      <!-- eyes looking down, brows, glasses, nose, smile -->
+      <g fill="none" stroke="#1d1a26" stroke-width="4" stroke-linecap="round">
+        <path d="M204 332 q9 7 18 0 M258 332 q9 7 18 0"/>
+        <g stroke-width="3.5" stroke="#b5432f"><circle cx="213" cy="330" r="21"/><circle cx="267" cy="330" r="21"/><path d="M234 327 q6 -5 12 0"/></g>
+        <path d="M241 344 q7 12 -3 13" stroke="#c57d52" stroke-width="3.5"/>
+        <path d="M224 376 q17 15 33 -2"/>
+      </g>
+      <g fill="#e8896a" opacity=".55"><circle cx="196" cy="362" r="10"/><circle cx="284" cy="362" r="10"/></g>
+      <!-- table -->
+      <rect x="-300" y="640" width="1080" height="120" fill="#d9573f"/>
+      <rect x="-300" y="640" width="1080" height="10" fill="#c14a34"/>
+      <!-- bill on the table, hanging over the edge -->
+      <path d="M196 640 L292 640 L300 744 l-13 -9 l-13 9 l-13 -9 l-13 9 l-13 -9 l-13 9 l-13 -9 l-13 9Z" fill="#fff"/>
+      <g stroke="#9fb6b1" stroke-width="4" stroke-linecap="round"><path d="M210 662 h44 M268 662 h12 M210 680 h34 M268 680 h13 M209 698 h48 M269 698 h13"/><path d="M209 718 h30 M262 718 h21" stroke="#12302d"/></g>
+      <!-- left arm, resting beside the bill -->
+      <path d="M134 508 C104 560 96 596 112 624" fill="none" stroke="#f3e2c4" stroke-width="50" stroke-linecap="round"/>
+      <path d="M122 634 L190 646" stroke="#efb48a" stroke-width="28" stroke-linecap="round"/>
+      <!-- right arm, holding the phone over the bill -->
+      <path d="M346 508 C386 560 384 590 362 600" fill="none" stroke="#f3e2c4" stroke-width="50" stroke-linecap="round"/>
+      <path d="M352 596 L302 562" stroke="#efb48a" stroke-width="28" stroke-linecap="round"/>
+      <rect x="206" y="520" width="84" height="50" rx="9" fill="#1d1a26"/>
+      <circle cx="222" cy="535" r="6" fill="#5f8f89"/>
+      <path d="M284 548 q10 -10 18 6" stroke="#efb48a" stroke-width="15" fill="none" stroke-linecap="round"/>
+      <!-- iced coffee -->
+      <path d="M60 566 L50 508" stroke="#f6b73c" stroke-width="6" stroke-linecap="round"/>
+      <path d="M28 562 H88 L80 656 H36Z" fill="#cfe5df"/><path d="M31 592 H85.5 L80 656 H36Z" fill="#6b3a24"/>
+      <rect x="40" y="584" width="17" height="17" rx="3" fill="#e9f5f1"/><rect x="61" y="590" width="16" height="16" rx="3" fill="#e9f5f1"/>
+      <!-- bowl and chopsticks -->
+      <path d="M404 612 L474 572 M412 616 L484 584" stroke="#f6b73c" stroke-width="5" stroke-linecap="round"/>
+      <path d="M382 612 H474 Q470 660 440 662 H416 Q386 660 382 612Z" fill="#fff4e0"/><path d="M384 624 H472" stroke="#0f5c55" stroke-width="5"/>
+    </svg>
+  </div>
+
+  <main>
+    <h1>Linh</h1>
+    <p class="role">The easygoing traveller and careful organiser</p>
+    <p class="facts">29, office worker, Ho Chi Minh City</p>
+    <blockquote>
+      <span lang="vi">“Đi chơi thì vui, chỉ có lúc về ngồi mò lại cái group chat là oải thôi á.”</span>
+      <footer>The trip was fun. Digging through the group chat afterwards was the tiring part.</footer>
+    </blockquote>
+
+    <div class="two">
+      <section>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>Her story</h2>
+        <p>Linh travels with a close group of three to seven friends, and some of them join late or leave early. She pays for a lot along the way, and back home she’s the one who works out who owes what. She’s relaxed about money during the trip and careful once it’s over.</p>
+      </section>
+      <section>
+        <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>What she wants</h2>
+        <ul>
+          <li>Enjoy the trip without stopping to log every coffee and taxi.</li>
+          <li>Get the numbers right, and show everyone what they’re paying for.</li>
+          <li>Have everyone pay soon after, so the trip is really over.</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="need">
+      <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" /></svg>What she needs most</h2>
+      <p>To come home with the costs already sorted: what was paid, who paid it and who it was for.</p>
+    </section>
+
+    <section class="steps">
+      <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1" /><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4" /></svg>How she handles the money</h2>
+      <ol>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" /><circle cx="12" cy="13" r="3" /></svg>
+          <h3>On the trip</h3>
+          <p>Pays, takes a photo of the bill or writes a quick note, and carries on.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2" /><line x1="3" x2="21" y1="9" y2="9" /><line x1="3" x2="21" y1="15" y2="15" /><line x1="9" x2="9" y1="9" y2="21" /><line x1="15" x2="15" y1="9" y2="21" /></svg>
+          <h3>Back home</h3>
+          <p>Finds each cost in the group chat, types it into her spreadsheet and works out the balances.</p>
+        </li>
+        <li>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /><path d="M20.7 3.3 9.34 14.66" /></svg>
+          <h3>Settling up</h3>
+          <p>Sends the full table, tells people who to pay and nudges the quiet ones.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="pains">
+      <h2><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>What gets in her way</h2>
+      <ul>
+        <li>Bills are buried in the chat among photos and jokes.</li>
+        <li>Cash and street snacks leave no receipt, and everyone remembers the price differently.</li>
+        <li>When people come and go, she has to remember who was there and rework her formulas.</li>
+        <li>One correction changes other people’s amounts, so she sends the table again.</li>
+        <li>Asking friends for money feels awkward, even when it’s hers.</li>
+      </ul>
+    </section>
+
+    <p class="note">Linh is a fictional persona.</p>
+  </main>
+</div>
+</body>
+</html>
