@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Claude (AI agent)">
+<meta name="date_checked" content="2026-12-27">
+<title>Linh · Opportunity maps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+  :root {
+    --ink: #12302d; --soft: #405755; --teal: #0f5c55; --mint: #e3f1ec; --line: #cfdfda; --wire: #7fa29b; --coral: #a83a26;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.5 "Be Vietnam Pro", system-ui, sans-serif; }
+  h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+  p { text-wrap: pretty; }
+  button { font: inherit; color: inherit; text-align: left; cursor: pointer; }
+  a { color: var(--teal); }
+  :focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+  [hidden] { display: none !important; }
+
+  header { padding: 36px 40px 24px; }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.02em; }
+  header p { font-size: 17px; color: var(--soft); margin-top: 8px; max-width: 72ch; }
+
+  .tabs { display: flex; gap: 8px; padding: 0 40px; border-bottom: 1px solid var(--line); }
+  .tabs button { background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; padding: 12px 16px; font-size: 16px; font-weight: 500; color: var(--soft); }
+  .tabs button:hover { color: var(--teal); }
+  .tabs [aria-selected=true] { color: var(--teal); font-weight: 600; border-color: var(--teal); }
+
+  .view > h2, .view > .lead { padding: 0 40px; }
+  .view > h2 { font-size: 24px; line-height: 1.3; margin-top: 28px; }
+  .view > .lead { color: var(--soft); margin-top: 4px; }
+  .scroll { overflow-x: auto; padding: 28px 40px 32px; }
+
+  /* Opportunity card, the same in every view */
+  .card { display: flex; flex-direction: column; gap: 6px; width: 100%; background: #fff; border: 1.5px solid var(--teal); border-radius: 10px; padding: 12px 10px; }
+  .card:hover, .card.twin { background: var(--mint); }
+  .card .who { font-size: 13px; color: var(--soft); }
+  .card strong { font-weight: 600; line-height: 1.35; }
+  .card strong b { color: var(--teal); margin-right: 4px; }
+  .rate { display: grid; grid-template-columns: auto 1fr; gap: 2px 7px; align-items: center; font-size: 12px; white-space: nowrap; margin-top: auto; padding-top: 4px; }
+  .pips { display: flex; gap: 2px; }
+  .pips i { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid var(--teal); }
+  .pips i.on { background: var(--teal); }
+
+  /* Tree */
+  .tree { min-width: 1180px; }
+  .tree .rate { gap: 2px 5px; font-size: 11.5px; letter-spacing: -.01em; }
+  .outcome { width: 520px; margin: 0 auto; background: var(--teal); color: #fff; border-radius: 10px; padding: 16px 24px; text-align: center; }
+  .outcome strong { display: block; font-size: 18px; line-height: 1.4; font-weight: 600; }
+  .outcome small { display: block; font-size: 13px; margin-top: 4px; }
+  .trunk { width: 2px; height: 28px; margin: 0 auto; background: var(--wire); }
+  .branches { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-template-rows: auto auto; }
+  .branches > li { position: relative; padding: 28px 5px 0; display: grid; grid-template-columns: minmax(0, 1fr); grid-row: span 2; grid-template-rows: subgrid; }
+  .branches > li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: 2px solid var(--wire); }
+  .branches > li:first-child::before { left: 50%; }
+  .branches > li:last-child::before { right: 50%; }
+  .branches > li::after { content: ""; position: absolute; top: 0; left: calc(50% - 1px); height: 28px; border-left: 2px solid var(--wire); }
+  .leaves { padding-left: 18px; }
+  .leaves li { position: relative; padding-top: 12px; }
+  .leaves li::before { content: ""; position: absolute; left: -10px; top: 0; height: 100%; border-left: 2px solid var(--wire); }
+  .leaves li:last-child::before { height: 36px; }
+  .leaves li::after { content: ""; position: absolute; left: -10px; top: 35px; width: 10px; border-top: 2px solid var(--wire); }
+  .leaf { background: var(--mint); border-radius: 8px; padding: 10px 12px; font-size: 14px; line-height: 1.4; }
+  .leaf small { display: block; font-size: 12px; color: var(--soft); margin-top: 2px; }
+
+  /* Journey */
+  .journey { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); grid-template-rows: auto auto auto; min-width: 1180px; }
+  .phase { grid-row: 1; grid-column: span var(--n); background: var(--teal); color: #fff; font-size: 16px; font-weight: 600; padding: 9px 14px; border-right: 3px solid #fff; }
+  .step { grid-row: 2 / span 2; display: grid; grid-template-rows: subgrid; border-right: 1px solid var(--line); padding: 0 6px 16px; }
+  .step:last-child { border: 0; }
+  .step h3 { font-size: 15px; line-height: 1.35; padding: 14px 5px; }
+  .step h3 b { color: var(--teal); margin-right: 4px; }
+  .step h3 small { display: block; color: var(--coral); font-size: 13px; font-weight: 600; margin-top: 4px; }
+  .stack { display: flex; flex-direction: column; gap: 10px; }
+  .also { font-size: 13px; color: var(--soft); }
+  .none { color: var(--soft); font-size: 14px; padding: 0 5px; }
+
+  /* Priority */
+  .grid { display: grid; grid-template-columns: 110px repeat(3, minmax(230px, 1fr)); gap: 8px; min-width: 860px; max-width: 1300px; }
+  .grid .axis { font-weight: 600; color: var(--teal); padding: 8px 4px; }
+  .grid .col { text-align: center; }
+  .cell { background: #f5f9f7; border-radius: 12px; padding: 12px; min-height: 72px; display: flex; flex-direction: column; gap: 10px; }
+  .cell.top { background: #cfe6de; }
+  .cell p { color: var(--soft); font-size: 14px; margin: auto; }
+
+  .notes { padding: 20px 40px 48px; color: var(--soft); font-size: 14px; border-top: 1px solid var(--line); }
+  .notes h2 { font-size: 17px; color: var(--teal); margin-bottom: 8px; }
+  .notes ul { list-style: disc; padding-left: 18px; max-width: 90ch; }
+  .notes li + li { margin-top: 6px; }
+
+  /* Details */
+  dialog { width: min(520px, 100vw); height: 100dvh; max-width: none; max-height: none; margin: 0 0 0 auto; padding: 0; border: 0; color: var(--ink); box-shadow: -8px 0 32px rgb(18 48 45 / .18); }
+  dialog::backdrop { background: rgb(18 48 45 / .28); }
+  .bar { position: sticky; top: 0; background: #fff; display: flex; gap: 8px; align-items: center; padding: 14px 28px; border-bottom: 1px solid var(--line); }
+  .bar span { margin-right: auto; color: var(--soft); }
+  .bar button { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font-weight: 500; }
+  .bar button:hover { background: var(--mint); }
+  .detail { padding: 24px 28px 40px; }
+  .detail h2 { font-size: 26px; line-height: 1.25; letter-spacing: -.01em; }
+  .detail .need { font-size: 17px; margin-top: 12px; }
+  .detail .rate { font-size: 15px; margin: 16px 0 0; justify-content: start; }
+  .detail dt { font-weight: 600; color: var(--teal); margin-top: 22px; }
+  .detail dd { margin-top: 4px; }
+  .detail dd li + li { margin-top: 6px; }
+  .detail dd small { color: var(--soft); font-size: 13px; }
+
+  .code { white-space: nowrap; }
+
+  @media (max-width: 760px) {
+    header { padding: 28px 20px 20px; }
+    h1 { font-size: 30px; }
+    header p { font-size: 16px; }
+    .tabs { padding: 0 12px; gap: 0; }
+    .tabs button { flex: 1; padding: 12px 6px; font-size: 15px; text-align: center; }
+    .view > h2, .view > .lead { padding: 0 20px; }
+    .scroll { padding: 20px; }
+    .tree, .journey, .grid { min-width: 0; }
+    .outcome { width: auto; }
+    .trunk { display: none; }
+    .branches { display: block; margin-left: 8px; }
+    .branches > li { display: block; padding: 20px 0 0 20px; }
+    .branches > li::before { inset: 0 auto 0 0; border: 0; border-left: 2px solid var(--wire); }
+    .branches > li:first-child::before { left: 0; }
+    .branches > li:last-child::before { right: auto; bottom: auto; height: 50px; }
+    .branches > li::after { top: 50px; left: 0; width: 20px; height: 0; border: 0; border-top: 2px solid var(--wire); }
+    .journey { display: block; }
+    .phase { border: 0; border-radius: 8px; }
+    .step { display: block; border: 0; padding: 0 0 20px; }
+    .grid { display: block; }
+    .grid .col, .cell.empty { display: none; }
+    .cell { margin-bottom: 12px; min-height: 0; }
+    .cell::before { content: attr(data-label); font-weight: 600; font-size: 14px; }
+    .grid .axis { padding: 12px 0 6px; }
+    .notes { padding: 24px 20px 40px; }
+    .bar, .detail { padding-left: 20px; padding-right: 20px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Where we could help Linh</h1>
+  <p>Seven opportunities on group trips, shown three ways. Linh is the friend who works out who owes what. Select any opportunity to see the evidence for and against it.</p>
+</header>
+
+<div class="tabs" role="tablist" aria-label="Opportunity maps">
+  <button role="tab" id="tab-tree" aria-controls="view-tree">Outcome tree</button>
+  <button role="tab" id="tab-journey" aria-controls="view-journey">Journey</button>
+  <button role="tab" id="tab-priority" aria-controls="view-priority">Priority</button>
+</div>
+<noscript><p class="notes">This page needs JavaScript. The same content is in opportunities.md.</p></noscript>
+
+<main>
+<section class="view" id="view-tree" role="tabpanel" aria-labelledby="tab-tree">
+  <h2>Which needs stand between the group and the outcome?</h2>
+  <p class="lead">Numbered in rating order. Under each need are the insights behind it, with their strength and how many of our eight participants back them.</p>
+  <div class="scroll"><div class="tree">
+    <div class="outcome"><strong>Log costs as they happen, split them transparently and settle up fast</strong><small>Outcome from the course brief. No target number set yet.</small></div>
+    <div class="trunk"></div>
+    <ol class="branches" id="branches"></ol>
+  </div></div>
+</section>
+
+<section class="view" id="view-journey" role="tabpanel" aria-labelledby="tab-journey" hidden>
+  <h2>When does each need come up?</h2>
+  <p class="lead">The nine steps of Linh’s journey. An opportunity appears at every step it touches.</p>
+  <div class="scroll"><div class="journey" id="steps"></div></div>
+</section>
+
+<section class="view" id="view-priority" role="tabpanel" aria-labelledby="tab-priority" hidden>
+  <h2>How much does each need matter, and how sure are we?</h2>
+  <p class="lead">Higher means more impact on Linh’s trip. Further right means stronger evidence.</p>
+  <div class="scroll"><div class="grid" id="grid"></div></div>
+</section>
+
+<div class="notes">
+  <h2>How to read these maps</h2>
+  <ul>
+    <li>These are needs, not features. No solution has been chosen, and which opportunity to take forward is still open.</li>
+    <li>The ratings are our judgement. Nobody was asked to rank these needs.</li>
+    <li>High impact: costs get missed, people pay for the wrong things, or it takes Linh hours. Medium: a chore or an awkward moment, but the group still settles up.</li>
+    <li>High confidence: at least three people describe it first-hand, including two of our three organisers. Medium: several people back the need, but the reason rests on one or two, or is second-hand. Low: weak insights only, or an assumption.</li>
+    <li>We interviewed eight people, and only three (P02, P05 and P08) do the organiser’s work, so “High” still means a small sample.</li>
+    <li>Some groups avoid the problem by splitting and paying each bill on the spot (three of eight). A tool for tracking costs may add work for them.</li>
+    <li>Codes show the source: P08-014 is turn 014 in P08’s interview, and I19 is an insight. Linh is a fictional persona built from the interviews.</li>
+  </ul>
+</div>
+</main>
+
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="bar"><span id="count"></span><button id="prev">Previous</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="detail" id="detail"></div>
+</dialog>
+
+<script>
+// Content comes from opportunities.md, journey-map.md and the insight files. Update it here when they change.
+const SITE = "https://quangle-lab.github.io/ux-ai-demo-project/020_discover/023_insights/";
+const INSIGHTS = {
+  I01: ["Log costs without stopping the fun", "Medium", 4, "I01_log-without-stopping"],
+  I02: ["Bring scattered payments together", "Very high", 8, "I02_bring-scattered-payments-together"],
+  I03: ["Less typing and adding up", "Medium", 5, "I03_less-typing-and-adding-up"],
+  I05: ["Nothing new to learn for the group", "Medium", 4, "I05_nothing-new-to-learn"],
+  I07: ["Pay only for what you took part in", "High", 6, "I07_pay-only-for-your-part"],
+  I08: ["See what the total covers", "Medium", 5, "I08_see-what-the-total-covers"],
+  I11: ["Get paid back without chasing", "Weak", 2, "I11_get-paid-back-without-chasing"],
+  I12: ["Check a cost without asking", "Weak", 2, "I12_check-without-asking"],
+  I14: ["A lighter load for the organiser", "Medium", 3, "I14_lighter-load-for-the-organiser"],
+  I16: ["Get your own payment on record", "Medium", 3, "I16_own-payment-on-record"],
+  I18: ["Capture what leaves no trace", "Medium", 4, "I18_capture-what-leaves-no-trace"],
+  I19: ["Keep up with who was there", "Medium", 3, "I19_keep-up-with-who-was-there"],
+  I20: ["See who has paid", "Weak", 2, "I20_see-who-has-paid"]
+};
+const PHASES = [["Before the trip", 2], ["During the trip", 2], ["Back home", 5]];
+const STEPS = ["Agree how we’ll handle money", "Book and pay upfront", "Pay for the group", "Keep a trace and carry on", "Gather the costs", "Work out who took part", "Calculate and check", "Share the numbers and fix mistakes", "Collect the money and close"];
+const OPPS = [
+  { who: "Organisers", title: "Tie each cost to the people who took part", impact: "High", confidence: "High", steps: [4, 6, 7], insights: ["I19", "I07"],
+    need: "Organisers need each cost tied to the people who took part, because bills don’t say who was there and the headcount keeps changing.",
+    affected: "Organisers of groups where people come and go",
+    evidence: "P07 and P08 say bills don’t show who was there. P05 and P08 describe the changing headcount. Six of eight count only those who took part, at least sometimes.",
+    sources: "P05-070, P05-128, P07-076, P08-014",
+    against: "P05 says errors are few (P05-094). P07-076 came up while reacting to an imagined feature. P02’s group splits everything equally (P02-102). Some treats and small costs are left out on purpose (I22).",
+    mind: "The High confidence is borderline: each half of the reason rests on two people, and P07 isn’t an organiser. It overlaps with 2 and 3." },
+  { who: "Travellers", title: "Capture a cost in a moment", impact: "High", confidence: "High", steps: [4], insights: ["I01", "I18", "I16"],
+    need: "Travellers need to capture a cost in a moment, because they want to get on with the trip, and cash and snacks leave nothing to look up later.",
+    affected: "Anyone who pays during the trip",
+    evidence: "Four of eight put off logging. Four write down or forget what has no receipt. In P03’s group, a forgotten cost counts as the payer’s treat.",
+    sources: "P01-024, P02-044, P03-034, P05-042, P05-152, P07-046, P08-008, P08-010",
+    against: "P02 never missed a cost (P02-048). P06 logs right away (P06-022).",
+    mind: "Capturing a cost well could also record who took part (1) and leave less to gather (3)." },
+  { who: "Organisers", title: "Have every cost and payer already in one place", impact: "High", confidence: "Medium", steps: [3, 5], insights: ["I02", "I14"],
+    need: "Organisers need every cost, and who paid it, already in one place, because whoever is handy pays and the traces end up in chats and payment apps.",
+    affected: "Organisers who gather the costs after the trip",
+    evidence: "All eight back the need to bring payments together. The searching comes from P05 and P08, and from P04 about their organiser.",
+    sources: "P04-038, P05-036, P08-006, P08-012",
+    against: "P02 paid for the whole trip (P02-014). P05 usually logs the same evening, and travels without a laptop on about one trip in ten (P05-034).",
+    mind: "The High impact rests mostly on P08, who calls gathering the costs the hardest part (P08-012). The “hours” come from P04’s second-hand account of a 47-person trip (P04-032, P04-038), far larger than Linh’s group. It overlaps with 1 and 2." },
+  { who: "Organisers", title: "Do fewer manual sums", impact: "Medium", confidence: "Medium", steps: [7], insights: ["I03", "I19"],
+    need: "Organisers need fewer manual sums, because they add up by hand, rework formulas and hunt for errors.",
+    affected: "Organisers who use notes or a spreadsheet",
+    evidence: "Five of eight want less typing, adding up or opening a laptop. The sums themselves are mainly P02’s chore, and the formulas and error hunting are P05’s.",
+    sources: "P02-094, P03-058, P05-070, P05-088, P05-128",
+    against: "P02’s sums took “khoảng 15”, which we read as about 15 minutes (P02-144). P05 is happy with Google Sheets (P05-162). P01 finds Excel’s formulas handy, and minds only the laptop (P01-050)." },
+  { who: "Friends", title: "See which costs make up their share", impact: "Medium", confidence: "Medium", steps: [8], insights: ["I08", "I12", "I07", "I19"],
+    need: "Friends need to see which costs make up their share, because a total alone doesn’t say what it covers and their questions go back to the organiser.",
+    affected: "Friends who pay their share, and the organiser who answers them",
+    evidence: "Five of eight show or look at the details. Only P08 describes having to correct and resend.",
+    sources: "P02-062, P02-080, P08-016, P08-020",
+    against: "P02’s friends didn’t question the numbers (P02-058)." },
+  { who: "Groups", title: "Track costs in a way that fits what they already use", impact: "Medium", confidence: "Medium", steps: [1], insights: ["I05"],
+    need: "Groups need a way to track costs that fits what they already use, because friends don’t take up a new app and one person ends up doing it all.",
+    affected: "Friends who don’t track costs, and the organiser who does it for them",
+    evidence: "Four of eight. That friends don’t take up a new app is mainly P02’s experience. The reasons are P02’s reading, and none of the friends was interviewed.",
+    sources: "P02-134, P05-150, P06-020",
+    against: "Some friends may not want to track at all (P02-132). P01’s group joined an app easily through a link (P01-070). Some people prefer one person to handle the money (I13, four of eight).",
+    mind: "This may matter more than its rating. If friends add costs themselves, 1, 2 and 3 depend on them joining in (assumption)." },
+  { who: "Organisers", title: "See who has paid", impact: "Medium", confidence: "Low", steps: [9], insights: ["I20", "I11"],
+    need: "Organisers need to see who has paid, because checking the bank and reminding friends is a chore, and asking can feel awkward.",
+    affected: "Organisers of larger groups, about five people or more",
+    evidence: "P05 and P08 check and nudge. P02 and P07 mention awkwardness. Most friends pay within days.",
+    sources: "P02-084, P05-102, P05-106, P07-064, P08-018",
+    against: "Small groups pay straight away (P05-102). P07 never had to chase anyone (P07-060)." }
+];
+
+const $ = id => document.getElementById(id);
+const LEVELS = ["Low", "Medium", "High"];
+const pips = level => `<span class="pips" aria-hidden="true">${LEVELS.map((_, i) => `<i${i <= LEVELS.indexOf(level) ? ' class="on"' : ""}></i>`).join("")}</span>`;
+const rate = o => `<span class="rate">${pips(o.impact)}<span>${o.impact} impact</span>${pips(o.confidence)}<span>${o.confidence} confidence</span></span>`;
+const card = (n, extra) => { const o = OPPS[n - 1]; return `<button class="card" data-n="${n}" aria-haspopup="dialog"><span class="who">${o.who}</span><strong><b>${n}</b> ${o.title}</strong>${extra ?? rate(o)}</button>`; };
+const list = a => a.length < 2 ? `${a}` : `${a.slice(0, -1).join(", ")} and ${a.at(-1)}`;
+
+$("branches").innerHTML = OPPS.map((o, i) => `<li>${card(i + 1)}<ul class="leaves" aria-label="Insights behind it">${o.insights.map(c => {
+  const [name, strength, people] = INSIGHTS[c];
+  return `<li><div class="leaf">${name}<small>${c} · ${strength} · ${people} of 8</small></div></li>`;
+}).join("")}</ul></li>`).join("");
+
+$("steps").innerHTML = PHASES.map(([name, n], p) => {
+  const first = PHASES.slice(0, p).reduce((sum, x) => sum + x[1], 1);
+  return `<h2 class="phase" style="--n:${n}">${name}</h2>` + STEPS.slice(first - 1, first - 1 + n).map((step, i) => {
+    const s = first + i;
+    const cards = OPPS.map((o, k) => {
+      if (!o.steps.includes(s)) return "";
+      const others = o.steps.filter(x => x !== s);
+      return card(k + 1, others.length ? `<span class="also">Also in step${others.length > 1 ? "s" : ""} ${list(others)}</span>` : "");
+    }).join("");
+    return `<article class="step" style="grid-column:${s}"><h3><b>${s}</b> ${step}${s === 5 ? "<small>Lowest point of the journey</small>" : ""}</h3><div class="stack">${cards || '<p class="none">No opportunity listed. People pay for bookings upfront, but nobody describes a problem carrying those payments into the split.</p>'}</div></article>`;
+  }).join("");
+}).join("");
+
+$("grid").innerHTML = ["High", "Medium", "Low"].map(im => `<div class="axis">${im} impact</div>` + LEVELS.map(co => {
+  const cards = OPPS.map((o, k) => o.impact === im && o.confidence === co ? card(k + 1, "") : "").join("");
+  return `<div class="cell${im === "High" && co === "High" ? " top" : ""}${cards ? "" : " empty"}" data-label="${co} confidence">${cards || "<p>None</p>"}</div>`;
+}).join("")).join("") + "<div></div>" + LEVELS.map(co => `<div class="axis col">${co} confidence</div>`).join("");
+
+// The address keeps the view and the open opportunity, e.g. #journey/3, so either can be shared.
+const VIEWS = ["tree", "journey", "priority"];
+const panel = $("panel");
+let view = "tree", open = 0;
+const go = (v, n) => { history.replaceState(null, "", `#${v}${n ? "/" + n : ""}`); render(); };
+
+function render() {
+  const [v, n] = location.hash.slice(1).split("/");
+  view = VIEWS.includes(v) ? v : "tree";
+  open = OPPS[n - 1] ? +n : 0;
+  for (const name of VIEWS) {
+    $("view-" + name).hidden = name !== view;
+    $("tab-" + name).setAttribute("aria-selected", name === view);
+    $("tab-" + name).tabIndex = name === view ? 0 : -1;
+  }
+  if (!open) return panel.close();
+  const o = OPPS[open - 1];
+  $("count").textContent = `Opportunity ${open} of ${OPPS.length}`;
+  $("detail").innerHTML = `<h2 id="panel-title">${o.title}</h2><p class="need">${o.need}</p>${rate(o)}
+    <dl><dt>Who it affects</dt><dd>${o.affected}</dd>
+    <dt>Evidence</dt><dd>${o.evidence}<br><small>Main sources: ${o.sources}</small></dd>
+    <dt>What points the other way</dt><dd>${o.against}</dd>
+    ${o.mind ? `<dt>Keep in mind</dt><dd>${o.mind}</dd>` : ""}
+    <dt>Where it comes up</dt><dd><ul>${o.steps.map(s => `<li>Step ${s}: ${STEPS[s - 1]}</li>`).join("")}</ul></dd>
+    <dt>Insights behind it</dt><dd><ul>${o.insights.map(c => { const [name, strength, people, file] = INSIGHTS[c]; return `<li><a href="${SITE}${file}.html" target="_blank" rel="noopener">${c} · ${name}</a><br><small>${strength} evidence, ${people} of 8 people</small></li>`; }).join("")}</ul></dd></dl>`.replace(/P\d\d-\d{3}/g, '<span class="code">$&</span>');
+  if (!panel.open) panel.showModal();
+  panel.scrollTop = 0;
+}
+
+document.querySelector("main").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) go(view, c.dataset.n); });
+for (const type of ["mouseover", "focusin"]) document.querySelector("main").addEventListener(type, e => {
+  const n = e.target.closest(".card")?.dataset.n;
+  document.querySelectorAll(".card").forEach(c => c.classList.toggle("twin", c.dataset.n === n));
+});
+VIEWS.forEach((name, i) => {
+  $("tab-" + name).addEventListener("click", () => go(name));
+  $("tab-" + name).addEventListener("keydown", e => {
+    const d = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (d) { const t = VIEWS[(i + d + VIEWS.length) % VIEWS.length]; go(t); $("tab-" + t).focus(); }
+  });
+});
+$("prev").addEventListener("click", () => go(view, (open + OPPS.length - 2) % OPPS.length + 1));
+$("next").addEventListener("click", () => go(view, open % OPPS.length + 1));
+$("close").addEventListener("click", () => panel.close());
+panel.addEventListener("click", e => { if (e.target === panel) panel.close(); });
+panel.addEventListener("close", () => { if (open) go(view); });
+addEventListener("hashchange", render);
+render();
+</script>
+</body>
+</html>
