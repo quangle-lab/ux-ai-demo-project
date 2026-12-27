@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Claude (AI agent)">
+<meta name="date_checked" content="2026-12-27">
+<title>Linh · Journey map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+  :root {
+    --ink: #12302d; --soft: #4a625f; --teal: #0f5c55; --mint: #e3f1ec; --line: #cfdfda; --sun: #f6b73c; --coral: #c14a34;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--ink); font: 15px/1.5 "Be Vietnam Pro", system-ui, sans-serif; }
+  h1, h2, h3, h4, p { margin: 0; }
+  p { text-wrap: pretty; }
+  .top { display: flex; align-items: center; gap: 28px; padding: 36px 40px 32px; }
+  .top svg { flex: none; width: 112px; height: 112px; border-radius: 50%; background: var(--sun); }
+  h1 { font-size: 40px; line-height: 1.15; letter-spacing: -.02em; }
+  .top p { font-size: 17px; color: var(--soft); margin-top: 6px; max-width: 68ch; }
+
+  .scroll { overflow-x: auto; padding: 0 40px 24px 0; }
+  .board { display: grid; grid-template-columns: 168px repeat(9, minmax(212px, 1fr)); grid-template-rows: repeat(7, auto); min-width: 2076px; }
+  .label { grid-column: 1; grid-row: var(--r); position: sticky; left: 0; z-index: 3; background: #fff; padding: 18px 12px 18px 40px; font-weight: 600; color: var(--teal); border-top: 1px solid var(--line); }
+  .corner { --r: 1 / span 2; border-top: 0; }
+  .phase { grid-row: 1; grid-column: var(--c) / span var(--n); background: var(--teal); color: #fff; font-size: 17px; padding: 10px 18px; border-left: 3px solid #fff; }
+  .phase span { position: sticky; left: 186px; }
+  .step { grid-row: 2 / span 6; grid-column: var(--c); display: grid; grid-template-rows: subgrid; }
+  .step h3 { display: flex; gap: 10px; font-size: 17px; line-height: 1.35; padding: 18px; }
+  .step h3 b { color: var(--teal); }
+  .step h3 small { display: block; font-size: 13px; font-weight: 400; color: var(--soft); margin-top: 4px; }
+  .step h4 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .step section { position: relative; padding: 18px; border-top: 1px solid var(--line); }
+  .step .goal { font-weight: 500; }
+  .step .opp { background: var(--mint); font-weight: 500; }
+  .step .none p { color: var(--soft); font-style: italic; font-weight: 400; }
+  .src { font-size: 12px; font-weight: 400; color: var(--soft); }
+  .src span { white-space: nowrap; }
+
+  .feeling { --h: 160px; }
+  .step .feeling { padding-top: calc(var(--h) + 32px); }
+  .curve { grid-row: 5; grid-column: 2 / -1; width: 100%; height: 160px; margin-top: 12px; z-index: 1; pointer-events: none; overflow: visible; }
+  .curve path { fill: none; stroke: var(--teal); stroke-width: 3; vector-effect: non-scaling-stroke; }
+  .curve .gap { stroke-dasharray: 3 7; stroke-linecap: round; opacity: .6; }
+  .face { position: absolute; z-index: 2; left: 50%; top: calc(12px + var(--h) * var(--f, 0)); display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #fff; font: normal 38px/1 "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; transform: translate(-50%, -50%); }
+  .face.low { box-shadow: 0 0 0 3px var(--coral); }
+  .lowtag { color: var(--coral); }
+
+  .notes { padding: 16px 40px 48px; color: var(--soft); font-size: 14px; }
+  .notes h2 { font-size: 17px; color: var(--teal); margin-bottom: 8px; }
+  .notes ul { margin: 0; padding-left: 18px; max-width: 90ch; }
+  .notes li + li { margin-top: 6px; }
+
+  @media (max-width: 760px) {
+    .top { padding: 28px 20px 24px; gap: 16px; align-items: flex-start; }
+    .top svg { width: 72px; height: 72px; }
+    h1 { font-size: 30px; }
+    .top p { font-size: 16px; }
+    .scroll { padding: 0; }
+    .board { display: block; min-width: 0; }
+    .label, .curve { display: none; }
+    .face { position: static; transform: none; width: 40px; height: 40px; margin: 4px 0 6px; font-size: 34px; justify-content: start; }
+    .face.low { box-shadow: none; }
+    .phase { border: 0; padding: 12px 20px; }
+    .phase span { position: static; }
+    .step { display: block; padding: 24px 20px; }
+    .step h3 { font-size: 20px; padding: 0 0 12px; }
+    .step h4 { position: static; width: auto; height: auto; clip-path: none; font-size: 14px; color: var(--teal); margin-bottom: 2px; }
+    .step section, .step .feeling { padding: 12px 0; }
+    .step .opp { padding: 14px 16px; border: 0; border-radius: 12px; }
+    .step + .step { border-top: 6px solid var(--mint); }
+    .notes { padding: 24px 20px 40px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <svg viewBox="122 196 236 236" role="img" aria-label="Illustration of Linh">
+    <!-- hair behind -->
+      <path d="M240 205 C160 205 142 270 144 335 C145 385 138 410 150 428 C185 446 295 446 330 428 C342 410 335 385 336 335 C338 270 320 205 240 205Z" fill="#1d1a26"/>
+      <!-- neck and body -->
+      <path d="M214 390 H266 V450 Q240 482 214 450Z" fill="#d9976c"/>
+      <path d="M212 438 C160 450 128 470 116 520 L100 660 H380 L364 520 C352 470 320 450 268 438 Q240 478 212 438Z" fill="#fff4e0"/>
+      <path d="M240 466 V660" stroke="#e6d3b3" stroke-width="3"/>
+      <!-- face -->
+      <path d="M180 300 C180 250 300 250 300 300 V338 C300 385 268 412 240 412 C212 412 180 385 180 338Z" fill="#efb48a"/>
+      <!-- fringe -->
+      <path d="M170 322 C168 250 200 226 244 226 C290 226 314 255 310 322 C303 300 296 288 286 280 C262 294 205 296 192 284 C182 294 176 306 170 322Z" fill="#1d1a26"/>
+      <!-- eyes looking down, brows, glasses, nose, smile -->
+      <g fill="none" stroke="#1d1a26" stroke-width="4" stroke-linecap="round">
+        <path d="M204 332 q9 7 18 0 M258 332 q9 7 18 0"/>
+        <g stroke-width="3.5" stroke="#b5432f"><circle cx="213" cy="330" r="21"/><circle cx="267" cy="330" r="21"/><path d="M234 327 q6 -5 12 0"/></g>
+        <path d="M241 344 q7 12 -3 13" stroke="#c57d52" stroke-width="3.5"/>
+        <path d="M224 376 q17 15 33 -2"/>
+      </g>
+      <g fill="#e8896a" opacity=".55"><circle cx="196" cy="362" r="10"/><circle cx="284" cy="362" r="10"/></g>
+  </svg>
+  <div>
+    <h1>Linh’s journey: sharing costs on a group trip</h1>
+    <p>She pays for a lot during the trip and works out who owes what. The journey runs from planning the trip to the last transfer.</p>
+  </div>
+</header>
+
+<main>
+<div class="scroll" tabindex="0" role="region" aria-label="Journey map, scrolls sideways">
+<div class="board">
+<div class="label corner" aria-hidden="true"></div><div class="label" style="--r:3" aria-hidden="true">Goal</div><div class="label" style="--r:4" aria-hidden="true">Actions</div><div class="label" style="--r:5" aria-hidden="true">Feeling</div><div class="label" style="--r:6" aria-hidden="true">Pain points</div><div class="label" style="--r:7" aria-hidden="true">Opportunities</div>
+<svg class="curve" viewBox="0 0 900 100" preserveAspectRatio="none" aria-hidden="true"><path d="M250 45 C300.0 45 300.0 14 350 14 M350 14 C400.0 14 400.0 86 450 86"/><path class="gap" d="M450 86 C550.0 86 550.0 60 650 60 M650 60 C750.0 60 750.0 70 850 70"/></svg>
+<h2 class="phase" style="--c:2;--n:2"><span>Before the trip</span></h2>
+<article class="step" style="--c:2">
+  <h3><b>1</b><span>Agree how we’ll handle money<small>Mostly unspoken</small></span></h3>
+  <section class="goal"><h4>Goal</h4><p>Have a way to track costs that the group will use <span class="src"><span>I05</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Nobody settles in advance who will pay. She or whoever is handy just does <span class="src"><span>P05-024</span>, <span>P08-006</span></span></p></section>
+  <section class="feeling none"><h4>Feeling</h4><p>No data</p></section>
+  <section class="pain"><h4>Pain points</h4><p>Has suggested an app, but friends didn’t seem to need it, so she did it all <span class="src"><span>P02-134</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we help the group track costs together with something that fits what they already use? <span class="src"><span>I05</span></span></p></section>
+</article>
+<article class="step" style="--c:3">
+  <h3><b>2</b><span>Book and pay upfront</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Get the shared bookings done, with everyone’s OK <span class="src"><span>P02-026</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Checks that the group agrees, then pays for flights and a homestay <span class="src"><span>P02-026</span>, <span>P02-028</span></span>. On some trips, everyone books their own <span class="src"><span>P05-026</span></span></p></section>
+  <section class="feeling none"><h4>Feeling</h4><p>No data</p></section>
+  <section class="pain none"><h4>Pain points</h4><p>No data</p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we carry upfront payments through to the final split? <em>(assumption)</em></p></section>
+</article>
+<h2 class="phase" style="--c:4;--n:2"><span>During the trip</span></h2>
+<article class="step" style="--c:4">
+  <h3><b>3</b><span>Pay for the group</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Get the bill paid and have it counted later <span class="src"><span>I02</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Covers a meal, tickets or a ride when the bill comes <span class="src"><span>P05-014</span>, <span>P05-024</span>, <span>P08-008</span></span></p></section>
+  <section class="feeling"><h4>Feeling</h4><i class="face" style="--f:0.45" aria-hidden="true">🙂</i><p>Comfortable paying first on a fun trip, but doesn’t like the money-keeper role <span class="src"><span>P02-056</span></span></p></section>
+  <section class="pain"><h4>Pain points</h4><p>Different people pay, so there are payments from several people to bring together <span class="src"><span>P08-006</span>, <span>I02</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we bring payments from different people together? <span class="src"><span>I02</span></span></p></section>
+</article>
+<article class="step" style="--c:5">
+  <h3><b>4</b><span>Keep a trace and carry on</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Stay in the moment and still have the full list later <span class="src"><span>I01</span>, <span>I18</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Takes a photo of the bill <span class="src"><span>P08-008</span></span>, writes what it was for in the bank transfer <span class="src"><span>P02-044</span></span> or notes a cash payment <span class="src"><span>P05-042</span></span>, then gets back to the trip</p></section>
+  <section class="feeling"><h4>Feeling</h4><i class="face" style="--f:0.14" aria-hidden="true">😄</i><p>Having fun, and not thinking about sums <span class="src"><span>P08-008</span>, <span>P08-024</span></span></p></section>
+  <section class="pain"><h4>Pain points</h4><p>Cash and snacks are easily forgotten <span class="src"><span>P05-042</span>, <span>P08-010</span></span>. Bills are posted without saying who ate <span class="src"><span>P08-014</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we capture a cost, and who shared it, without stopping the fun? <span class="src"><span>I01</span>, <span>I18</span>, <span>I19</span></span></p></section>
+</article>
+<h2 class="phase" style="--c:6;--n:5"><span>Back home</span></h2>
+<article class="step" style="--c:6">
+  <h3><b>5</b><span>Gather the costs</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Have every cost, and who paid it, in one place <span class="src"><span>I14</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Scrolls through the group chat at home and types in each cost <span class="src"><span>P08-012</span></span>. Others usually do this each evening during the trip <span class="src"><span>P02-044</span>, <span>P05-034</span></span></p></section>
+  <section class="feeling"><h4>Feeling</h4><i class="face low" style="--f:0.86" aria-hidden="true">😩</i><strong class="lowtag">Lowest point</strong><p>Worn out <span class="src"><span>P08-012</span>, <span>P08-024</span></span></p></section>
+  <section class="pain"><h4>Pain points</h4><p>Bills are buried among photos and jokes, and some are blurry or unlabelled <span class="src"><span>P08-012</span></span>. Without a laptop on the trip, she has to search payment apps later <span class="src"><span>P05-036</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we have the costs already gathered by the time she’s home? <span class="src"><span>I14</span></span></p></section>
+</article>
+<article class="step" style="--c:7">
+  <h3><b>6</b><span>Work out who took part</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Count only the people who took part in each cost <span class="src"><span>I07</span>, <span>I19</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Remembers who was there, and asks the group when she can’t <span class="src"><span>P08-014</span></span></p></section>
+  <section class="feeling none"><h4>Feeling</h4><p>No data</p></section>
+  <section class="pain"><h4>Pain points</h4><p>Bills don’t say who ate, and she waits for replies <span class="src"><span>P08-014</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we record who took part while people still remember? <span class="src"><span>I19</span></span></p></section>
+</article>
+<article class="step" style="--c:8">
+  <h3><b>7</b><span>Calculate and check</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Get the sums right with less manual work <span class="src"><span>I03</span>, <span>I19</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Works out each share and who is owed money <span class="src"><span>P02-080</span>, <span>P05-078</span></span>, and checks that it adds up to zero <span class="src"><span>P05-084</span></span></p></section>
+  <section class="feeling"><h4>Feeling</h4><i class="face" style="--f:0.6" aria-hidden="true">😣</i><p>Annoyed by formulas when the headcount changes <span class="src"><span>P05-128</span></span>, tired of adding up by hand <span class="src"><span>P02-094</span></span>, but satisfied once the file is clear <span class="src"><span>P05-164</span></span></p></section>
+  <section class="pain"><h4>Pain points</h4><p>Adding and dividing by hand <span class="src"><span>P02-094</span></span>. Formulas change with the headcount <span class="src"><span>P05-070</span>, <span>P05-128</span></span>. When it doesn’t add up to zero, she has to find the error <span class="src"><span>P05-088</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we cut the manual sums and make errors easy to find? <span class="src"><span>I03</span>, <span>I19</span></span></p></section>
+</article>
+<article class="step" style="--c:9">
+  <h3><b>8</b><span>Share the numbers and fix mistakes</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Let everyone see what they’re paying for <span class="src"><span>I08</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Sends the full breakdown <span class="src"><span>P02-080</span>, <span>P08-016</span></span>, looks into questions, corrects it and sends it again <span class="src"><span>P08-020</span></span></p></section>
+  <section class="feeling none"><h4>Feeling</h4><p>No data</p></section>
+  <section class="pain"><h4>Pain points</h4><p>She has to find the bill again, and one correction changes other people’s amounts <span class="src"><span>P08-020</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we let friends check the costs for themselves, so mistakes show up early? <span class="src"><span>I08</span>, <span>I12</span></span></p></section>
+</article>
+<article class="step" style="--c:10">
+  <h3><b>9</b><span>Collect the money and close</span></h3>
+  <section class="goal"><h4>Goal</h4><p>Get everyone paid back without chasing <span class="src"><span>I11</span>, <span>I20</span></span></p></section>
+  <section class="actions"><h4>Actions</h4><p>Says who pays whom <span class="src"><span>P08-018</span></span> or sends her QR code <span class="src"><span>P05-110</span></span>, checks who has paid <span class="src"><span>P05-102</span></span> and nudges the quiet ones <span class="src"><span>P05-102</span>, <span>P08-018</span></span></p></section>
+  <section class="feeling"><h4>Feeling</h4><i class="face" style="--f:0.7" aria-hidden="true">😬</i><p>Awkward about asking, even when friends pay quickly <span class="src"><span>P02-084</span></span></p></section>
+  <section class="pain"><h4>Pain points</h4><p>Matching who pays whom <span class="src"><span>P08-018</span></span>. In bigger groups, checking the bank and sending reminders <span class="src"><span>P05-102</span></span></p></section>
+  <section class="opp"><h4>Opportunities</h4><p>How might we make it clear who has paid, so she doesn’t have to ask? <span class="src"><span>I11</span>, <span>I20</span></span></p></section>
+</article>
+</div>
+</div>
+
+<div class="notes">
+  <h2>How to read this map</h2>
+  <ul>
+    <li>Codes show the source: P02-044 is turn 044 in P02’s interview, and I01 is an insight. “No data” means the interviews don’t say.</li>
+    <li>The faces and the height of the feeling line are our interpretation of what people said, not a measurement. The dotted part crosses steps with no data.</li>
+    <li>The lowest point rests on P08 alone. P02 and P05 usually log costs during the trip, so for them step 5 isn’t always back home.</li>
+    <li>The awkwardness in step 9 is P02’s. Goals are our interpretation, and the opportunities are drafts.</li>
+    <li>Linh is a fictional persona, based mainly on the three organisers P02, P05 and P08.</li>
+  </ul>
+</div>
+</main>
+</body>
+</html>
