@@ -42,7 +42,6 @@ Codes point to turns in [themes.md](../020_discover/themes.md).
 
 | Part | Sources |
 |---|---|
-| Quote on the [illustrated profile](persona-profile.html) | P08-024, word for word |
 | Three to seven friends, people come and go | P02-008, P05-010, P05-012, P08-004 |
 | Pays for a lot along the way | P02-014, P05-014, P05-024, P04-038 (about their organiser). In P08's group, whoever is handy pays (P08-006) |
 | Works out who owes what | P02-080, P05-078, P08-006, P04-024 (about their organiser) |
