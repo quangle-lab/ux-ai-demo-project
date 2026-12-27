@@ -47,6 +47,8 @@
               {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
               {%- assign written = written | append: p.url | append: "|" -%}
               <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
+              {%- comment -%} A standalone HTML page that goes with this one (the `profile` property). {%- endcomment -%}
+              {%- if p.profile -%}<li class="lvl2"><a href="{{ p.dir | append: p.profile | relative_url }}">Illustrated profile</a></li>{%- endif -%}
             {%- endfor -%}
             {%- comment -%} Each subfolder: a label, its own pages (README as "Overview"), then one collapsible group per sub-subfolder, e.g. context-library/02-competitors/. {%- endcomment -%}
             {%- assign subs = "|" -%}

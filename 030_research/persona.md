@@ -2,6 +2,7 @@
 date_checked: 2026-12-27
 author: Claude (AI agent)
 status: draft
+profile: persona-profile.html
 ---
 
 # Linh: the Easygoing Traveller and Careful Organiser
