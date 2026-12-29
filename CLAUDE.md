@@ -46,6 +46,24 @@ Rules for any AI agent working in this repo. For orientation, read [README.md](d
 - `author`: who wrote the file. Agents write `Claude (AI agent)`; files the builder writes use the builder's name or handle.
 - Keep any existing properties (such as `title`) and add these two.
 
+## Visual pages
+
+Some `.md` files in `030_research/` have a standalone HTML page, named in their `profile` or `visual` property. The pages are written by hand, so nothing updates them automatically.
+
+| Page | Main source | Also uses |
+|---|---|---|
+| `persona-profile.html` | `persona.md` | – |
+| `journey-map-visual.html` | `journey-map.md` | `persona.md` |
+| `opportunities-visual.html` | `opportunities.md` | `journey-map.md` (phases, steps, lowest point), `persona.md`, `020_discover/023_insights/` (names, strength, number of people, file names) |
+
+- **The `.md` is the source of truth.** Change it first, then the page. Never put a claim, rating or source code in a page that its sources don't have. If someone asks for a content change on a page, make it in the `.md` too.
+- **Update both in the same task.** When you change a source, check every page that uses it, not only its main page.
+- **Pages may shorten the text, but not change its meaning.** Keep numbers, ratings, order, source codes, "No data" and *(assumption)* the same wherever the page shows them. Remove from the page what was removed from the `.md`.
+- **Change only the affected content.** Keep the layout, styles and illustrations unless the builder asks. If a change doesn't fit the layout, ask.
+- **Update what is drawn from the content too:** the feeling curve, faces and "Lowest point" tag in the journey map; the `INSIGHTS`, `PHASES`, `STEPS` and `OPPS` data and the notes in the opportunity maps.
+- **Before finishing,** compare each changed page with its sources, open it in a browser, and set its `date_checked` meta tag to the day you checked it.
+- A new visual page needs the `profile` or `visual` property in its `.md`, a link under the title, and a row in this table.
+
 ## The builder decides
 
 - The target group, the solution form, which hard cases to solve and which concept to pick are the builder's calls.
