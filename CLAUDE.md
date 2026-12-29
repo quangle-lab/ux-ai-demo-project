@@ -64,7 +64,7 @@ The project site (the hub) builds its menu from each page's title. Menu names st
 
 - **Use just the name of the document or section,** in English and about 25 characters at most: "Journey map", not "Journey map: sharing costs on a group trip".
 - **Put any extra detail after ": " or " · " in the title.** The menu drops what follows; the page heading keeps it. Insight titles are the ID and the name (`IN-01 · …`); keep the name as short as the meaning allows.
-- **If the first part of the title isn't the document's name,** add a `nav_title` property, such as `nav_title: Persona` for "Linh: the Easygoing Traveller and Careful Organiser".
+- **If the first part of the title isn't the document's name,** add a `nav_title` property, such as `nav_title: Organiser persona` for "Linh: the Easygoing Traveller and Careful Organiser".
 - **The menu cuts longer names with "…".** That's a fallback, so shorten the name instead of relying on it.
 - After adding or renaming a page, check its name in the menu.
 
@@ -74,9 +74,10 @@ Some `.md` files in `030_research/` have a standalone HTML page, named in their 
 
 | Page | Main source | Also uses |
 |---|---|---|
-| `persona-profile.html` | `persona.md` | – |
-| `journey-map-visual.html` | `journey-map.md` | `persona.md` |
-| `opportunities-visual.html` | `opportunities.md` | `journey-map.md` (phases, steps, lowest point), `persona.md`, `insights/` (names, strength, number of people, file names) |
+| `persona-profile.html` | `persona-organiser.md` | – |
+| `persona-payer-profile.html` | `persona-payer.md` | – |
+| `journey-map-visual.html` | `journey-map.md` | `persona-organiser.md` |
+| `opportunities-visual.html` | `opportunities.md` | `journey-map.md` (phases, steps, lowest point), `persona-organiser.md`, `insights/` (names, strength, number of people, file names) |
 
 - **The `.md` is the source of truth.** Change it first, then the page. Never put a claim, rating or source code in a page that its sources don't have. If someone asks for a content change on a page, make it in the `.md` too.
 - **Update both in the same task.** When you change a source, check every page that uses it, not only its main page.

@@ -2,7 +2,7 @@
 date_checked: 2026-12-27
 author: Claude (AI agent)
 status: draft
-persona: persona.md
+persona: persona-organiser.md
 journey_map: journey-map.md
 visual: opportunities-visual.html
 ---
@@ -11,7 +11,7 @@ visual: opportunities-visual.html
 
 [See the visual opportunity maps](opportunities-visual.html)
 
-Where we could help [Linh](persona.md), the friend who works out who owes what. They come from the pain points in her [journey map](journey-map.md) and are needs, not features. Highest impact first, then highest confidence.
+Where we could help [Linh](persona-organiser.md), the friend who works out who owes what. They come from the pain points in her [journey map](journey-map.md) and are needs, not features. Highest impact first, then highest confidence.
 
 | #   | Opportunity                                                                                                                                        | Affected users                                                        | Evidence                                                                                                                                                                                                                             | Impact | Confidence |
 | --- | -------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ | ---------- |

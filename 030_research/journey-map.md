@@ -2,7 +2,7 @@
 date_checked: 2026-12-27
 author: Claude (AI agent)
 status: draft
-persona: persona.md
+persona: persona-organiser.md
 visual: journey-map-visual.html
 ---
 
@@ -10,7 +10,7 @@ visual: journey-map-visual.html
 
 [See the visual journey map](journey-map-visual.html)
 
-**Who:** [Linh](persona.md), the friend who pays for a lot during the trip and works out who owes what.
+**Who:** [Linh](persona-organiser.md), the friend who pays for a lot during the trip and works out who owes what.
 
 **Based on:** interviews P01 to P08, mainly the three organisers P02, P05 and P08. Codes point to turns in [themes.md](../020_discover/themes.md) and to the [insights](../insights/README.md). Goals are our interpretation. "No data" means the interviews don't say. *(assumption)* means no participant said it.
 
