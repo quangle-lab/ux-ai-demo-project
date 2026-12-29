@@ -47,7 +47,7 @@ Codes point to turns in [themes.md](../020_discover/themes.md).
 | Pays for a lot along the way | P02-014, P05-014, P05-024, P04-038 (about their organiser). In P08's group, whoever is handy pays (P08-006) |
 | Works out who owes what | P02-080, P05-078, P08-006, P04-024 (about their organiser) |
 | Enjoys the trip without stopping to log | P02-044, P05-152, P05-156, P08-008 |
-| Comes home with the costs sorted | Our interpretation of [I01](../020_discover/023_insights/I01_log-without-stopping.md), [I14](../020_discover/023_insights/I14_lighter-load-for-the-organiser.md) and [I19](../020_discover/023_insights/I19_keep-up-with-who-was-there.md) |
+| Comes home with the costs sorted | Our interpretation of [IN-01](../insights/IN-01_log-without-stopping.md), [IN-14](../insights/IN-14_lighter-load-for-the-organiser.md) and [IN-19](../insights/IN-19_keep-up-with-who-was-there.md) |
 | Gets the numbers right, checks for zero | P05-084 (P05 only) |
 | Shows what people are paying for | P02-080, P08-016 |
 | Wants people to pay soon after | P05-110 (P05 only) |

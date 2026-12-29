@@ -55,7 +55,7 @@ Status: **Not started** → **Scheduled** → **Partly done** → **Done**, or *
 | 4 | Interview P01 to P04 | RQ1–3 | 45–60 min each (planned) | 2026-12-19 to 2026-12-22 | Done |
 | 5 | Interview P05 to P08 | RQ1–3 | 45–60 min each (planned) | 2026-12-21 to 2026-12-23 | Done |
 | 6 | Keep the raw transcripts outside the repo. Write anonymised notes in `022_interviews/P01_notes.md` to `P08_notes.md`. | All | 1 h each | P01–P04 by 2026-12-22, P05–P08 on 2026-12-26 | Done |
-| 7 | Group P01–P04 into [themes](themes.md), [insights](023_insights/README.md) and a [report draft](report.md) | All | – | 2026-12-26 | Done (draft) |
+| 7 | Group P01–P04 into [themes](themes.md), [insights](../insights/README.md) and a [report draft](report.md) | All | – | 2026-12-26 | Done (draft) |
 | 8 | Add P05–P08 to the themes, insights and report, and check what they change | All | – | 2026-12-26 | Done (draft, for the builder to check) |
 | 9 | Update the RQ status in [research-questions.md](research-questions.md) and the evidence in [assumptions.md](assumptions.md) | All | 1 h | After step 8 | Not started |
 

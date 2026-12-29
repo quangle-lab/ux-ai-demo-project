@@ -10,6 +10,7 @@ Rules for any AI agent working in this repo. For orientation, read [README.md](d
 ## Where things go
 
 - Put each file in its phase folder (`010_`…`060_`). One file per practice step.
+- Insights go in `insights/`, the insight hub, not in a phase folder.
 - Use the file names the folder already has. Ask before adding, renaming or moving folders.
 - Before drafting a new kind of file, agree its format with the builder or follow the template they point to.
 - Don't add status, progress or decision logs to `README.md` or this file. They belong in the phase files.
@@ -46,6 +47,26 @@ Rules for any AI agent working in this repo. For orientation, read [README.md](d
 - `author`: who wrote the file. Agents write `Claude (AI agent)`; files the builder writes use the builder's name or handle.
 - Keep any existing properties (such as `title`) and add these two.
 
+## Insight hub
+
+`insights/` is a separate site inside the project site, at `/insights/`. Its cards, tree, matrix and menu build themselves from the properties of the `IN-*.md` files.
+
+- **Follow [`insights/rules.md`](insights/rules.md)** to add, reinforce or challenge an insight, and log every run in `insights/log.md`. Stop where the rules say stop.
+- **Insight IDs:** `IN-01`, `IN-02`… everywhere in the repo. Never reuse a number.
+- **Source codes:** in `insights/`, cite the round and source: `R1-I05-070` is round 1, interview 05, turn 070; `R2-S18` is round 2, survey answer 18. Every code is listed in `insights/sources.md`. Other files keep `P05-070` for the same turn.
+- **Properties must match the page:** `quotes` and `sources` list exactly what the page quotes. Run `python3 insights/_tools/check-quotes.py` after any change.
+- When an insight's name, strength or file name changes, update the files that use it, including the report and the visual pages.
+
+## Names on the hub
+
+The project site (the hub) builds its menu from each page's title. Menu names stay on one line.
+
+- **Use just the name of the document or section,** in English and about 25 characters at most: "Journey map", not "Journey map: sharing costs on a group trip".
+- **Put any extra detail after ": " or " · " in the title.** The menu drops what follows; the page heading keeps it. In the insight hub the menu shows the ID and the name (`IN-01 · …`), so keep the name as short as the meaning allows.
+- **If the first part of the title isn't the document's name,** add a `nav_title` property, such as `nav_title: Persona` for "Linh: the Easygoing Traveller and Careful Organiser".
+- **The menu cuts longer names with "…".** That's a fallback, so shorten the name instead of relying on it.
+- After adding or renaming a page, check its name in the menu.
+
 ## Visual pages
 
 Some `.md` files in `030_research/` have a standalone HTML page, named in their `profile` or `visual` property. The pages are written by hand, so nothing updates them automatically.
@@ -54,7 +75,7 @@ Some `.md` files in `030_research/` have a standalone HTML page, named in their 
 |---|---|---|
 | `persona-profile.html` | `persona.md` | – |
 | `journey-map-visual.html` | `journey-map.md` | `persona.md` |
-| `opportunities-visual.html` | `opportunities.md` | `journey-map.md` (phases, steps, lowest point), `persona.md`, `020_discover/023_insights/` (names, strength, number of people, file names) |
+| `opportunities-visual.html` | `opportunities.md` | `journey-map.md` (phases, steps, lowest point), `persona.md`, `insights/` (names, strength, number of people, file names) |
 
 - **The `.md` is the source of truth.** Change it first, then the page. Never put a claim, rating or source code in a page that its sources don't have. If someone asks for a content change on a page, make it in the `.md` too.
 - **Update both in the same task.** When you change a source, check every page that uses it, not only its main page.

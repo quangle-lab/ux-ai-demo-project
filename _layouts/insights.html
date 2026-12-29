@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- assign is_home = false -%}
+  {%- if page.url == "/insights/" -%}{%- assign is_home = true -%}{%- endif -%}
+  <title>{% unless is_home %}{{ page.title }} · {% endunless %}Insight hub</title>
+  <meta name="description" content="What people need when they split money on group trips, and where each insight comes from.">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/insights.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body class="hub">
+{%- comment -%} The hub builds itself from the properties of insights/IN-*.md: code, themes, quotes, sources, strength, pulls_against. {%- endcomment -%}
+{%- assign cards = site.pages | where_exp: "p", "p.strength != nil" | sort: "code" -%}
+{%- assign levels = "very high|high|medium|weak" | split: "|" -%}
+
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="topbar">
+  <a class="brand" href="{{ '/insights/' | relative_url }}">Insight hub</a>
+  <a class="hub-link" href="{{ '/' | relative_url }}">Project site</a>
+</header>
+
+<div class="shell">
+  <nav class="sidebar" aria-label="Insight hub">
+    <details class="nav-toggle" open>
+      <summary>Contents</summary>
+      <ul class="nav">
+        <li><a class="home" href="{{ '/insights/' | relative_url }}"{% if is_home %} aria-current="page"{% endif %}>All insights</a></li>
+        {%- for level in levels -%}
+          {%- assign group = cards | where: "strength", level -%}
+          {%- if group.size == 0 -%}{%- continue -%}{%- endif -%}
+          <li class="phase"><details{% if is_home or page.strength == level %} open{% endif %}>
+            <summary class="group-row"><span class="group-name"><span class="pill {{ level | replace: " ", "-" }}">{{ level | capitalize }}</span></span><span class="count">{{ group.size }}</span><span class="chev" aria-hidden="true"></span></summary>
+            <ul class="hub-items">
+              {%- for p in group -%}
+                {%- assign name = p.title | split: " · " | last -%}
+                <li><a href="{{ p.url | relative_url }}" title="{{ name | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}><span class="num">{{ p.code }}</span>{{ name }}</a></li>
+              {%- endfor -%}
+            </ul>
+          </details></li>
+        {%- endfor -%}
+        <li class="sub-label">About the hub</li>
+        <li><a href="{{ '/insights/sources.html' | relative_url }}"{% if page.name == "sources.md" %} aria-current="page"{% endif %}>Sources</a></li>
+        <li><a href="{{ '/insights/rules.html' | relative_url }}"{% if page.name == "rules.md" %} aria-current="page"{% endif %}>Hub rules</a></li>
+        <li><a href="{{ '/insights/log.html' | relative_url }}"{% if page.name == "log.md" %} aria-current="page"{% endif %}>Log</a></li>
+      </ul>
+    </details>
+    <script>if (matchMedia("(max-width: 760px)").matches) document.querySelector(".nav-toggle").removeAttribute("open");</script>
+  </nav>
+
+  <main id="content" class="main">
+    {%- if is_home -%}
+      {%- comment -%} Split the page so the cards sit between the introduction and "Read together". {%- endcomment -%}
+      {%- assign parts = content | split: '<h2 id="read-together"' -%}
+      <article class="doc"><h1>{{ page.title }}</h1>{{ parts[0] }}</article>
+
+      <div class="tools">
+        <input type="search" id="search" placeholder="Search by ID, name or source" aria-label="Search by ID, name or source">
+        <div class="switch" role="group" aria-label="View">
+          <button type="button" data-view="cards" aria-pressed="true">Cards</button>
+          <button type="button" data-view="tree" aria-pressed="false">Tree</button>
+          <button type="button" data-view="matrix" aria-pressed="false">Matrix</button>
+        </div>
+      </div>
+      <div class="filters" role="group" aria-label="Evidence strength">
+        <button type="button" data-level="" aria-pressed="true">All <span>{{ cards.size }}</span></button>
+        {%- for level in levels -%}
+          {%- assign group = cards | where: "strength", level -%}
+          <button type="button" data-level="{{ level }}" aria-pressed="false">{{ level | capitalize }} <span>{{ group.size }}</span></button>
+        {%- endfor -%}
+      </div>
+      {%- assign themes = "" | split: "" -%}
+      {%- assign sources = "" | split: "" -%}
+      {%- for p in cards -%}
+        {%- assign themes = themes | concat: p.themes -%}
+        {%- assign sources = sources | concat: p.sources -%}
+      {%- endfor -%}
+      {%- assign themes = themes | uniq | sort -%}
+      {%- assign sources = sources | uniq | sort -%}
+      <p class="selects">
+        <label>Theme <select id="theme"><option value="">All</option>{% for t in themes %}<option>{{ t }}</option>{% endfor %}</select></label>
+        <label>Source <select id="source"><option value="">All</option>{% for s in sources %}<option>{{ s }}</option>{% endfor %}</select></label>
+      </p>
+      <p class="none" id="none" role="status" hidden>No insight matches. Clear the search or a filter.</p>
+
+      <section class="view cards" id="view-cards" aria-label="Cards">
+        {%- for p in cards -%}
+          {%- assign name = p.title | split: " · " | last -%}
+          {%- comment -%} The statement is the page's first quote block. The page may or may not be converted to HTML at this point. {%- endcomment -%}
+          {%- if p.content contains "<blockquote>" -%}
+            {%- assign statement = p.content | split: "<blockquote>" | last | split: "</blockquote>" | first | strip_html | strip -%}
+          {%- else -%}
+            {%- assign bits = p.content | split: "> " -%}
+            {%- assign statement = bits[1] | newline_to_br | split: "<br" | first | strip -%}
+          {%- endif -%}
+          <a class="card item" href="{{ p.url | relative_url }}" data-code="{{ p.code }}" data-level="{{ p.strength }}" data-themes="{{ p.themes | join: "|" | escape }}" data-sources="{{ p.sources | join: " " }}" data-name="{{ name | escape }}">
+            <span class="card-top"><span class="num">{{ p.code }}</span><span class="pill {{ p.strength | replace: " ", "-" }}">{{ p.strength | capitalize }}</span></span>
+            <strong>{{ name }}</strong>
+            <span class="statement">{{ statement }}</span>
+            <span class="codes">{% for s in p.sources %}<span>{{ s }}</span> {% endfor %}</span>
+          </a>
+        {%- endfor -%}
+      </section>
+
+      <section class="view tree" id="view-tree" aria-label="Tree, grouped by theme" hidden>
+        <p class="hint">Grouped by theme, the reason behind what people do. An insight with two themes appears twice.</p>
+        {%- for t in themes -%}
+          <details class="branch" open><summary>{{ t }}</summary><ul>
+            {%- for p in cards -%}
+              {%- unless p.themes contains t -%}{%- continue -%}{%- endunless -%}
+              <li class="item" data-code="{{ p.code }}"><a href="{{ p.url | relative_url }}"><span class="num">{{ p.code }}</span>{{ p.title | split: " · " | last }}</a> <span class="pill {{ p.strength | replace: " ", "-" }}">{{ p.strength | capitalize }}</span></li>
+            {%- endfor -%}
+          </ul></details>
+        {%- endfor -%}
+      </section>
+
+      <section class="view" id="view-matrix" aria-label="Matrix of insights and sources" hidden>
+        <p class="hint">How many quotes each insight takes from each source. A few are background only: the insight's page says which.</p>
+        <div class="matrix" tabindex="0" role="region" aria-label="Matrix, scrolls sideways"><table>
+          <thead><tr><th scope="col">Insight</th>{% for s in sources %}<th scope="col"><a href="{{ '/insights/sources.html' | relative_url }}#{{ s | downcase }}">{{ s }}</a></th>{% endfor %}</tr></thead>
+          <tbody>
+          {%- for p in cards -%}
+            <tr class="item" data-code="{{ p.code }}"><th scope="row"><a href="{{ p.url | relative_url }}"><span class="num">{{ p.code }}</span>{{ p.title | split: " · " | last }}</a></th>
+            {%- for s in sources -%}
+              {%- assign key = s | append: "-" -%}
+              {%- assign n = 0 -%}
+              {%- for q in p.quotes -%}{%- if q contains key -%}{%- assign n = n | plus: 1 -%}{%- endif -%}{%- endfor -%}
+              <td{% if n > 0 %} class="on"{% endif %}>{% if n > 0 %}{{ n }}{% endif %}</td>
+            {%- endfor -%}</tr>
+          {%- endfor -%}
+          </tbody>
+        </table></div>
+      </section>
+
+      {%- if parts[1] -%}<article class="doc"><h2 id="read-together"{{ parts[1] }}</article>{%- endif -%}
+    {%- else -%}
+      <p class="crumbs"><a href="{{ '/insights/' | relative_url }}">All insights</a><span aria-hidden="true">/</span>{{ page.code | default: page.title }}</p>
+      <article class="doc">
+        {%- if page.strength -%}
+          <h1>{{ page.title | split: " · " | last }}</h1>
+          <dl class="facts">
+            <dt>ID</dt><dd><code>{{ page.code }}</code></dd>
+            <dt>Strength</dt><dd><span class="pill {{ page.strength | replace: " ", "-" }}">{{ page.strength | capitalize }}</span></dd>
+            <dt>Sources</dt><dd><ul>
+              {%- for s in page.sources -%}
+                {%- comment -%} R1-I05 → round 1, interview 05, participant P05. R2-S18 → round 2, survey answer 18. {%- endcomment -%}
+                {%- assign bits = s | split: "-" -%}
+                {%- assign kind = bits[1] | slice: 0 -%}
+                {%- assign number = bits[1] | remove_first: kind -%}
+                {%- assign key = s | append: "-" -%}
+                <li><a href="{{ '/insights/sources.html' | relative_url }}#{{ s | downcase }}"><code>{{ s }}</code></a>
+                {%- if kind == "I" %} interview {{ number }} (P{{ number }}), turns
+                  {%- assign first = true -%}
+                  {%- assign turns = page.quotes | sort -%}
+                  {%- for q in turns -%}{%- if q contains key -%}{%- unless first -%},{%- endunless %} <a href="#p{{ q | split: "-I" | last }}">{{ q | remove_first: key }}</a>{%- assign first = false -%}{%- endif -%}{%- endfor -%}
+                {%- elsif kind == "S" %} survey answer {{ number }}
+                {%- endif -%}</li>
+              {%- endfor -%}
+            </ul></dd>
+            {%- if page.pulls_against -%}
+              <dt>Pulls against</dt><dd>{% for c in page.pulls_against %}{% assign other = cards | where: "code", c | first %}<a href="{{ other.url | relative_url }}">{{ other.title }}</a>{% endfor %}</dd>
+            {%- endif -%}
+          </dl>
+        {%- else -%}
+          <h1>{{ page.title }}</h1>
+        {%- endif -%}
+        {{ content }}
+      </article>
+    {%- endif -%}
+  </main>
+</div>
+
+<footer class="footer">
+  {%- if site.github.repository_url -%}<a href="{{ site.github.repository_url }}">Source on GitHub</a>{%- endif -%}
+</footer>
+{%- if is_home %}
+<script>
+  // One set of filters drives all three views. The view is kept in the address, e.g. #matrix.
+  const $ = id => document.getElementById(id);
+  const cards = [...document.querySelectorAll(".card")];
+  let level = "";
+  const press = (selector, on) => document.querySelectorAll(selector).forEach(b => b.setAttribute("aria-pressed", b === on));
+
+  function filter() {
+    const text = $("search").value.trim().toLowerCase();
+    const shown = new Set(cards.filter(({ dataset: d }) =>
+      (!level || d.level === level) &&
+      (!$("theme").value || d.themes.split("|").includes($("theme").value)) &&
+      (!$("source").value || d.sources.split(" ").includes($("source").value)) &&
+      `${d.code} ${d.name} ${d.sources}`.toLowerCase().includes(text)
+    ).map(c => c.dataset.code));
+    document.querySelectorAll(".item").forEach(i => i.hidden = !shown.has(i.dataset.code));
+    document.querySelectorAll(".branch").forEach(b => b.hidden = !b.querySelector(".item:not([hidden])") || ($("theme").value && b.querySelector("summary").textContent !== $("theme").value));
+    $("none").hidden = shown.size > 0;
+  }
+  function show() {
+    const name = ["tree", "matrix"].find(v => location.hash === "#" + v) || "cards";
+    document.querySelectorAll(".view").forEach(v => v.hidden = v.id !== "view-" + name);
+    press("[data-view]", document.querySelector(`[data-view=${name}]`));
+  }
+  document.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.view); show(); }));
+  document.querySelectorAll(".filters button").forEach(b => b.addEventListener("click", () => { level = b.dataset.level; press(".filters button", b); filter(); }));
+  for (const id of ["search", "theme", "source"]) $(id).addEventListener("input", filter);
+  addEventListener("hashchange", show);
+  show();
+  filter();
+</script>
+{%- endif %}
+</body>
+</html>

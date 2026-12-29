@@ -7,7 +7,7 @@ What an AI agent may read and write in this project. If something isn't listed, 
 | Data | Where it lives | Read | Write |
 |---|---|---|---|
 | Course brief and context | `000_project-brief/` | ✅ | ❌ Never |
-| Phase work (questions, insights, persona, flows…) | `010_`…`060_` folders | ✅ | ✅ |
+| Phase work (questions, insights, persona, flows…) | `010_`…`060_` folders and `insights/` | ✅ | ✅ |
 | Interview and test notes, anonymised | `P01_notes.md`, `T01_notes.md`… | ✅ | ⚠️ Only from material the builder provides. Never invent content. |
 | Prototype code | `050_prototype/app/` | ✅ | ✅ |
 | Skills and agents | `.claude/` | ✅ | ⚠️ When asked |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Claude (AI agent)">
-<meta name="date_checked" content="2026-12-27">
+<meta name="date_checked" content="2026-12-29">
 <title>Linh · Opportunity maps</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -188,7 +188,7 @@
     <li>High confidence: at least three people describe it first-hand, including two of our three organisers. Medium: several people back the need, but the reason rests on one or two, or is second-hand. Low: weak insights only, or an assumption.</li>
     <li>We interviewed eight people, and only three (P02, P05 and P08) do the organiser’s work, so “High” still means a small sample.</li>
     <li>Some groups avoid the problem by splitting and paying each bill on the spot (three of eight). A tool for tracking costs may add work for them.</li>
-    <li>Codes show the source: P08-014 is turn 014 in P08’s interview, and I19 is an insight. Linh is a fictional persona built from the interviews.</li>
+    <li>Codes show the source: P08-014 is turn 014 in P08’s interview, and IN-19 is an insight. Linh is a fictional persona built from the interviews.</li>
   </ul>
 </div>
 </main>
@@ -200,66 +200,66 @@
 
 <script>
 // Content comes from opportunities.md, journey-map.md and the insight files. Update it here when they change.
-const SITE = "https://quangle-lab.github.io/ux-ai-demo-project/020_discover/023_insights/";
+const SITE = "https://quangle-lab.github.io/ux-ai-demo-project/insights/";
 const INSIGHTS = {
-  I01: ["Log costs without stopping the fun", "Medium", 4, "I01_log-without-stopping"],
-  I02: ["Bring scattered payments together", "Very high", 8, "I02_bring-scattered-payments-together"],
-  I03: ["Less typing and adding up", "Medium", 5, "I03_less-typing-and-adding-up"],
-  I05: ["Nothing new to learn for the group", "Medium", 4, "I05_nothing-new-to-learn"],
-  I07: ["Pay only for what you took part in", "High", 6, "I07_pay-only-for-your-part"],
-  I08: ["See what the total covers", "Medium", 5, "I08_see-what-the-total-covers"],
-  I11: ["Get paid back without chasing", "Weak", 2, "I11_get-paid-back-without-chasing"],
-  I12: ["Check a cost without asking", "Weak", 2, "I12_check-without-asking"],
-  I14: ["A lighter load for the organiser", "Medium", 3, "I14_lighter-load-for-the-organiser"],
-  I16: ["Get your own payment on record", "Medium", 3, "I16_own-payment-on-record"],
-  I18: ["Capture what leaves no trace", "Medium", 4, "I18_capture-what-leaves-no-trace"],
-  I19: ["Keep up with who was there", "Medium", 3, "I19_keep-up-with-who-was-there"],
-  I20: ["See who has paid", "Weak", 2, "I20_see-who-has-paid"]
+  "IN-01": ["Log costs without stopping the fun", "Medium", 4, "IN-01_log-without-stopping"],
+  "IN-02": ["Bring scattered payments together", "Very high", 8, "IN-02_bring-scattered-payments-together"],
+  "IN-03": ["Less typing and adding up", "Medium", 5, "IN-03_less-typing-and-adding-up"],
+  "IN-05": ["Nothing new to learn for the group", "Medium", 4, "IN-05_nothing-new-to-learn"],
+  "IN-07": ["Pay only for what you took part in", "High", 6, "IN-07_pay-only-for-your-part"],
+  "IN-08": ["See what the total covers", "Medium", 5, "IN-08_see-what-the-total-covers"],
+  "IN-11": ["Get paid back without chasing", "Weak", 2, "IN-11_get-paid-back-without-chasing"],
+  "IN-12": ["Check a cost without asking", "Weak", 2, "IN-12_check-without-asking"],
+  "IN-14": ["A lighter load for the organiser", "Medium", 3, "IN-14_lighter-load-for-the-organiser"],
+  "IN-16": ["Get your own payment on record", "Medium", 3, "IN-16_own-payment-on-record"],
+  "IN-18": ["Capture what leaves no trace", "Medium", 4, "IN-18_capture-what-leaves-no-trace"],
+  "IN-19": ["Keep up with who was there", "Medium", 3, "IN-19_keep-up-with-who-was-there"],
+  "IN-20": ["See who has paid", "Weak", 2, "IN-20_see-who-has-paid"]
 };
 const PHASES = [["Before the trip", 2], ["During the trip", 2], ["Back home", 5]];
 const STEPS = ["Agree how we’ll handle money", "Book and pay upfront", "Pay for the group", "Keep a trace and carry on", "Gather the costs", "Work out who took part", "Calculate and check", "Share the numbers and fix mistakes", "Collect the money and close"];
 const OPPS = [
-  { who: "Organisers", title: "Tie each cost to the people who took part", impact: "High", confidence: "High", steps: [4, 6, 7], insights: ["I19", "I07"],
+  { who: "Organisers", title: "Tie each cost to the people who took part", impact: "High", confidence: "High", steps: [4, 6, 7], insights: ["IN-19", "IN-07"],
     need: "Organisers need each cost tied to the people who took part, because bills don’t say who was there and the headcount keeps changing.",
     affected: "Organisers of groups where people come and go",
     evidence: "P07 and P08 say bills don’t show who was there. P05 and P08 describe the changing headcount. Six of eight count only those who took part, at least sometimes.",
     sources: "P05-070, P05-128, P07-076, P08-014",
-    against: "P05 says errors are few (P05-094). P07-076 came up while reacting to an imagined feature. P02’s group splits everything equally (P02-102). Some treats and small costs are left out on purpose (I22).",
+    against: "P05 says errors are few (P05-094). P07-076 came up while reacting to an imagined feature. P02’s group splits everything equally (P02-102). Some treats and small costs are left out on purpose (IN-22).",
     mind: "The High confidence is borderline: each half of the reason rests on two people, and P07 isn’t an organiser. It overlaps with 2 and 3." },
-  { who: "Travellers", title: "Capture a cost in a moment", impact: "High", confidence: "High", steps: [4], insights: ["I01", "I18", "I16"],
+  { who: "Travellers", title: "Capture a cost in a moment", impact: "High", confidence: "High", steps: [4], insights: ["IN-01", "IN-18", "IN-16"],
     need: "Travellers need to capture a cost in a moment, because they want to get on with the trip, and cash and snacks leave nothing to look up later.",
     affected: "Anyone who pays during the trip",
     evidence: "Four of eight put off logging. Four write down or forget what has no receipt. In P03’s group, a forgotten cost counts as the payer’s treat.",
     sources: "P01-024, P02-044, P03-034, P05-042, P05-152, P07-046, P08-008, P08-010",
     against: "P02 never missed a cost (P02-048). P06 logs right away (P06-022).",
     mind: "Capturing a cost well could also record who took part (1) and leave less to gather (3)." },
-  { who: "Organisers", title: "Have every cost and payer already in one place", impact: "High", confidence: "Medium", steps: [3, 5], insights: ["I02", "I14"],
+  { who: "Organisers", title: "Have every cost and payer already in one place", impact: "High", confidence: "Medium", steps: [3, 5], insights: ["IN-02", "IN-14"],
     need: "Organisers need every cost, and who paid it, already in one place, because whoever is handy pays and the traces end up in chats and payment apps.",
     affected: "Organisers who gather the costs after the trip",
     evidence: "All eight back the need to bring payments together. The searching comes from P05 and P08, and from P04 about their organiser.",
     sources: "P04-038, P05-036, P08-006, P08-012",
     against: "P02 paid for the whole trip (P02-014). P05 usually logs the same evening, and travels without a laptop on about one trip in ten (P05-034).",
     mind: "The High impact rests mostly on P08, who calls gathering the costs the hardest part (P08-012). The “hours” come from P04’s second-hand account of a 47-person trip (P04-032, P04-038), far larger than Linh’s group. It overlaps with 1 and 2." },
-  { who: "Organisers", title: "Do fewer manual sums", impact: "Medium", confidence: "Medium", steps: [7], insights: ["I03", "I19"],
+  { who: "Organisers", title: "Do fewer manual sums", impact: "Medium", confidence: "Medium", steps: [7], insights: ["IN-03", "IN-19"],
     need: "Organisers need fewer manual sums, because they add up by hand, rework formulas and hunt for errors.",
     affected: "Organisers who use notes or a spreadsheet",
     evidence: "Five of eight want less typing, adding up or opening a laptop. The sums themselves are mainly P02’s chore, and the formulas and error hunting are P05’s.",
     sources: "P02-094, P03-058, P05-070, P05-088, P05-128",
     against: "P02’s sums took “khoảng 15”, which we read as about 15 minutes (P02-144). P05 is happy with Google Sheets (P05-162). P01 finds Excel’s formulas handy, and minds only the laptop (P01-050)." },
-  { who: "Friends", title: "See which costs make up their share", impact: "Medium", confidence: "Medium", steps: [8], insights: ["I08", "I12", "I07", "I19"],
+  { who: "Friends", title: "See which costs make up their share", impact: "Medium", confidence: "Medium", steps: [8], insights: ["IN-08", "IN-12", "IN-07", "IN-19"],
     need: "Friends need to see which costs make up their share, because a total alone doesn’t say what it covers and their questions go back to the organiser.",
     affected: "Friends who pay their share, and the organiser who answers them",
     evidence: "Five of eight show or look at the details. Only P08 describes having to correct and resend.",
     sources: "P02-062, P02-080, P08-016, P08-020",
     against: "P02’s friends didn’t question the numbers (P02-058)." },
-  { who: "Groups", title: "Track costs in a way that fits what they already use", impact: "Medium", confidence: "Medium", steps: [1], insights: ["I05"],
+  { who: "Groups", title: "Track costs in a way that fits what they already use", impact: "Medium", confidence: "Medium", steps: [1], insights: ["IN-05"],
     need: "Groups need a way to track costs that fits what they already use, because friends don’t take up a new app and one person ends up doing it all.",
     affected: "Friends who don’t track costs, and the organiser who does it for them",
     evidence: "Four of eight. That friends don’t take up a new app is mainly P02’s experience. The reasons are P02’s reading, and none of the friends was interviewed.",
     sources: "P02-134, P05-150, P06-020",
-    against: "Some friends may not want to track at all (P02-132). P01’s group joined an app easily through a link (P01-070). Some people prefer one person to handle the money (I13, four of eight).",
+    against: "Some friends may not want to track at all (P02-132). P01’s group joined an app easily through a link (P01-070). Some people prefer one person to handle the money (IN-13, four of eight).",
     mind: "This may matter more than its rating. If friends add costs themselves, 1, 2 and 3 depend on them joining in (assumption)." },
-  { who: "Organisers", title: "See who has paid", impact: "Medium", confidence: "Low", steps: [9], insights: ["I20", "I11"],
+  { who: "Organisers", title: "See who has paid", impact: "Medium", confidence: "Low", steps: [9], insights: ["IN-20", "IN-11"],
     need: "Organisers need to see who has paid, because checking the bank and reminding friends is a chore, and asking can feel awkward.",
     affected: "Organisers of larger groups, about five people or more",
     evidence: "P05 and P08 check and nudge. P02 and P07 mention awkwardness. Most friends pay within days.",

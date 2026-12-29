@@ -1,4 +1,4 @@
-title: Chia tiền nhóm đi chơi
+title: Splitting money on group trips
 description: A 6-week UX + AI course project, published from the repo.
 
 plugins:
@@ -19,6 +19,10 @@ defaults:
       path: ""
     values:
       layout: default
+  - scope:
+      path: "insights"
+    values:
+      layout: insights
 
 exclude:
   - PRODUCT.md

@@ -10,8 +10,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
-{%- comment -%} Every markdown page in a phase folder, ordered by path. {%- endcomment -%}
-{%- assign docs = site.pages | where_exp: "p", "p.path contains '.md'" | where_exp: "p", "p.dir != '/'" | sort: "path" -%}
+{%- comment -%} Every markdown page in a phase folder, ordered by path. insights/ is its own hub, with its own layout. {%- endcomment -%}
+{%- assign docs = site.pages | where_exp: "p", "p.path contains '.md'" | where_exp: "p", "p.dir != '/'" | where_exp: "p", "p.layout != 'insights'" | sort: "path" -%}
 {%- assign here = page.dir | split: "/" -%}
 
 <a class="skip" href="#content">Skip to content</a>
@@ -19,6 +19,7 @@
 <header class="topbar">
   <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
   <span class="brand-note">Course project</span>
+  <a class="hub-link" href="{{ '/insights/' | relative_url }}">Insight hub</a>
 </header>
 
 <div class="shell">
@@ -69,33 +70,12 @@
                 {%- for p in docs -%}
                   {%- assign seg = p.path | split: "/" -%}
                   {%- if seg[0] != top or seg[1] != sub or seg.size != 3 -%}{%- continue -%}{%- endif -%}
-                  {%- if p.strength -%}{%- continue -%}{%- endif -%}
                   {%- assign w = p.content | strip_html | number_of_words -%}
                   {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
                   {%- assign written = written | append: p.url | append: "|" -%}
                   {%- assign full = p.title | default: p.name -%}
                   {%- assign short = p.nav_title | default: full | split: ":" | first | split: " · " | first -%}
                   <li class="lvl2"><a href="{{ p.url | relative_url }}" title="{{ full | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{% if p.name == "README.md" %}Overview{% else %}{{ short }}{% endif %}</a></li>
-                {%- endfor -%}
-                {%- comment -%} Insights: one collapsible group per evidence strength (the `strength` property), strongest first. {%- endcomment -%}
-                {%- assign levels = "very high|high|medium|weak" | split: "|" -%}
-                {%- assign sub_prefix = top | append: "/" | append: sub | append: "/" -%}
-                {%- for level in levels -%}
-                  {%- assign count = 0 -%}
-                  {%- capture group_items -%}
-                    {%- for p in docs -%}
-                      {%- unless p.strength == level and p.path contains sub_prefix -%}{%- continue -%}{%- endunless -%}
-                      {%- assign written = written | append: p.url | append: "|" -%}
-                      {%- assign count = count | plus: 1 -%}
-                      <li class="lvl3"><a href="{{ p.url | relative_url }}" title="{{ p.title | default: p.name | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
-                    {%- endfor -%}
-                  {%- endcapture -%}
-                  {%- if count > 0 -%}
-                    <li class="lvl2 group"><details{% if page.strength == level and page.path contains sub_prefix %} open{% endif %}>
-                      <summary class="group-row"><span class="group-name"><span class="pill {{ level | replace: " ", "-" }}">{{ level | capitalize }}</span></span><span class="count">{{ count }}</span><span class="chev" aria-hidden="true"></span></summary>
-                      <ul>{{ group_items }}</ul>
-                    </details></li>
-                  {%- endif -%}
                 {%- endfor -%}
                 {%- assign groups = "|" -%}
                 {%- for p in docs -%}
@@ -175,7 +155,6 @@
     <article class="doc">
       {%- assign words = content | strip_html | number_of_words -%}
       {%- if page.title -%}<h1>{{ page.title }}</h1>{%- endif -%}
-      {%- if page.strength -%}<p class="strength"><span class="pill {{ page.strength | replace: " ", "-" }}">{{ page.strength | capitalize }}</span> evidence</p>{%- endif -%}
       {{ content }}
       {%- if words < 8 and is_home == false -%}
         <p class="empty-note">Nothing here yet. This step hasn't been written.</p>

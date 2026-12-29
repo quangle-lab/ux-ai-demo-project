@@ -43,6 +43,7 @@ a:not(:hover) { text-decoration: none; }
   background: var(--bg); border-bottom: 1px solid var(--border);
 }
 .brand { color: var(--fg); font-weight: 600; font-size: 17px; }
+.hub-link { font-size: 14px; margin-left: auto; }
 .brand-note { color: var(--fg-muted); font-size: 14px; padding-left: 12px; border-left: 1px solid var(--border); }
 
 /* Three-column shell */

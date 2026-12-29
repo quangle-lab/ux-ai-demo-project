@@ -1,6 +1,6 @@
-# Chia tiền nhóm đi chơi
+# Splitting money on group trips
 
-*Splitting money on group trips.*
+*Chia tiền nhóm đi chơi.*
 
 We're designing a simple way for a group of friends, colleagues or family to **write down shared costs as they happen, split them fairly, and settle up in one round of transfers**, without anyone having to share all of their own spending.
 
@@ -78,8 +78,8 @@ Each week answers one question and builds on the week before. A file with only a
 | Week | Question it answers | Main outputs |
 |---|---|---|
 | 1 · Set up | What do we think we're building, and how do we protect participants? | [Product draft](010_setup/product-draft.md), [product principles](010_setup/product-principles.md), [design principles](010_setup/design-principles.md), [data rules](010_setup/data-rules.md) |
-| 2 · Discover | What really happens on group trips today? | [Research questions](020_discover/research-questions.md), interview notes, [themes](themes.md), [competitor scan](competitor-scan.md) |
-| 3 · Research | Who exactly are we designing for, and where does it hurt most? | [Persona](persona.md), [journey map](030_research/journey-map.md), [opportunities](030_research/opportunities.md), [problem brief](030_research/problem-brief.md) |
+| 2 · Discover | What really happens on group trips today? | [Research questions](020_discover/research-questions.md), interview notes, [themes](020_discover/themes.md), [insights](insights/README.md), [competitor scan](020_discover/021_context-library/02-competitors/competitor-scan.md) |
+| 3 · Research | Who exactly are we designing for, and where does it hurt most? | [Persona](030_research/persona.md), [journey map](030_research/journey-map.md), [opportunities](030_research/opportunities.md), [problem brief](030_research/problem-brief.md) |
 | 4 · Ideate | What could we build, and which direction do we pick? | [Solutions](040_ideate/solutions.md), concept sketches, [user flow](040_ideate/user-flow.md) |
 | 5 · Prototype | What does it look and feel like? | Clickable browser prototype in `050_prototype/app/`, [design system](050_prototype/design-system.md) |
 | 6 · Test | Does it work for real people? | [Test plan](060_test/test-plan.md), session notes, [fixes](060_test/fixes.md), handoff package in `060_test/handoff/` |
@@ -89,6 +89,7 @@ The project is done when the prototype has been tested with 3 to 5 real people, 
 ## How to read the evidence
 
 - **Every finding names its source.** `P01`, `P02`… are interview participants; `T01`, `T02`… are test sessions. Each has its own notes file, such as `P01_notes.md`.
+- **Insights have their own hub.** The [insight hub](insights/README.md) lists every insight (`IN-01`…) with its sources, coded by research round: `R1-I05` is round 1, interview 05, the same interview as `P05`.
 - **No source means it's an assumption.** Anything from the course brief or context is a hypothesis until research backs it up.
 - **"To determine" means not decided yet**, on purpose.
 - **Participants stay anonymous.** Recordings and personal data never go in the repo. See the [data rules](010_setup/data-rules.md).
@@ -103,4 +104,4 @@ The project is done when the prototype has been tested with 3 to 5 real people, 
 
 ## Working in this repo
 
-`000_project-brief/` is given by the course and never edited. Each later phase has its own numbered folder; numbers go up in tens to leave room for extras (e.g. `025_competitors/`). AI agents follow [CLAUDE.md](CLAUDE.md); project skills and agents live in `.claude/`, shared images in `assets/`.
+`000_project-brief/` is given by the course and never edited. Each later phase has its own numbered folder; numbers go up in tens to leave room for extras (e.g. `025_competitors/`). `insights/` sits outside the phases because all of them use it. AI agents follow [CLAUDE.md](CLAUDE.md); project skills and agents live in `.claude/`, shared images in `assets/`.

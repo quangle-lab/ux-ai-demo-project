@@ -1,0 +1,63 @@
+/* The insight hub. Loaded after site.css, which holds the colours, menu and text styles. */
+.hub [hidden] { display: none !important; }
+.hub .shell { grid-template-columns: 340px minmax(0, 1fr); max-width: 1600px; }
+.hub .sub-label { margin-top: 12px; }
+.hub-items { margin: 2px 0 10px; }
+.hub .doc > p:first-of-type { text-wrap: pretty; }
+
+/* Search, view switch and filters */
+.tools { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; margin: 32px 0 12px; }
+.tools input, .selects select { font: inherit; font-size: 15px; color: var(--fg); background: var(--bg); border: 1px solid var(--border); border-radius: 6px; }
+.tools input { flex: 0 1 360px; min-width: 0; padding: 8px 12px; }
+.tools input::placeholder { color: var(--fg-muted); opacity: 1; }
+.hub button { font: inherit; font-size: 15px; color: var(--fg-muted); background: none; border: 0; cursor: pointer; }
+.hub button:hover { color: var(--fg); }
+.switch { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--border); border-radius: 8px; }
+.switch button { padding: 5px 14px; border-radius: 5px; }
+.switch button[aria-pressed="true"] { background: var(--fg); color: var(--bg); font-weight: 600; }
+.filters { display: flex; flex-wrap: wrap; gap: 4px 20px; border-bottom: 1px solid var(--border); }
+.filters button { padding: 8px 2px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.filters button[aria-pressed="true"] { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+.filters span { font-family: var(--mono); font-size: .85em; font-weight: 400; margin-left: 4px; }
+.selects { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 16px 0; font-size: 15px; color: var(--fg-muted); }
+.selects select { padding: 5px 8px; margin-left: 4px; max-width: 280px; }
+.hint, .none { color: var(--fg-muted); font-size: 15px; margin: 0 0 16px; }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; }
+.card { display: flex; flex-direction: column; gap: 8px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--fg); }
+.card:hover { border-color: var(--accent); text-decoration: none; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.card strong { font-size: 17px; line-height: 1.35; font-weight: 600; text-wrap: balance; }
+.statement { font-size: 14px; line-height: 1.5; color: var(--fg-muted); }
+.codes { margin-top: auto; padding-top: 4px; font: 12px/1.7 var(--mono); color: var(--fg-muted); }
+.codes span { margin-right: 6px; white-space: nowrap; }
+
+/* Tree */
+.branch { margin: 0 0 12px; }
+.branch summary { padding: 6px 0; font-weight: 600; cursor: pointer; }
+.branch ul { list-style: none; margin: 2px 0 0 5px; padding: 0 0 0 20px; border-left: 1px solid var(--border); }
+.branch li { padding: 4px 0; }
+.branch .pill { margin-left: 6px; }
+
+/* Matrix */
+.matrix { overflow-x: auto; }
+.matrix table { border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.matrix th, .matrix td { border: 1px solid var(--border); padding: 6px 10px; text-align: center; }
+.matrix th[scope="row"], .matrix th:first-child { text-align: left; font-weight: 400; min-width: 230px; position: sticky; left: 0; background: var(--bg); }
+.matrix thead th { font: 12px var(--mono); white-space: nowrap; }
+.matrix .on { background: var(--accent-subtle); font-weight: 600; }
+
+/* One insight */
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0 0 24px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 6px; font-size: 15px; }
+.facts dt { color: var(--fg-muted); }
+.facts dd { margin: 0; min-width: 0; }
+.doc .facts ul { list-style: none; margin: 0; padding: 0; }
+.doc :target { scroll-margin-top: 90px; }
+
+@media (max-width: 1100px) { .hub .shell { grid-template-columns: 280px minmax(0, 1fr); } }
+@media (max-width: 760px) {
+  .hub .shell { display: block; }
+  .tools input { flex: 1 1 100%; }
+  .matrix th[scope="row"], .matrix th:first-child { min-width: 150px; }
+}
