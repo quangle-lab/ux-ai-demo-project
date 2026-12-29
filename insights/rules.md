@@ -78,5 +78,5 @@ Between `REINFORCE` and `UNSURE`, choose `UNSURE`. If the card has no Decision y
 
 1. The builder reads the [log](log.md) and decides every `UNSURE` and `CONTRADICT`.
 2. The builder opens any two cards and checks their sources against the log.
-3. Check the hub: the cards, tree, matrix and menu build themselves from the insight files.
+3. Check the hub: the list, filters, search and related insights build themselves from the insight files.
 4. If a new card isn't linked to any opportunity, note it in the log. Don't drop it.
