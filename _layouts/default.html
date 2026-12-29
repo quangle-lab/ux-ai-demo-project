@@ -130,10 +130,10 @@
           {%- endcapture -%}
           {%- assign items = items | strip -%}
           {%- if items == "" -%}
-            <li class="phase is-todo"><span class="phase-row"><span class="num">{{ num }}</span><span class="phase-name">{{ label }}</span><span class="todo">Not started</span></span></li>
+            <li class="phase is-todo"><span class="phase-row">{% include phase-icon.html num=num %}<span class="phase-name">{{ label }}</span><span class="todo">Not started</span></span></li>
           {%- else -%}
             <li class="phase"><details{% if top == here[1] %} open{% endif %}>
-              <summary class="phase-row"><span class="num">{{ num }}</span><span class="phase-name">{{ label }}</span><span class="chev" aria-hidden="true"></span></summary>
+              <summary class="phase-row">{% include phase-icon.html num=num %}<span class="phase-name">{{ label }}</span><span class="chev" aria-hidden="true"></span></summary>
               <ul class="pages">{{ items }}</ul>
             </details></li>
           {%- endif -%}
@@ -149,7 +149,7 @@
       {%- assign top = here[1] -%}
       {%- assign num = top | split: "_" | first -%}
       {%- assign label = top | remove_first: num | remove_first: "_" | replace: "-", " " | capitalize -%}
-      <p class="crumbs"><a href="{{ '/' | relative_url }}">Overview</a><span aria-hidden="true">/</span><span class="num">{{ num }}</span> {{ label }}</p>
+      <p class="crumbs"><a href="{{ '/' | relative_url }}">Overview</a><span aria-hidden="true">/</span>{% include phase-icon.html num=num %} {{ label }}</p>
     {%- endunless -%}
 
     <article class="doc">
