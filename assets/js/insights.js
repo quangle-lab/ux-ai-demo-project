@@ -1,12 +1,14 @@
 // Navigation for the insight hub. The filters and the view live in the address
-// (?strength=medium&view=tree), so a list can be shared and an insight page knows which list it was opened from.
+// (?step=record&view=tree), so a list can be shared and an insight page knows which list it was opened from.
 const $ = id => document.getElementById(id);
 const index = [...document.querySelectorAll("#index a")];
-const FILTERS = ["strength", "theme", "round"];
+const FILTERS = ["strength", "step", "who", "theme", "round"];
 const params = new URLSearchParams(location.search);
 
 const matches = ({ dataset: d }, p) =>
   (!p.get("strength") || d.strength === p.get("strength")) &&
+  (!p.get("step") || (p.get("step") === "none" ? !d.tags.includes("step/") : d.tags.split(" ").includes("step/" + p.get("step")))) &&
+  (!p.get("who") || d.tags.split(" ").includes("who/" + p.get("who"))) &&
   (!p.get("theme") || d.themes.split("|").includes(p.get("theme"))) &&
   (!p.get("round") || d.sources.split(" ").some(s => s.startsWith(p.get("round") + "-")));
 const withParams = (href, p) => href.split("?")[0] + (p.size ? "?" + p : "");
@@ -68,7 +70,7 @@ if ($("steps")) {
   $("place").textContent = `${at + 1} of ${list.length}`;
   for (const [id, target, label] of [["prev", list[at - 1], "Previous"], ["next", list[at + 1], "Next"]]) {
     if (!target) continue;
-    const name = target.lastElementChild.textContent;
+    const name = target.children[1].textContent;
     $(id).href = withParams(target.href, p);
     $(id).title = name;
     $(id).setAttribute("aria-label", `${label}: ${target.dataset.code}, ${name}`);
@@ -77,18 +79,30 @@ if ($("steps")) {
   }
 }
 
-/* Go to an insight: "/" or the button, then type an ID, a name or a source */
+/* Search: "/" or the button, then type an ID, a name, a tag, a source or any word from the statement or quotes */
 const dialog = $("goto"), query = $("query");
 const found = () => index.filter(a => !a.parentElement.hidden);
+// Accents don't matter: "tien mat" finds "tiền mặt". One letter stays one letter, so positions still match the original.
+const fold = s => s.normalize("NFC").toLowerCase().replace(/[^\x00-\x7f]/g, c => c === "đ" ? "d" : c.normalize("NFD")[0]);
+let texts;
 const search = () => {
-  const words = query.value.toLowerCase().split(/\s+/).filter(Boolean);
+  const words = fold(query.value).split(/\s+/).filter(Boolean);
   for (const a of index) {
-    const text = `${a.dataset.code} ${a.lastElementChild.textContent} ${a.dataset.sources}`.toLowerCase();
-    a.parentElement.hidden = !words.every(w => text.includes(w));
+    const { code, sources, tags } = a.dataset;
+    const short = fold(`${code} ${a.children[1].textContent} ${sources} ${tags}`), full = (texts?.[code] || "").normalize("NFC"), long = fold(full);
+    // Words the name, tags and sources don't have must be in the text, as one phrase. Then show where.
+    const phrase = words.filter(w => !short.includes(w)).join(" "), at = phrase ? long.indexOf(phrase) : -1;
+    a.parentElement.hidden = phrase !== "" && at < 0;
+    a.lastElementChild.textContent = at < 0 ? "" : (at > 30 ? "…" + full.slice(at - 30, at + 60).replace(/^\S*\s/, "") : full.slice(0, at + 60)) + "…";
   }
-  $("no-match").textContent = found().length ? "" : "No insight matches. Try an ID like IN-07, or one word from the name.";
+  $("no-match").textContent = found().length ? "" : "No insight matches. Try an ID like IN-07, or one word from a name or quote.";
 };
-const openSearch = () => { query.value = ""; search(); dialog.showModal(); };
+const openSearch = () => {
+  query.value = "";
+  search();
+  dialog.showModal();
+  texts ??= fetch(dialog.dataset.text).then(r => r.json()).then(t => { texts = t; search(); }).catch(() => { texts = undefined; });
+};
 
 $("find").hidden = false;
 $("find").addEventListener("click", openSearch);

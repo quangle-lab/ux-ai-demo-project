@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I04-020, R1-I04-038, R1-I04-042, R1-I02-056, R1-I06-052, R1-I05-122]
 sources: [R1-I02, R1-I04, R1-I05, R1-I06]
 strength: medium
+tags: [who/friend]
 pulls_against: [IN-15]
 ---
 

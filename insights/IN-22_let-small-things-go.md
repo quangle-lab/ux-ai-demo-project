@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I06-036, R1-I07-066, R1-I01-030]
 sources: [R1-I01, R1-I06, R1-I07]
 strength: medium
+tags: [step/split, who/payer]
 ---
 
 # IN-22 · Let small things go

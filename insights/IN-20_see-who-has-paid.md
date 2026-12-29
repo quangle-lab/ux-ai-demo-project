@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I05-102, R1-I05-104, R1-I05-106, R1-I05-110, R1-I08-018]
 sources: [R1-I05, R1-I08]
 strength: weak
+tags: [step/settle, who/organiser]
 ---
 
 # IN-20 · See who has paid

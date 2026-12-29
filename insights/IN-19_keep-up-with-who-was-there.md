@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I08-014, R1-I08-004, R1-I05-128, R1-I05-070, R1-I08-020, R1-I07-076]
 sources: [R1-I05, R1-I07, R1-I08]
 strength: medium
+tags: [step/split, who/organiser]
 ---
 
 # IN-19 · Keep up with who was there

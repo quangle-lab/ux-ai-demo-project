@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I02-084, R1-I02-086, R1-I02-050, R1-I07-064]
 sources: [R1-I02, R1-I07]
 strength: weak
+tags: [step/settle, who/payer]
 ---
 
 # IN-11 · Get paid back without chasing

@@ -16,7 +16,7 @@
   <symbol id="i-right" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></symbol>
   <symbol id="i-search" viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.5"/><path d="m10.5 10.5 3.5 3.5"/></symbol>
 </defs></svg>
-{%- comment -%} The hub builds itself from the properties of insights/IN-*.md: code, themes, quotes, sources, strength, pulls_against. {%- endcomment -%}
+{%- comment -%} The hub builds itself from the properties of insights/IN-*.md: code, themes, quotes, sources, strength, tags, pulls_against. The list of tags and its order come from insights/tags.md. {%- endcomment -%}
 {%- assign cards = site.pages | where_exp: "p", "p.strength != nil" | sort: "code" -%}
 {%- comment -%} Shorter codes first, so IN-100 comes after IN-99 and not after IN-10. {%- endcomment -%}
 {%- assign short = "" | split: "" -%}
@@ -26,6 +26,7 @@
 {%- endfor -%}
 {%- assign cards = short | concat: long -%}
 {%- assign levels = "very high|high|medium|weak" | split: "|" -%}
+{%- assign tagpage = site.pages | where: "path", "insights/tags.md" | first -%}
 {%- assign themes = "" | split: "" -%}
 {%- assign sources = "" | split: "" -%}
 {%- for p in cards -%}
@@ -45,11 +46,12 @@
   <nav class="sections" aria-label="Insight hub">
     <a href="{{ '/insights/' | relative_url }}"{% if is_home %} aria-current="page"{% elsif page.strength %} aria-current="true"{% endif %}>Insights</a>
     <a href="{{ '/insights/sources.html' | relative_url }}"{% if page.name == "sources.md" %} aria-current="page"{% endif %}>Sources</a>
+    <a href="{{ '/insights/tags.html' | relative_url }}"{% if page.name == "tags.md" %} aria-current="page"{% endif %}>Tags</a>
     <a href="{{ '/insights/rules.html' | relative_url }}"{% if page.name == "rules.md" %} aria-current="page"{% endif %}>Rules</a>
     <a href="{{ '/insights/log.html' | relative_url }}"{% if page.name == "log.md" %} aria-current="page"{% endif %}>Log</a>
     <a class="out" href="{{ '/' | relative_url }}">Project site</a>
   </nav>
-  <button type="button" class="find" id="find" aria-haspopup="dialog" hidden><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>Go to an insight</span><kbd>/</kbd></button>
+  <button type="button" class="find" id="find" aria-haspopup="dialog" hidden><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>Search insights</span><kbd>/</kbd></button>
 </header>
 
   <main id="content" class="main">
@@ -62,6 +64,8 @@
           {%- for level in levels -%}{%- assign group = cards | where: "strength", level -%}
           <option value="{{ level }}">{{ level | capitalize }} ({{ group.size }})</option>{%- endfor -%}
         </select></label>
+        <label>Step <select name="step"><option value="">All</option>{% for s in tagpage.steps %}<option value="{{ s }}">{{ s | capitalize }}</option>{% endfor %}<option value="none">No single step</option></select></label>
+        <label>Who <select name="who"><option value="">All</option>{% for w in tagpage.who %}<option value="{{ w }}">{{ w | capitalize }}</option>{% endfor %}</select></label>
         <label>Theme <select name="theme"><option value="">All</option>{% for t in themes %}<option>{{ t }}</option>{% endfor %}</select></label>
         {%- comment -%} The round filter shows up with the second round of research. {%- endcomment -%}
         {%- if rounds.size > 1 -%}
@@ -90,6 +94,7 @@
             <span class="card-top"><span class="num">{{ p.code }}</span><span class="pill {{ p.strength | replace: " ", "-" }}">{{ p.strength | capitalize }}</span></span>
             <strong>{{ name }}</strong>
             <span class="statement">{{ statement }}</span>
+            <span class="codes">{% for t in p.tags %}<span>{{ t }}</span> {% endfor %}</span>
             <span class="codes">{% for s in p.sources %}<span>{{ s }}</span> {% endfor %}</span>
           </a>
         {%- endfor -%}
@@ -141,6 +146,7 @@
           <dl class="facts">
             <dt>ID</dt><dd><code>{{ page.code }}</code></dd>
             <dt>Strength</dt><dd><span class="pill {{ page.strength | replace: " ", "-" }}">{{ page.strength | capitalize }}</span></dd>
+            <dt>Tags</dt><dd>{% for t in page.tags %}{% assign bits = t | split: "/" %}<a href="{{ '/insights/' | relative_url }}?{{ bits[0] }}={{ bits[1] }}"><code>{{ t }}</code></a> {% endfor %}</dd>
             <dt>Sources</dt><dd><ul>
               {%- for s in page.sources -%}
                 {%- comment -%} R1-I05 → round 1, interview 05, participant P05. R2-S18 → round 2, survey answer 18. {%- endcomment -%}
@@ -162,12 +168,45 @@
           <h1>{{ page.title }}</h1>
         {%- endif -%}
         {{ content }}
+        {%- if page.name == "tags.md" -%}
+          <h2 id="insights-by-tag">Insights by tag</h2>
+          {%- assign all = "" | split: "" -%}
+          {%- for s in page.steps -%}{%- assign t = "step/" | append: s | split: "|" -%}{%- assign all = all | concat: t -%}{%- endfor -%}
+          {%- assign t = "none" | split: "|" -%}{%- assign all = all | concat: t -%}
+          {%- for w in page.who -%}{%- assign t = "who/" | append: w | split: "|" -%}{%- assign all = all | concat: t -%}{%- endfor -%}
+          {%- for t in all -%}
+            {%- assign n = 0 -%}
+            {%- capture items -%}
+              {%- for p in cards -%}
+                {%- assign joined = p.tags | join: " " -%}
+                {%- if t == "none" -%}{%- if joined contains "step/" -%}{%- continue -%}{%- endif -%}
+                {%- else -%}{%- unless p.tags contains t -%}{%- continue -%}{%- endunless -%}{%- endif -%}
+                {%- assign n = n | plus: 1 -%}
+                <li><a href="{{ p.url | relative_url }}"><span class="num">{{ p.code }}</span>{{ p.title | split: " · " | last }}</a></li>
+              {%- endfor -%}
+            {%- endcapture -%}
+            {%- assign bits = t | split: "/" -%}
+            <h3 id="{{ t | replace: "/", "-" }}">{% if t == "none" %}<a href="{{ '/insights/' | relative_url }}?step=none">No single step</a>{% else %}<a href="{{ '/insights/' | relative_url }}?{{ bits[0] }}={{ bits[1] }}"><code>{{ t }}</code></a>{% endif %} ({{ n }})</h3>
+            {%- if n > 0 -%}<ul>{{ items }}</ul>{%- endif -%}
+          {%- endfor -%}
+        {%- endif -%}
       </article>
       {%- if page.strength -%}
         <aside class="related" aria-label="Related insights">
           {%- if page.pulls_against -%}
             <h2>Pulls against</h2>
             <ul>{% for c in page.pulls_against %}{% assign p = cards | where: "code", c | first %}<li><a href="{{ p.url | relative_url }}"><span class="num">{{ p.code }}</span><span>{{ p.title | split: " · " | last }}</span></a></li>{% endfor %}</ul>
+          {%- endif -%}
+          {%- comment -%} The closest neighbours: the same step and the same person. {%- endcomment -%}
+          {%- if page.tags.size > 1 -%}
+            {%- capture items -%}
+              {%- for p in cards -%}
+                {%- if p.code != page.code and p.tags contains page.tags[0] and p.tags contains page.tags[1] -%}
+                  <li><a href="{{ p.url | relative_url }}"><span class="num">{{ p.code }}</span><span>{{ p.title | split: " · " | last }}</span></a></li>
+                {%- endif -%}
+              {%- endfor -%}
+            {%- endcapture -%}
+            {%- if items != "" -%}<h2>Same step and person</h2><ul>{{ items }}</ul>{%- endif -%}
           {%- endif -%}
           <h2>Same theme</h2>
           {%- comment -%} At most four per theme; the theme's name opens the full list. {%- endcomment -%}
@@ -195,11 +234,11 @@
 </footer>
 
 {%- comment -%} The index: every insight, for the search and for previous/next. {%- endcomment %}
-<dialog id="goto" aria-label="Go to an insight">
-  <input type="search" id="query" placeholder="ID, name or source, e.g. R1-I05" aria-label="ID, name or source" autocomplete="off">
+<dialog id="goto" aria-label="Go to an insight" data-text="{{ '/assets/js/insights-text.json' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <input type="search" id="query" placeholder="Name, tag, source or any word in a quote" aria-label="Name, tag, source or any word in a quote" autocomplete="off">
   <ul id="index">
     {%- for p in cards %}
-    <li><a href="{{ p.url | relative_url }}" data-code="{{ p.code }}" data-strength="{{ p.strength }}" data-themes="{{ p.themes | join: "|" | escape }}" data-sources="{{ p.sources | join: " " }}"><span class="num">{{ p.code }}</span><span>{{ p.title | split: " · " | last }}</span></a></li>
+    <li><a href="{{ p.url | relative_url }}" data-code="{{ p.code }}" data-strength="{{ p.strength }}" data-themes="{{ p.themes | join: "|" | escape }}" data-sources="{{ p.sources | join: " " }}" data-tags="{{ p.tags | join: " " }}"><span class="num">{{ p.code }}</span><span>{{ p.title | split: " · " | last }}</span><small></small></a></li>
     {%- endfor %}
   </ul>
   <p id="no-match" role="status"></p>

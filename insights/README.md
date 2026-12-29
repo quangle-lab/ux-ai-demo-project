@@ -12,6 +12,7 @@ Every card is one insight: what people need when they split money on group trips
 - **Insight ID:** `IN-01`, `IN-02`… The numbers are not a ranking.
 - **Source code:** `R1-I05` is round 1, interview 05. `R1-I05-070` is turn 070 in that interview. See [Sources](sources.md).
 - **Strength:** how many of the eight participants back the insight: 1–2 weak, 3–5 medium, 6–7 high, 8 very high. It counts people, not how good each quote is, so read the limits too.
+- **Tags:** which part of the money work the need is about (`step/…`) and whose need it is (`who/…`). They're our reading, not evidence. See [Tags](tags.md).
 - **Add an insight:** follow the [hub rules](rules.md) and copy `insights/_templates/insight.md` to `insights/IN-<next number>_<short-name>.md`.
 
 ## Read together

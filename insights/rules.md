@@ -53,11 +53,20 @@ Between `REINFORCE` and `UNSURE`, choose `UNSURE`. If the card has no Decision y
 | Result | What the agent does | Stop and ask the builder? |
 |---|---|---|
 | `REINFORCE` | Adds the new source codes and quotes to the card, then works out the strength again. **Doesn't touch the statement.** | No |
-| `NEW` | Creates a card with the next ID from `insights/_templates/insight.md` | No |
-| `CONTRADICT` | **Doesn't merge.** Creates a card, links the two with `pulls_against`, and notes it under Challenge in both | **Yes.** The builder decides which is right, or whether both are, for different groups |
+| `NEW` | Creates a card with the next ID from `insights/_templates/insight.md`, then tags it (Step 3) | No |
+| `CONTRADICT` | **Doesn't merge.** Creates a card, tags it (Step 3), links the two with `pulls_against`, and notes it under Challenge in both | **Yes.** The builder decides which is right, or whether both are, for different groups |
 | `UNSURE` | Leaves the cards alone. Logs the two closest ones, and what matches and what differs | **Yes** |
 
 **Strength** counts the people who back the insight, out of the eight interviewed: 1–2 weak, 3–5 medium, 6–7 high, 8 very high. More quotes from the same person don't raise it. This scale only fits round 1: before adding another round, the builder decides how to count it.
+
+## Step 3 · Tag a new card
+
+1. Tag the card by the rules in [Tags](tags.md).
+2. Have a second agent tag it blind. Give it only `insights/tags.md` and the card's statement, never the card, your tags or your reasons.
+3. Run `python3 insights/_tools/check-tags.py`. It proves the tags are valid, not that they're right.
+4. Log the tags with the words from the statement behind each one.
+
+**If the two agents disagree, or no tag fits, stop and ask the builder.** `REINFORCE` never changes tags, because the statement stays the same.
 
 ## Always
 
@@ -71,7 +80,8 @@ Between `REINFORCE` and `UNSURE`, choose `UNSURE`. If the card has no Decision y
 - Merge two statements into a new sentence. Merging only means adding sources.
 - Delete or soften an opposing view.
 - Mark a decision as accepted, or rank opportunities.
-- Change an existing card beyond its sources, quotes, strength, `pulls_against` and Challenge.
+- Change an existing card beyond its sources, quotes, strength, `pulls_against` and Challenge. Its tags change only when the builder decides.
+- Use a tag as evidence, or let it affect the strength.
 - Add an insight that didn't pass the gate, however sensible it sounds.
 
 ## After a run

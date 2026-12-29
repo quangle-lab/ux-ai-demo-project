@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I02-062, R1-I02-060, R1-I02-080, R1-I02-112, R1-I01-054, R1-I01-042, R1-I08-016, R1-I06-056, R1-I07-070]
 sources: [R1-I01, R1-I02, R1-I06, R1-I07, R1-I08]
 strength: medium
+tags: [step/check, who/friend]
 ---
 
 # IN-08 · See what the total covers

@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I06-018, R1-I06-032, R1-I06-060]
 sources: [R1-I06]
 strength: weak
+tags: [step/record, who/anyone]
 ---
 
 # IN-23 · Free for a few trips a year

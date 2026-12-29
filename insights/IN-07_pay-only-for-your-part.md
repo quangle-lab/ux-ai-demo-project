@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I01-026, R1-I01-030, R1-I04-028, R1-I04-032, R1-I05-130, R1-I07-050, R1-I06-028, R1-I08-020]
 sources: [R1-I01, R1-I04, R1-I05, R1-I06, R1-I07, R1-I08]
 strength: high
+tags: [step/split, who/anyone]
 ---
 
 # IN-07 · Pay only for what you took part in

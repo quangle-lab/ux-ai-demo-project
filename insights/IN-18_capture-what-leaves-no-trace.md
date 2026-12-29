@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I05-042, R1-I07-046, R1-I08-010, R1-I06-022]
 sources: [R1-I05, R1-I06, R1-I07, R1-I08]
 strength: medium
+tags: [step/record, who/payer]
 ---
 
 # IN-18 · Capture what leaves no trace

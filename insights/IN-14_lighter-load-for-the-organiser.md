@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I04-038, R1-I04-046, R1-I04-024, R1-I04-032, R1-I08-012, R1-I08-024, R1-I05-036]
 sources: [R1-I04, R1-I05, R1-I08]
 strength: medium
+tags: [step/record, who/organiser]
 ---
 
 # IN-14 · A lighter load for the organiser

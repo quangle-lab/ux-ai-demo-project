@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I07-032, R1-I07-030, R1-I07-072, R1-I08-022, R1-I03-024]
 sources: [R1-I03, R1-I07, R1-I08]
 strength: medium
+tags: [step/settle, who/anyone]
 ---
 
 # IN-21 · Settle on the spot

@@ -55,6 +55,7 @@ Rules for any AI agent working in this repo. For orientation, read [README.md](d
 - **Insight IDs:** `IN-01`, `IN-02`… everywhere in the repo. Never reuse a number.
 - **Source codes:** in `insights/`, cite the round and source: `R1-I05-070` is round 1, interview 05, turn 070; `R2-S18` is round 2, survey answer 18. Every code is listed in `insights/sources.md`. Other files keep `P05-070` for the same turn.
 - **Properties must match the page:** `quotes` and `sources` list exactly what the page quotes. Run `python3 insights/_tools/check-quotes.py` after any change.
+- **Tags:** every insight has one `who/` tag and at most one `step/` tag, only from the list in [`insights/tags.md`](insights/tags.md). Follow its rules, and run `python3 insights/_tools/check-tags.py` after any change.
 - When an insight's name, strength or file name changes, update the files that use it, including the report and the visual pages.
 
 ## Names on the hub

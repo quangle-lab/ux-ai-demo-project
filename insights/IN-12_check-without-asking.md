@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I02-066, R1-I02-064, R1-I02-114, R1-I08-016]
 sources: [R1-I02, R1-I08]
 strength: weak
+tags: [step/check, who/friend]
 ---
 
 # IN-12 · Check a cost without asking

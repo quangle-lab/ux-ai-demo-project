@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I02-060, R1-I02-134, R1-I02-136]
 sources: [R1-I02]
 strength: weak
+tags: [who/anyone]
 ---
 
 # IN-09 · Keep an eye on spending

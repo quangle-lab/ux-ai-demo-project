@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I03-030, R1-I03-002, R1-I03-024, R1-I02-052, R1-I04-012, R1-I01-012, R1-I03-038, R1-I05-024, R1-I06-012, R1-I07-014, R1-I08-006]
 sources: [R1-I01, R1-I02, R1-I03, R1-I04, R1-I05, R1-I06, R1-I07, R1-I08]
 strength: very high
+tags: [step/record, who/payer]
 ---
 
 # IN-02 · Bring scattered payments together

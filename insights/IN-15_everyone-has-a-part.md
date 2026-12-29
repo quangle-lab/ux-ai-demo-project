@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I02-106, R1-I02-112]
 sources: [R1-I02]
 strength: weak
+tags: [who/friend]
 pulls_against: [IN-13]
 ---
 

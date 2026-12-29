@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I02-122, R1-I02-128, R1-I02-132, R1-I02-134, R1-I01-070, R1-I05-150, R1-I06-020, R1-I05-168]
 sources: [R1-I01, R1-I02, R1-I05, R1-I06]
 strength: medium
+tags: [step/agree, who/anyone]
 ---
 
 # IN-05 · Nothing new to learn for the group

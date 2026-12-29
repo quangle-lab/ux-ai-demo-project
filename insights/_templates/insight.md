@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I00-000]
 sources: [R1-I00]
 strength: weak
+tags: [step/record, who/payer]
 ---
 
 # IN-00 · Short name

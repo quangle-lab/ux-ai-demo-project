@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I01-072, R1-I01-034, R1-I07-080, R1-I05-098]
 sources: [R1-I01, R1-I05, R1-I07]
 strength: medium
+tags: [step/settle, who/friend]
 pulls_against: [IN-17]
 ---
 

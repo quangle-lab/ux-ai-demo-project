@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I01-014, R1-I01-026, R1-I01-018, R1-I01-038]
 sources: [R1-I01]
 strength: weak
+tags: [step/agree, who/anyone]
 ---
 
 # IN-06 · Shares that fit what people can afford

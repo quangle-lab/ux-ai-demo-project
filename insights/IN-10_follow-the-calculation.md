@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I03-040, R1-I03-042, R1-I03-046, R1-I03-036, R1-I05-120, R1-I05-124, R1-I05-084]
 sources: [R1-I03, R1-I05]
 strength: weak
+tags: [step/check, who/friend]
 ---
 
 # IN-10 · Follow how the number was worked out

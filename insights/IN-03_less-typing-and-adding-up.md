@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I02-094, R1-I01-050, R1-I01-052, R1-I03-058, R1-I05-058, R1-I05-066, R1-I07-074]
 sources: [R1-I01, R1-I02, R1-I03, R1-I05, R1-I07]
 strength: medium
+tags: [step/split, who/organiser]
 ---
 
 # IN-03 · Less typing and adding up

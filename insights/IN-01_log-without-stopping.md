@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I01-024, R1-I02-044, R1-I02-152, R1-I01-010, R1-I04-008, R1-I05-152, R1-I05-156, R1-I08-008]
 sources: [R1-I01, R1-I02, R1-I04, R1-I05, R1-I08]
 strength: medium
+tags: [step/record, who/payer]
 ---
 
 # IN-01 · Log costs without stopping the fun

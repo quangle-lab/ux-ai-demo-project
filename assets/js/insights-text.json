@@ -1,0 +1,14 @@
+---
+layout: null
+---
+{%- comment -%} The statement and quotes of every insight, for the hub's search. A page may or may not be converted to HTML at this point. {%- endcomment -%}
+{%- assign cards = site.pages | where_exp: "p", "p.strength != nil" -%}
+{
+{%- for p in cards -%}
+  {%- assign statement = p.content | split: "Themes" | first -%}
+  {%- assign parts = p.content | split: "Quotes" -%}
+  {%- assign quotes = parts[1] | split: "Evidence strength" | first -%}
+  {%- assign text = statement | append: " " | append: quotes | strip_html | replace: "*", "" | replace: "#", "" | replace: "> ", "" | normalize_whitespace -%}
+  {{ p.code | jsonify }}: {{ text | jsonify }}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+}

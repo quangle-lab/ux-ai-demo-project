@@ -9,6 +9,7 @@ themes:
 quotes: [R1-I01-062, R1-I01-064, R1-I01-066, R1-I01-060, R1-I06-068, R1-I06-066]
 sources: [R1-I01, R1-I06]
 strength: weak
+tags: [who/anyone]
 pulls_against: [IN-04]
 ---
 

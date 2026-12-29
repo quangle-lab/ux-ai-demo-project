@@ -8,6 +8,7 @@ themes:
 quotes: [R1-I03-034, R1-I03-032, R1-I01-022, R1-I08-010]
 sources: [R1-I01, R1-I03, R1-I08]
 strength: medium
+tags: [step/record, who/payer]
 ---
 
 # IN-16 · Get your own payment on record

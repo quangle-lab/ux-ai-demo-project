@@ -42,7 +42,8 @@ kbd { font: 12px/1.5 var(--mono); padding: 0 6px; border: 1px solid var(--border
 .card-top { display: flex; justify-content: space-between; align-items: center; }
 .card strong { font-size: 17px; line-height: 1.35; font-weight: 600; text-wrap: balance; }
 .statement { font-size: 14px; line-height: 1.5; color: var(--fg-muted); }
-.codes { margin-top: auto; padding-top: 4px; font: 12px/1.7 var(--mono); color: var(--fg-muted); }
+.codes:nth-last-child(2) { margin-top: auto; }
+.codes { padding-top: 4px; font: 12px/1.7 var(--mono); color: var(--fg-muted); }
 .codes span { margin-right: 6px; white-space: nowrap; }
 
 /* Tree */
@@ -90,6 +91,9 @@ kbd { font: 12px/1.5 var(--mono); padding: 0 6px; border: 1px solid var(--border
 #query::placeholder { color: var(--fg-muted); opacity: 1; }
 #index { list-style: none; margin: 0; padding: 8px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
 #index a { display: flex; align-items: baseline; padding: 7px 8px; border-radius: 6px; color: var(--fg); font-size: 15px; line-height: 1.4; }
+#index a { flex-wrap: wrap; }
+#index small { flex: 1 0 100%; font-size: 13px; color: var(--fg-muted); }
+#index small:empty { display: none; }
 #index a:hover, #index a:focus-visible { background: var(--accent-subtle); text-decoration: none; }
 #no-match { margin: 0; padding: 0 16px 16px; color: var(--fg-muted); font-size: 15px; }
 #no-match:empty { display: none; }
@@ -102,8 +106,8 @@ kbd { font: 12px/1.5 var(--mono); padding: 0 6px; border: 1px solid var(--border
   .hub .topbar { height: auto; flex-wrap: wrap; gap: 0 12px; padding: 8px 16px 6px; }
   .hub { --top: 92px; }
   .brand { flex: 1; }
-  .sections { order: 1; flex: 1 0 100%; gap: 0; margin: 0 -8px; font-size: 14px; }
-  .sections a { padding: 8px; }
+  .sections { order: 1; flex: 1 0 100%; gap: 0; margin: 0 -5px; font-size: 14px; }
+  .sections a { padding: 8px 5px; white-space: nowrap; }
   .find kbd { display: none; }
   .filters label { flex: 1 1 100%; display: flex; align-items: center; justify-content: space-between; }
   .filters select { width: 72%; max-width: none; }
