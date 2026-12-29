@@ -64,6 +64,7 @@ a:not(:hover) { text-decoration: none; }
 .nav a {
   display: block; padding: 5px 10px; border-radius: 6px;
   color: var(--fg); font-size: 14px; line-height: 1.45;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap; /* one line; the full title is the tooltip */
 }
 .nav a:hover { background: var(--bg-subtle); text-decoration: none; }
 .nav a[aria-current="page"] { background: var(--accent-subtle); color: var(--accent); font-weight: 600; }

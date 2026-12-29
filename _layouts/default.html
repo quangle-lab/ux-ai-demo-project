@@ -46,7 +46,10 @@
               {%- assign w = p.content | strip_html | number_of_words -%}
               {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
               {%- assign written = written | append: p.url | append: "|" -%}
-              <li><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
+              {%- comment -%} Menu names stay short: `nav_title` if the page has one, else the title up to ":" or " · ". {%- endcomment -%}
+              {%- assign full = p.title | default: p.name -%}
+              {%- assign short = p.nav_title | default: full | split: ":" | first | split: " · " | first -%}
+              <li><a href="{{ p.url | relative_url }}" title="{{ full | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ short }}</a></li>
               {%- comment -%} A standalone HTML page that goes with this one (the `profile` or `visual` property). {%- endcomment -%}
               {%- if p.profile -%}<li class="lvl2"><a href="{{ p.dir | append: p.profile | relative_url }}">Illustrated profile</a></li>{%- endif -%}
               {%- if p.visual -%}<li class="lvl2"><a href="{{ p.dir | append: p.visual | relative_url }}">Visual map</a></li>{%- endif -%}
@@ -70,7 +73,9 @@
                   {%- assign w = p.content | strip_html | number_of_words -%}
                   {%- if w < 8 and p.url != page.url -%}{%- continue -%}{%- endif -%}
                   {%- assign written = written | append: p.url | append: "|" -%}
-                  <li class="lvl2"><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{% if p.name == "README.md" %}Overview{% else %}{{ p.title | default: p.name }}{% endif %}</a></li>
+                  {%- assign full = p.title | default: p.name -%}
+                  {%- assign short = p.nav_title | default: full | split: ":" | first | split: " · " | first -%}
+                  <li class="lvl2"><a href="{{ p.url | relative_url }}" title="{{ full | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{% if p.name == "README.md" %}Overview{% else %}{{ short }}{% endif %}</a></li>
                 {%- endfor -%}
                 {%- comment -%} Insights: one collapsible group per evidence strength (the `strength` property), strongest first. {%- endcomment -%}
                 {%- assign levels = "very high|high|medium|weak" | split: "|" -%}
@@ -82,7 +87,7 @@
                       {%- unless p.strength == level and p.path contains sub_prefix -%}{%- continue -%}{%- endunless -%}
                       {%- assign written = written | append: p.url | append: "|" -%}
                       {%- assign count = count | plus: 1 -%}
-                      <li class="lvl3"><a href="{{ p.url | relative_url }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
+                      <li class="lvl3"><a href="{{ p.url | relative_url }}" title="{{ p.title | default: p.name | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title | default: p.name }}</a></li>
                     {%- endfor -%}
                   {%- endcapture -%}
                   {%- if count > 0 -%}
@@ -119,7 +124,7 @@
                         {%- assign written = written | append: p.url | append: "|" -%}
                         {%- assign count = count | plus: 1 -%}
                         {%- assign full = p.title | default: p.name -%}
-                        {%- assign short = full | split: ":" | first -%}
+                        {%- assign short = p.nav_title | default: full | split: ":" | first | split: " – " | first | split: " (" | first -%}
                         <li class="lvl3"><a href="{{ p.url | relative_url }}" title="{{ full | escape }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ short }}</a></li>
                       {%- endfor -%}
                     {%- endfor -%}
